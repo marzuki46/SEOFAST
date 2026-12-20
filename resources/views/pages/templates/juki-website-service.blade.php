@@ -355,6 +355,22 @@ document.addEventListener('DOMContentLoaded', function () {
         </div>
     </section>
 
+    <section class="jw-section" aria-labelledby="design-library-title">
+        <div class="jw-container jw-columns" style="align-items:center; gap:34px;">
+            <div>
+                <span class="jw-kicker">Inspirasi desain website</span>
+                <h2 id="design-library-title">Lihat contoh desain untuk berbagai bidang bisnis.</h2>
+                <p class="jw-intro" style="margin-inline:0;">Mulai dari company profile, toko online, landing page, hotel, klinik, UMKM, hingga properti. Pilih arah visual yang paling dekat dengan bisnis Anda sebelum masuk ke tahap perencanaan.</p>
+            </div>
+            <div class="jw-service" style="background:var(--jw-ink); color:#fff; border-color:var(--jw-ink);">
+                <span class="jw-card-label" style="color:#e8c982;">15 kategori · 150 konsep</span>
+                <h3 style="color:#fff; margin-top:10px;">Contoh desain website profesional</h3>
+                <p style="color:#d5dce6;">Setiap konsep dapat dikembangkan menjadi website responsive dengan struktur SEO dan CTA yang sesuai tujuan bisnis.</p>
+                <a class="jw-btn jw-btn-primary" href="{{ url('/jasa/website/contoh-desain') }}">Jelajahi contoh desain →</a>
+            </div>
+        </div>
+    </section>
+
     <section class="jw-showcase" data-reveal>
         <div class="jw-container jw-showcase-grid">
             <div class="jw-showcase-sticky">
