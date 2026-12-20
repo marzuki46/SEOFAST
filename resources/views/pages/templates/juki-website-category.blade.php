@@ -67,6 +67,12 @@
         'Pada akhirnya, website yang baik adalah sistem komunikasi yang dapat dirawat. Ia membantu orang yang baru mengenal bisnis, calon pelanggan yang sedang membandingkan, pelanggan lama yang membutuhkan informasi, dan tim internal yang ingin membagikan tautan resmi. Dengan fondasi desain, konten, SEO, dan analitik yang rapi, investasi website tidak berhenti pada saat peluncuran. Ia dapat menjadi aset yang terus memberikan nilai ketika bisnis memperbarui layanan, menambah bukti kerja, atau memasuki pasar baru.',
         'Sebelum halaman dipublikasikan, kami memeriksa kembali konsistensi nama layanan, informasi kontak, tautan internal, teks alternatif gambar, tampilan tombol, dan keterbacaan di layar kecil. Pemeriksaan ini penting karena detail kecil dapat memengaruhi kepercayaan dan kemampuan pengguna untuk menyelesaikan tindakan. Kami juga menjaga agar klaim yang tampil dapat dipertanggungjawabkan, harga atau cakupan layanan tidak membingungkan, dan informasi yang berubah dapat diperbarui tanpa merusak struktur halaman. Hasil akhirnya adalah LP yang terasa lengkap bagi pengguna, relevan bagi mesin pencari, dan siap menjadi titik awal pengembangan digital berikutnya.',
     ];
+    $contentSections = [
+        ['label' => 'Arah strategis', 'title' => 'Website dimulai dari kebutuhan pelanggan.', 'paragraphs' => array_slice($longContent, 0, 2)],
+        ['label' => 'Struktur pengalaman', 'title' => 'Setiap bagian halaman punya tugas yang jelas.', 'paragraphs' => array_slice($longContent, 2, 3)],
+        ['label' => 'SEO yang bertumbuh', 'title' => 'Konten dibuat untuk ditemukan dan dipahami.', 'paragraphs' => array_slice($longContent, 5, 4)],
+        ['label' => 'Cara kerja', 'title' => 'Fondasi yang dapat dikembangkan setelah peluncuran.', 'paragraphs' => array_slice($longContent, 9, 5)],
+    ];
     $iconPaths = [
         'building' => '<path d="M4 21h16M6 21V5l6-3 6 3v16M9 8h1m4 0h1m-6 4h1m4 0h1m-6 4h1m4 0h1M10 21v-3h4v3"/>',
         'cursor' => '<path d="m5 3 14 9-6 2-3 6L5 3Z"/>',
@@ -149,22 +155,25 @@
     .jwc-section-heading { max-width:760px; }
     .jwc-section h2 { margin:10px 0 15px; font-size:clamp(1.8rem,3vw,2.7rem); line-height:1.1; letter-spacing:-.04em; }
     .jwc-muted { color:var(--muted); line-height:1.75; }
-    .jwc-long-content { max-width:850px; margin-top:28px; }
-    .jwc-long-content p { margin:0 0 20px; color:var(--muted); font-size:1rem; line-height:1.85; }
+    .jwc-content-sections { margin-top:36px; }
+    .jwc-content-section { display:grid; grid-template-columns:minmax(210px,.36fr) minmax(0,1fr); gap:54px; padding:46px 0; border-top:1px solid var(--line); }
+    .jwc-content-section:first-child { border-top:0; padding-top:0; }
+    .jwc-content-section-label { display:block; margin-bottom:12px; color:var(--accent); font-size:.72rem; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+    .jwc-content-section h3 { max-width:260px; margin:0; font-size:clamp(1.45rem,2.4vw,2.1rem); line-height:1.1; letter-spacing:-.035em; }
+    .jwc-content-copy p { margin:0 0 20px; color:var(--muted); font-size:1rem; line-height:1.85; }
+    .jwc-content-copy p:last-child { margin-bottom:0; }
     .jwc-benefits { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:30px; }
     .jwc-benefit { padding:22px; border:1px solid var(--line); border-radius:15px; background:#fff; box-shadow:0 8px 22px rgba(21,37,63,.05); }
     .jwc-benefit svg { width:22px; height:22px; margin-bottom:16px; color:var(--accent); fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
     .jwc-benefit strong { display:block; line-height:1.4; }
-    .jwc-split { display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:start; }
-    .jwc-scroll { display:grid; gap:15px; }
-    .jwc-card { padding:27px; border:1px solid var(--line); border-radius:17px; background:#fff; box-shadow:0 10px 28px rgba(21,37,63,.06); }
-    .jwc-card h3 { margin:0 0 9px; font-size:1.3rem; }
-    .jwc-card p { margin:0; color:var(--muted); line-height:1.75; }
-    .jwc-offer { position:sticky; top:24px; padding:30px; border-radius:20px; color:#fff; background:var(--ink); box-shadow:0 22px 48px rgba(21,37,63,.2); }
-    .jwc-offer h3 { margin:12px 0 8px; color:#fff; font-size:1.6rem; }
-    .jwc-offer p { color:#d5dce6; line-height:1.7; }
-    .jwc-check { display:flex; gap:9px; align-items:flex-start; margin-top:13px; color:#e4e9f0; font-size:.86rem; line-height:1.5; }
-    .jwc-check svg { flex:0 0 auto; width:17px; height:17px; color:#e8c982; fill:none; stroke:currentColor; stroke-width:2; }
+    .jwc-methods { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:34px; }
+    .jwc-method { padding-top:18px; border-top:2px solid var(--accent); }
+    .jwc-method-label { display:block; margin-bottom:13px; color:var(--accent); font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    .jwc-method h3 { margin:0 0 9px; font-size:1.25rem; line-height:1.25; }
+    .jwc-method p { margin:0; color:var(--muted); line-height:1.7; }
+    .jwc-cta-strip { display:flex; align-items:center; justify-content:space-between; gap:25px; margin-top:42px; padding:22px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .jwc-cta-strip p { max-width:620px; margin:0; color:var(--muted); line-height:1.65; }
+    .jwc-cta-strip strong { display:block; margin-bottom:4px; color:var(--ink); font-family:'Outfit',sans-serif; font-size:1.15rem; }
     .jwc-faq { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:28px; }
     .jwc-faq details { padding:19px 20px; border:1px solid var(--line); border-radius:13px; background:#fff; }
     .jwc-faq summary { cursor:pointer; font-weight:800; line-height:1.45; }
@@ -173,8 +182,8 @@
     .jwc-bottom h2 { margin:10px auto 14px; font-size:clamp(1.8rem,3vw,2.7rem); }
     .jwc-bottom p { max-width:650px; margin:0 auto; color:#cbd5e1; line-height:1.7; }
     @keyframes jwc-float { 0%,100% { transform:translateY(0) rotate(0); } 50% { transform:translateY(-8px) rotate(2deg); } }
-    @media (max-width:800px) { .jwc-hero-grid,.jwc-split { grid-template-columns:1fr; } .jwc-visual { min-height:250px; } .jwc-proof-grid,.jwc-benefits { grid-template-columns:repeat(2,1fr); } .jwc-offer { position:static; } }
-    @media (max-width:600px) { .jwc-container { width:min(100% - 24px,1180px); } .jwc-hero-grid { padding:48px 0 54px; } .jwc h1 { font-size:clamp(2rem,11vw,3rem); } .jwc-proof-grid,.jwc-benefits,.jwc-faq { grid-template-columns:1fr; } .jwc-section { padding:56px 0; } .jwc-note { right:-4px; } }
+    @media (max-width:800px) { .jwc-hero-grid { grid-template-columns:1fr; } .jwc-visual { min-height:250px; } .jwc-proof-grid,.jwc-benefits,.jwc-methods { grid-template-columns:repeat(2,1fr); } .jwc-content-section { grid-template-columns:1fr; gap:18px; } }
+    @media (max-width:600px) { .jwc-container { width:min(100% - 24px,1180px); } .jwc-hero-grid { padding:48px 0 54px; } .jwc h1 { font-size:clamp(2rem,11vw,3rem); } .jwc-proof-grid,.jwc-benefits,.jwc-faq,.jwc-methods { grid-template-columns:1fr; } .jwc-section { padding:56px 0; } .jwc-note { right:-4px; } .jwc-cta-strip { display:block; } .jwc-cta-strip .jwc-btn { margin-top:15px; } }
     @media (prefers-reduced-motion:reduce) { .jwc-orbit { animation:none; } .jwc-btn { transition:none; } }
 </style>
 @endsection
@@ -229,29 +238,41 @@
     </section>
 
     <section class="jwc-section">
-        <div class="jwc-container jwc-split">
-            <div class="jwc-scroll">
-                @foreach($data['sections'] as $section)
-                    <article class="jwc-card"><h3>{{ $section['title'] }}</h3><p>{{ $section['text'] }}</p></article>
+        <div class="jwc-container">
+            <div class="jwc-section-heading">
+                <span class="jwc-eyebrow" style="color:var(--accent)">Arah desain dan konten</span>
+                <h2>Halaman disusun mengikuti cara calon pelanggan mengambil keputusan.</h2>
+                <p class="jwc-muted">Dari pesan pertama sampai inquiry, setiap bagian memiliki fungsi yang berbeda. Tidak ada blok penawaran yang menutupi cerita utama—informasi penting diberi ruang untuk dibaca, dibandingkan, dan dipercaya.</p>
+            </div>
+            <div class="jwc-methods">
+                @foreach($data['sections'] as $index => $section)
+                    <article class="jwc-method">
+                        <span class="jwc-method-label">{{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }} · {{ $data['eyebrow'] }}</span>
+                        <h3>{{ $section['title'] }}</h3>
+                        <p>{{ $section['text'] }}</p>
+                    </article>
                 @endforeach
             </div>
-            <aside class="jwc-offer" aria-label="Konsultasi website">
-                <span class="jwc-eyebrow">Langkah berikutnya</span>
-                <h3>Jadikan konsep ini website yang bekerja.</h3>
-                <p>Ceritakan bisnis, target pelanggan, dan kebutuhan Anda. Kami bantu memetakan scope yang masuk akal sebelum masuk ke desain dan pengembangan.</p>
-                <div class="jwc-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Visual mengikuti tone Juki: navy, gold, cream, dan editorial.</span></div>
-                <div class="jwc-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Struktur responsive, SEO-ready, dan CTA jelas.</span></div>
-                <div class="jwc-actions"><a class="jwc-btn jwc-btn-primary" href="{{ $whatsappUrl }}">Mulai konsultasi →</a><a class="jwc-btn jwc-btn-ghost" href="{{ $mainUrl }}">Lihat layanan utama</a></div>
-            </aside>
+            <div class="jwc-cta-strip">
+                <p><strong>Ingin melihat arah visual lainnya?</strong>Bandingkan kategori, struktur, dan contoh desain lain sebelum menentukan brief website Anda.</p>
+                <a class="jwc-btn jwc-btn-primary" href="{{ $galleryUrl }}">Jelajahi Contoh Desain <span aria-hidden="true">→</span></a>
+            </div>
         </div>
     </section>
 
     <section class="jwc-section jwc-section-alt" aria-labelledby="seo-content-title">
         <div class="jwc-container">
             <div class="jwc-section-heading"><span class="jwc-eyebrow" style="color:var(--accent)">Panduan lengkap</span><h2 id="seo-content-title">Membangun website {{ strtolower($data['title']) }} yang siap dipakai untuk tumbuh.</h2></div>
-            <div class="jwc-long-content">
-                @foreach($longContent as $paragraph)
-                    <p>{{ $paragraph }}</p>
+            <div class="jwc-content-sections">
+                @foreach($contentSections as $section)
+                    <article class="jwc-content-section">
+                        <div><span class="jwc-content-section-label">{{ $section['label'] }}</span><h3>{{ $section['title'] }}</h3></div>
+                        <div class="jwc-content-copy">
+                            @foreach($section['paragraphs'] as $paragraph)
+                                <p>{{ $paragraph }}</p>
+                            @endforeach
+                        </div>
+                    </article>
                 @endforeach
             </div>
         </div>
@@ -278,7 +299,7 @@
     </section>
 </main>
 <script>
-document.querySelectorAll('.jwc-card,.jwc-benefit').forEach((element) => {
+document.querySelectorAll('.jwc-method,.jwc-content-section,.jwc-benefit').forEach((element) => {
     element.style.opacity = '0'; element.style.transform = 'translateY(12px)';
     const reveal = () => { element.style.opacity = '1'; element.style.transform = 'translateY(0)'; element.style.transition = 'opacity .55s ease, transform .55s ease'; };
     if (!('IntersectionObserver' in window)) reveal();
