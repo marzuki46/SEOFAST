@@ -136,12 +136,9 @@
     .jwc-btn:hover { transform:translateY(-2px); box-shadow:0 12px 26px rgba(206,154,69,.25); }
     .jwc-btn-primary { color:var(--ink); background:var(--gold); }
     .jwc-btn-ghost { color:#fff; border:1px solid rgba(232,201,130,.5); }
-    .jwc-visual { position:relative; min-height:310px; display:grid; place-items:center; }
-    .jwc-hero-image { position:absolute; inset:12px 0 auto; width:100%; height:280px; border:1px solid rgba(232,201,130,.35); border-radius:18px; object-fit:cover; box-shadow:0 24px 60px rgba(0,0,0,.3); opacity:.92; }
-    .jwc-orbit { width:min(100%,380px); aspect-ratio:1; display:grid; place-items:center; border:1px solid rgba(232,201,130,.35); border-radius:50%; animation:jwc-float 7s ease-in-out infinite; }
-    .jwc-orbit:before,.jwc-orbit:after { content:""; position:absolute; width:240px; height:240px; border:1px solid rgba(232,201,130,.22); border-radius:50%; }
-    .jwc-orbit:after { width:150px; height:150px; }
-    .jwc-icon { position:relative; z-index:1; width:102px; height:102px; display:grid; place-items:center; border:1px solid rgba(232,201,130,.55); border-radius:25px; color:var(--gold); background:rgba(255,255,255,.09); box-shadow:0 24px 60px rgba(0,0,0,.25); }
+    .jwc-visual { position:relative; min-height:360px; display:flex; align-items:center; justify-content:center; }
+    .jwc-hero-image { position:relative; z-index:1; width:100%; height:auto; aspect-ratio:1.4; border:1px solid rgba(232,201,130,.35); border-radius:18px; object-fit:cover; box-shadow:0 24px 60px rgba(0,0,0,.3); }
+    .jwc-icon { position:absolute; z-index:3; top:24px; left:24px; width:66px; height:66px; display:grid; place-items:center; border:1px solid rgba(232,201,130,.65); border-radius:17px; color:var(--gold); background:#15253f; box-shadow:0 16px 34px rgba(0,0,0,.25); }
     .jwc-icon svg { width:48px; height:48px; fill:none; stroke:currentColor; stroke-width:1.4; stroke-linecap:round; stroke-linejoin:round; }
     .jwc-note { position:absolute; right:0; bottom:8px; max-width:230px; padding:15px 17px; border:1px solid rgba(232,201,130,.45); border-radius:13px; color:var(--ink); background:#fff; box-shadow:0 15px 35px rgba(0,0,0,.2); }
     .jwc-note strong { display:block; font-family:'Outfit',sans-serif; font-size:1.05rem; }
@@ -182,9 +179,9 @@
     .jwc-bottom h2 { margin:10px auto 14px; font-size:clamp(1.8rem,3vw,2.7rem); }
     .jwc-bottom p { max-width:650px; margin:0 auto; color:#cbd5e1; line-height:1.7; }
     @keyframes jwc-float { 0%,100% { transform:translateY(0) rotate(0); } 50% { transform:translateY(-8px) rotate(2deg); } }
-    @media (max-width:800px) { .jwc-hero-grid { grid-template-columns:1fr; } .jwc-visual { min-height:250px; } .jwc-proof-grid,.jwc-benefits,.jwc-methods { grid-template-columns:repeat(2,1fr); } .jwc-content-section { grid-template-columns:1fr; gap:18px; } }
+    @media (max-width:800px) { .jwc-hero-grid { grid-template-columns:1fr; } .jwc-visual { min-height:250px; max-width:620px; } .jwc-proof-grid,.jwc-benefits,.jwc-methods { grid-template-columns:repeat(2,1fr); } .jwc-content-section { grid-template-columns:1fr; gap:18px; } }
     @media (max-width:600px) { .jwc-container { width:min(100% - 24px,1180px); } .jwc-hero-grid { padding:48px 0 54px; } .jwc h1 { font-size:clamp(2rem,11vw,3rem); } .jwc-proof-grid,.jwc-benefits,.jwc-faq,.jwc-methods { grid-template-columns:1fr; } .jwc-section { padding:56px 0; } .jwc-note { right:-4px; } .jwc-cta-strip { display:block; } .jwc-cta-strip .jwc-btn { margin-top:15px; } }
-    @media (prefers-reduced-motion:reduce) { .jwc-orbit { animation:none; } .jwc-btn { transition:none; } }
+    @media (prefers-reduced-motion:reduce) { .jwc-btn { transition:none; } }
 </style>
 @endsection
 
@@ -207,7 +204,7 @@
             </div>
             <div class="jwc-visual" aria-hidden="true">
                 <img class="jwc-hero-image" src="{{ $imageUrl }}" alt="Ilustrasi desain {{ $data['title'] }}" width="1200" height="760" fetchpriority="high">
-                <div class="jwc-orbit"><div class="jwc-icon"><svg viewBox="0 0 24 24">{!! $icon !!}</svg></div></div>
+                <div class="jwc-icon"><svg viewBox="0 0 24 24">{!! $icon !!}</svg></div>
                 <div class="jwc-note"><strong>Juki approach</strong><small>Strategi, visual, SEO, dan CTA disusun untuk tujuan bisnis yang nyata.</small></div>
             </div>
         </div>
