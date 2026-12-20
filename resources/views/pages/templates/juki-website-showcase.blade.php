@@ -7,94 +7,95 @@
     $waNumber = SystemSetting::get('contact_inquiry_whatsapp', '6282213028718');
     $mainUrl = url('/jasa/website');
     $galleryUrl = url('/jasa/website/contoh-desain');
+    $categoryUrl = fn (string $slug) => $galleryUrl.'/'.$slug;
     $categories = [
         [
             'slug' => 'company-profile', 'title' => 'Company Profile & Corporate',
-            'keyword' => 'website company profile', 'volume' => '1.000/bulan', 'accent' => '#ce9a45',
+            'keyword' => 'website company profile', 'accent' => '#ce9a45',
             'description' => 'Struktur website untuk perusahaan, vendor B2B, manufaktur, dan jasa profesional yang perlu terlihat kredibel sebelum calon klien menghubungi.',
             'designs' => ['Corporate Editorial', 'Industrial Authority', 'B2B Capability', 'Executive Minimal', 'Modern Enterprise', 'Trust Architecture', 'Service Matrix', 'Tender Ready', 'Local Corporate', 'Dark Boardroom'],
         ],
         [
             'slug' => 'landing-page', 'title' => 'Landing Page & Campaign',
-            'keyword' => 'contoh landing page', 'volume' => '1.600/bulan', 'accent' => '#f97316',
+            'keyword' => 'contoh landing page', 'accent' => '#f97316',
             'description' => 'Desain dengan satu tujuan konversi untuk iklan, launching produk, lead generation, event, dan kampanye WhatsApp.',
             'designs' => ['Conversion Focus', 'Product Launch', 'Lead Magnet', 'Premium Offer', 'Problem Solution', 'Webinar Funnel', 'Property Ads', 'Event Registration', 'WhatsApp First', 'High Contrast CTA'],
         ],
         [
             'slug' => 'toko-online', 'title' => 'Toko Online & E-commerce',
-            'keyword' => 'website ecommerce', 'volume' => '1.000/bulan', 'accent' => '#0f766e',
+            'keyword' => 'website ecommerce', 'accent' => '#0f766e',
             'description' => 'Konsep toko online yang menonjolkan katalog, pencarian produk, promo, kepercayaan, dan alur checkout yang jelas.',
             'designs' => ['Commerce Grid', 'Boutique Store', 'Catalog First', 'Marketplace Plus', 'Product Story', 'Flash Sale', 'Wholesale B2B', 'Lifestyle Shop', 'Minimal Checkout', 'Premium Catalog'],
         ],
         [
             'slug' => 'umkm-kuliner', 'title' => 'UMKM, Kuliner & F&B',
-            'keyword' => 'website UMKM', 'volume' => '590/bulan', 'accent' => '#b45309',
+            'keyword' => 'website UMKM', 'accent' => '#b45309',
             'description' => 'Desain hangat dan mudah dipindai untuk restoran, cafe, katering, bakery, warung modern, dan produk makanan lokal.',
             'designs' => ['Cafe Menu', 'Local Kitchen', 'Bakery Story', 'Dark Dining', 'Fresh Market', 'Food Delivery', 'Coffee Roastery', 'Catering Lead', 'Product Shelf', 'Heritage Culinary'],
         ],
         [
             'slug' => 'portfolio-kreatif', 'title' => 'Portfolio & Creative Agency',
-            'keyword' => 'contoh website portfolio', 'volume' => '1.000/bulan', 'accent' => '#7c3aed',
+            'keyword' => 'contoh website portfolio', 'accent' => '#7c3aed',
             'description' => 'Tata visual untuk fotografer, desainer, videografer, agency, arsitek, dan freelancer yang menjual kualitas melalui karya.',
             'designs' => ['Art Direction', 'Case Study Grid', 'Editorial Portfolio', 'Bold Studio', 'Monochrome Works', 'Motion Story', 'Grid Gallery', 'Personal Brand', 'Creative Lab', 'Luxury Portfolio'],
         ],
         [
             'slug' => 'hotel-travel', 'title' => 'Hotel, Villa & Travel',
-            'keyword' => 'website hotel', 'volume' => '720/bulan', 'accent' => '#0369a1',
+            'keyword' => 'website hotel', 'accent' => '#0369a1',
             'description' => 'Desain hospitality yang menjual suasana, kamar, lokasi, fasilitas, itinerary, dan pemesanan tanpa membuat pengunjung tersesat.',
             'designs' => ['Boutique Hotel', 'Villa Escape', 'Resort Journal', 'Travel Agency', 'Umrah Travel', 'Adventure Trip', 'City Hotel', 'Booking First', 'Destination Guide', 'Eco Stay'],
         ],
         [
             'slug' => 'properti-kontraktor', 'title' => 'Properti, Kontraktor & Arsitek',
-            'keyword' => 'website properti', 'volume' => '170/bulan', 'accent' => '#475569',
+            'keyword' => 'website properti', 'accent' => '#475569',
             'description' => 'Desain untuk developer properti, kontraktor, interior, dan arsitek dengan fokus pada proyek, spesifikasi, lokasi, serta inquiry.',
             'designs' => ['Property Listing', 'Architect Studio', 'Construction Proof', 'Interior Gallery', 'Real Estate Luxury', 'Developer Launch', 'Project Timeline', 'Material Detail', 'Contractor Local', 'Smart Residence'],
         ],
         [
             'slug' => 'klinik-kesehatan', 'title' => 'Klinik, Kesehatan & Rumah Sakit',
-            'keyword' => 'website rumah sakit', 'volume' => '480/bulan', 'accent' => '#0891b2',
+            'keyword' => 'website rumah sakit', 'accent' => '#0891b2',
             'description' => 'Struktur yang tenang dan informatif untuk klinik, dokter, laboratorium, rumah sakit, dan layanan kesehatan.',
             'designs' => ['Clinic Care', 'Doctor Profile', 'Hospital Trust', 'Dental Practice', 'Beauty Clinic', 'Laboratory', 'Mental Wellness', 'Appointment First', 'Health Education', 'Family Care'],
         ],
         [
             'slug' => 'sekolah-pendidikan', 'title' => 'Sekolah, Kampus & Pendidikan',
-            'keyword' => 'desain website sekolah', 'volume' => 'data rendah', 'accent' => '#2563eb',
+            'keyword' => 'desain website sekolah', 'accent' => '#2563eb',
             'description' => 'Desain informatif untuk sekolah, pesantren, kursus, kampus, dan lembaga pendidikan yang perlu membangun kepercayaan orang tua serta calon siswa.',
             'designs' => ['Modern School', 'Islamic Academy', 'Campus Portal', 'Course Landing', 'Parent Information', 'Student Life', 'Admission First', 'Vibrant Kids', 'Vocational Lab', 'Academic Minimal'],
         ],
         [
             'slug' => 'desa-organisasi', 'title' => 'Desa, Organisasi & Komunitas',
-            'keyword' => 'website desa', 'volume' => '2.900/bulan', 'accent' => '#15803d',
+            'keyword' => 'website desa', 'accent' => '#15803d',
             'description' => 'Portal publik yang rapi untuk desa, organisasi, yayasan, komunitas, dan lembaga yang perlu menyampaikan informasi secara terbuka.',
             'designs' => ['Village Portal', 'Tourism Village', 'Community Hub', 'Foundation Trust', 'Public Information', 'Nonprofit Story', 'Local Directory', 'Cooperative Service', 'Green Village', 'Organization Profile'],
         ],
         [
             'slug' => 'otomotif-rental', 'title' => 'Otomotif, Bengkel & Rental',
-            'keyword' => 'website rental mobil', 'volume' => '260/bulan', 'accent' => '#dc2626',
+            'keyword' => 'website rental mobil', 'accent' => '#dc2626',
             'description' => 'Desain untuk bengkel, dealer, rental mobil, detailing, dan bisnis otomotif yang membutuhkan katalog layanan serta reservasi cepat.',
             'designs' => ['Auto Service', 'Rental Fleet', 'Car Dealer', 'Motor Workshop', 'Detailing Studio', 'Classic Garage', 'Commercial Fleet', 'Booking Rental', 'Performance Garage', 'Local Auto Care'],
         ],
         [
             'slug' => 'wedding-event', 'title' => 'Wedding, Undangan & Event',
-            'keyword' => 'website undangan digital', 'volume' => '880/bulan', 'accent' => '#db2777',
+            'keyword' => 'website undangan digital', 'accent' => '#db2777',
             'description' => 'Desain elegan untuk wedding organizer, undangan digital, event organizer, seminar, konser, dan acara komunitas.',
             'designs' => ['Wedding Journal', 'Modern Invitation', 'Floral Ceremony', 'Luxury Event', 'Conference Hub', 'Concert Ticket', 'Organizer Portfolio', 'Elegant RSVP', 'Cultural Wedding', 'Minimal Celebration'],
         ],
         [
             'slug' => 'media-berita', 'title' => 'Media, Berita & Publikasi',
-            'keyword' => 'website berita', 'volume' => '1.000/bulan', 'accent' => '#1d4ed8',
+            'keyword' => 'website berita', 'accent' => '#1d4ed8',
             'description' => 'Desain editorial untuk media online, portal berita, majalah digital, dan publikasi niche dengan hierarki konten yang mudah dipindai.',
             'designs' => ['Newsroom', 'Magazine Grid', 'Local News', 'Business Daily', 'Tech Journal', 'Culture Media', 'Investigative Desk', 'Video News', 'Newsletter Hub', 'Niche Publication'],
         ],
         [
             'slug' => 'profesional-konsultan', 'title' => 'Konsultan & Jasa Profesional',
-            'keyword' => 'website konsultan', 'volume' => '30/bulan', 'accent' => '#4338ca',
+            'keyword' => 'website konsultan', 'accent' => '#4338ca',
             'description' => 'Desain untuk konsultan pajak, hukum, notaris, akuntansi, HR, coach, dan profesional yang menjual keahlian serta kepercayaan.',
             'designs' => ['Consulting Authority', 'Law Firm Trust', 'Tax Advisor', 'Notary Office', 'HR Partner', 'Executive Coach', 'Accounting Firm', 'Legal Minimal', 'Advisory Journal', 'Professional Local'],
         ],
         [
             'slug' => 'logistik-distributor', 'title' => 'Logistik, Ekspedisi & Distributor',
-            'keyword' => 'website ekspedisi', 'volume' => '140/bulan', 'accent' => '#ea580c',
+            'keyword' => 'website ekspedisi', 'accent' => '#ea580c',
             'description' => 'Desain operasional untuk ekspedisi, distributor, supplier, pergudangan, dan bisnis logistik yang perlu menjelaskan cakupan layanan.',
             'designs' => ['Logistics Network', 'Courier Tracking', 'Warehouse Flow', 'Distributor Catalog', 'Supply Chain', 'Fleet Operations', 'B2B Supplier', 'Cold Chain', 'Regional Delivery', 'Industrial Logistics'],
         ],
@@ -111,7 +112,7 @@
             '@type' => 'ListItem',
             'position' => $index + 1,
             'name' => $category['title'],
-            'url' => $galleryUrl.'#'.$category['slug'],
+            'url' => $categoryUrl($category['slug']),
         ])->all();
     @endphp
     <script type="application/ld+json">{!! json_encode([
@@ -153,6 +154,9 @@
     .wd-category-head { display:flex; justify-content:space-between; align-items:end; gap:24px; }
     .wd-category h2 { margin:8px 0 10px; font-size:clamp(1.5rem,2.7vw,2.25rem); letter-spacing:-.035em; }
     .wd-category-copy { max-width:700px; color:var(--wd-muted); line-height:1.7; }
+    .wd-category-actions { margin-top:18px; }
+    .wd-category-link { display:inline-flex; gap:8px; align-items:center; color:var(--wd-ink); font-size:.84rem; font-weight:800; text-decoration:none; }
+    .wd-category-link:hover { color:#9a6b16; text-decoration:underline; text-underline-offset:4px; }
     .wd-keyword { flex:0 0 auto; padding:8px 11px; border-radius:999px; color:var(--wd-ink); background:var(--wd-cream); font-size:.75rem; font-weight:800; }
     .wd-design-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:15px; margin-top:25px; }
     .wd-design { min-width:0; overflow:hidden; border:1px solid #e3e8ee; border-radius:16px; background:#fff; box-shadow:0 8px 22px rgba(21,37,63,.05); transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease; }
@@ -204,7 +208,7 @@
     <nav class="wd-nav" aria-label="Kategori contoh desain website">
         <div class="wd-container wd-nav-list">
             @foreach($categories as $category)
-                <a href="#{{ $category['slug'] }}">{{ $category['title'] }}</a>
+                <a href="{{ $categoryUrl($category['slug']) }}">{{ $category['title'] }}</a>
             @endforeach
         </div>
     </nav>
@@ -226,7 +230,10 @@
                         <h2>{{ $category['title'] }}</h2>
                         <p class="wd-category-copy">{{ $category['description'] }}</p>
                     </div>
-                    <span class="wd-keyword">{{ $category['keyword'] }} · {{ $category['volume'] }}</span>
+                    <span class="wd-keyword">{{ $category['keyword'] }}</span>
+                </div>
+                <div class="wd-category-actions">
+                    <a class="wd-category-link" href="{{ $categoryUrl($category['slug']) }}">Lihat landing page {{ strtolower($category['title']) }} <span aria-hidden="true">→</span></a>
                 </div>
                 <div class="wd-design-grid">
                     @foreach($category['designs'] as $design)
