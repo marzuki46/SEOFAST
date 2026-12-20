@@ -13,6 +13,60 @@
     $galleryUrl = url('/jasa/website/contoh-desain');
     $canonicalUrl = url('/'.$slug);
     $whatsappUrl = 'https://wa.me/'.$waNumber.'?text='.urlencode('Halo Tri Marzuki, saya ingin konsultasi '.$data['title'].'.');
+    $imageUrl = asset('assets/website-designs/'.$categorySlug.'.svg');
+    $seoFocus = match ($categorySlug) {
+        'company-profile' => 'profil perusahaan, kapabilitas, layanan B2B, studi kasus, vendor, dan kredibilitas bisnis',
+        'landing-page' => 'landing page campaign, halaman konversi, lead generation, promosi, dan iklan digital',
+        'toko-online' => 'website toko online, katalog produk, e-commerce, checkout, pembayaran, dan penjualan online',
+        'umkm-kuliner' => 'website UMKM, website restoran, cafe, bakery, menu online, delivery, dan bisnis kuliner lokal',
+        'portfolio-kreatif' => 'website portfolio, creative agency, fotografer, desain, arsitek, case study, dan personal brand',
+        'hotel-travel' => 'website hotel, villa, resort, travel, booking, destinasi wisata, kamar, dan hospitality',
+        'properti-kontraktor' => 'website properti, developer, kontraktor, arsitek, interior, proyek, dan jasa bangunan',
+        'klinik-kesehatan' => 'website klinik, dokter, rumah sakit, layanan kesehatan, appointment, dan informasi pasien',
+        'sekolah-pendidikan' => 'website sekolah, kampus, pesantren, penerimaan siswa, program pendidikan, dan akademik',
+        'desa-organisasi' => 'website desa, portal publik, yayasan, organisasi, komunitas, layanan warga, dan potensi daerah',
+        'otomotif-rental' => 'website bengkel, rental mobil, dealer, detailing, armada, booking, dan layanan otomotif',
+        'wedding-event' => 'website wedding, undangan digital, event organizer, RSVP, seminar, konser, dan acara',
+        'media-berita' => 'website media online, portal berita, artikel, kategori editorial, author, dan publikasi',
+        'profesional-konsultan' => 'website konsultan, firma hukum, pajak, notaris, akuntan, coach, dan jasa profesional',
+        'logistik-distributor' => 'website logistik, ekspedisi, distributor, supplier, armada, rute, dan quotation B2B',
+        default => $data['title'],
+    };
+    $seoExamples = match ($categorySlug) {
+        'company-profile' => 'halaman profil perusahaan, layanan, industri, portofolio proyek, sertifikasi, tim, dan kontak kerja sama',
+        'landing-page' => 'headline penawaran, benefit, social proof, FAQ keberatan, formulir lead, dan tombol WhatsApp',
+        'toko-online' => 'kategori produk, detail produk, varian, stok, keranjang, checkout, metode pembayaran, dan kebijakan order',
+        'umkm-kuliner' => 'menu, foto hidangan, lokasi, jam buka, cerita brand, reservasi, catering, dan order delivery',
+        'portfolio-kreatif' => 'galeri karya, studi kasus, proses kreatif, profil tim, layanan, testimoni, dan brief proyek',
+        'hotel-travel' => 'tipe kamar, fasilitas, galeri, lokasi, paket menginap, itinerary, kebijakan, dan jalur booking',
+        'properti-kontraktor' => 'daftar proyek, spesifikasi, material, lokasi, proses kerja, tipe properti, dan permintaan penawaran',
+        'klinik-kesehatan' => 'layanan klinik, profil dokter, jadwal, fasilitas, lokasi, edukasi, appointment, dan informasi kontak',
+        'sekolah-pendidikan' => 'program belajar, fasilitas, prestasi, kegiatan, biaya, penerimaan siswa, agenda, dan FAQ orang tua',
+        'desa-organisasi' => 'profil wilayah, perangkat, layanan publik, berita, agenda, potensi, dokumen, galeri, dan pengaduan',
+        'otomotif-rental' => 'katalog armada, layanan bengkel, harga awal, fasilitas, area antar, booking, testimoni, dan lokasi',
+        'wedding-event' => 'tema acara, agenda, lokasi, RSVP, tiket, vendor, galeri, dokumentasi, dan konsultasi penyelenggara',
+        'media-berita' => 'berita utama, kategori, artikel, author, tag, newsletter, related content, dan arsip publikasi',
+        'profesional-konsultan' => 'layanan konsultasi, profil ahli, bidang masalah, insight, studi kasus, FAQ, dan intake klien',
+        'logistik-distributor' => 'jenis pengiriman, rute, cakupan wilayah, armada, gudang, katalog, SLA, dan permintaan quotation',
+        default => 'layanan utama, portofolio, profil, FAQ, dan kontak',
+    };
+    $longContent = [
+        'Banyak pemilik bisnis membuat website hanya karena merasa harus memilikinya. Akibatnya, halaman yang terbit sering berisi informasi umum, foto seadanya, dan tombol kontak yang tidak menjawab kebutuhan pengunjung. Untuk '.$data['title'].', website harus memiliki pekerjaan yang lebih jelas. Ia perlu membantu calon pelanggan memahami nilai bisnis, menemukan informasi yang relevan, merasa aman untuk percaya, lalu mengambil langkah yang dapat ditindaklanjuti. Karena itu, kami memulai dari tujuan bisnis dan perilaku calon pelanggan sebelum menentukan layout, warna, animasi, atau teknologi.',
+        'Calon pelanggan yang mencari '.$seoFocus.' biasanya tidak langsung siap membeli. Mereka membandingkan beberapa penyedia, memeriksa reputasi, mencari bukti pengalaman, dan memastikan bahwa layanan yang ditawarkan sesuai dengan situasi mereka. Website yang baik menjawab pertanyaan tersebut secara bertahap. Bagian pembuka menjelaskan posisi bisnis dengan cepat, bagian berikutnya memperjelas solusi, bukti dan detail mengurangi keraguan, sedangkan CTA memberi jalan yang sederhana untuk bertanya atau memulai. Alur ini membuat website menjadi bagian dari proses penjualan, bukan hanya brosur digital.',
+        'Dalam perencanaan konten, kami mengembangkan topik utama menjadi kelompok informasi yang saling berhubungan. Contoh konten yang dapat diprioritaskan adalah '.$seoExamples.'. Setiap halaman memiliki fokus yang spesifik, judul yang deskriptif, heading yang berurutan, internal link yang natural, serta ajakan yang sesuai dengan tahap keputusan pengunjung. Pendekatan ini membantu mesin pencari memahami hubungan antarhalaman dan membantu manusia menemukan jawaban tanpa harus kembali ke halaman awal berkali-kali.',
+        'Visual tetap memiliki peran penting. Kami mempertahankan karakter Juki dengan kombinasi navy yang tegas, gold sebagai aksen kepercayaan, cream untuk ruang yang hangat, dan tipografi editorial yang mudah dibaca. Gambar utama tidak dipakai sebagai hiasan kosong; ia membantu menjelaskan konteks kategori dan memberi kesan pertama yang sesuai. Icon digunakan sebagai penanda makna, bukan pengganti teks. Animasi diterapkan secara ringan untuk mengarahkan perhatian dan menghormati pengguna yang mengaktifkan reduced motion.',
+        'Dari sisi pengalaman pengguna, rancangan dimulai dari layar ponsel karena banyak calon pelanggan pertama kali menemukan bisnis melalui pencarian mobile atau tautan WhatsApp. Tombol tindakan dibuat cukup besar, informasi penting tidak disembunyikan di dalam interaksi yang sulit, dan struktur halaman tetap terbaca ketika gambar belum selesai dimuat. Di layar yang lebih lebar, layout memanfaatkan ruang untuk menampilkan bukti, perbandingan, dan detail tanpa membuat pembaca kehilangan fokus utama.',
+        'Fondasi SEO teknis juga disiapkan sejak awal. Halaman memiliki title dan meta description yang membedakan intent, URL yang mudah dipahami, canonical yang konsisten, struktur heading semantik, alt text pada gambar, serta schema yang sesuai dengan konten terlihat. FAQ hanya digunakan untuk pertanyaan yang benar-benar tampil di halaman. Internal link menghubungkan halaman kategori ini dengan halaman Contoh Desain dan halaman utama Jasa Website agar pengguna maupun crawler memiliki jalur navigasi yang jelas.',
+        'Konten yang kuat tidak berhenti ketika website diluncurkan. Setelah halaman utama terbit, bisnis dapat menambahkan studi kasus, artikel panduan, halaman lokasi, pertanyaan pelanggan, portofolio baru, atau pembaruan layanan. Setiap tambahan sebaiknya memiliki tujuan dan dihubungkan ke halaman yang relevan. Dengan begitu, website dapat berkembang menjadi topical authority untuk '.$seoFocus.' tanpa membuat banyak halaman tipis yang hanya mengulang kata kunci.',
+        'Proses kerja dimulai dari brief singkat tentang bisnis, target pelanggan, area layanan, keunggulan, dan tindakan yang diharapkan. Berikutnya kami menyusun arsitektur informasi dan prioritas konten, membuat arah visual, mengembangkan halaman responsive, memasang elemen SEO, lalu melakukan pemeriksaan pada perangkat dan browser yang relevan. Anda tetap mendapatkan ruang untuk memberi masukan terhadap bahasa, gambar, alur, dan detail layanan sebelum halaman dipublikasikan.',
+        'Keberhasilan website tidak hanya dilihat dari tampilan atau jumlah pengunjung. Indikator yang lebih berguna adalah apakah pengunjung menemukan informasi penting, mengklik halaman layanan, mengirim pesan, mengisi formulir, meminta penawaran, melakukan booking, atau kembali membaca konten lain. Event dan CTA dapat dirancang agar jalur tersebut lebih mudah dianalisis. Dari data itu, copy, penempatan tombol, konten, dan prioritas pengembangan dapat diperbaiki secara bertahap.',
+        'Jika bisnis Anda melayani area Solo, Surakarta, atau Soloraya, konteks lokal juga dapat dimasukkan secara natural melalui halaman layanan, profil tim, area kerja, proyek, lokasi, dan informasi kontak. Penyebutan lokasi tidak dipaksakan berulang-ulang. Yang lebih penting adalah memberikan bukti bahwa bisnis memahami kebutuhan pelanggan di area tersebut. Untuk pasar yang lebih luas, struktur yang sama dapat dikembangkan dengan halaman industri, kategori layanan, atau segmen pelanggan yang lebih spesifik.',
+        'Salah satu kesalahan umum pada halaman jasa adalah berbicara terlalu banyak tentang teknologi, tetapi terlalu sedikit tentang hasil yang diharapkan pelanggan. Teknologi tetap penting untuk keamanan, kecepatan, integrasi, dan kemudahan pengelolaan, namun manfaatnya harus diterjemahkan ke bahasa yang mudah dipahami. Pengunjung ingin tahu apakah mereka dapat memperoleh informasi lebih cepat, menerima inquiry yang lebih relevan, mengurangi pekerjaan manual, atau terlihat lebih profesional ketika dibandingkan dengan kompetitor.',
+        'Kami juga memperhatikan kualitas informasi yang dibutuhkan setelah seseorang tertarik. Kontak tidak hanya berupa nomor telepon yang diletakkan di footer. CTA dapat menyertakan konteks, misalnya kebutuhan website, jenis proyek, area layanan, atau pertanyaan awal. Dengan cara ini, calon pelanggan tahu apa yang harus dikirim dan tim bisnis dapat merespons percakapan dengan lebih efisien. Untuk kebutuhan tertentu, formulir, kalender, katalog, atau integrasi dapat ditambahkan secara bertahap.',
+        'Setiap elemen di halaman memiliki hubungan dengan elemen lain. Headline menarik perhatian, subheadline memberi konteks, gambar menjelaskan suasana, manfaat menunjukkan nilai, bukti menguatkan klaim, FAQ menjawab keberatan, dan CTA memberi langkah berikutnya. Ketika hubungan ini konsisten, halaman terasa lebih meyakinkan tanpa harus menggunakan klaim berlebihan atau pengulangan kata kunci. Inilah alasan kami lebih memilih konten yang spesifik, natural, dan benar-benar menjawab kebutuhan bidang '.$seoFocus.'.',
+        'Pada akhirnya, website yang baik adalah sistem komunikasi yang dapat dirawat. Ia membantu orang yang baru mengenal bisnis, calon pelanggan yang sedang membandingkan, pelanggan lama yang membutuhkan informasi, dan tim internal yang ingin membagikan tautan resmi. Dengan fondasi desain, konten, SEO, dan analitik yang rapi, investasi website tidak berhenti pada saat peluncuran. Ia dapat menjadi aset yang terus memberikan nilai ketika bisnis memperbarui layanan, menambah bukti kerja, atau memasuki pasar baru.',
+        'Sebelum halaman dipublikasikan, kami memeriksa kembali konsistensi nama layanan, informasi kontak, tautan internal, teks alternatif gambar, tampilan tombol, dan keterbacaan di layar kecil. Pemeriksaan ini penting karena detail kecil dapat memengaruhi kepercayaan dan kemampuan pengguna untuk menyelesaikan tindakan. Kami juga menjaga agar klaim yang tampil dapat dipertanggungjawabkan, harga atau cakupan layanan tidak membingungkan, dan informasi yang berubah dapat diperbarui tanpa merusak struktur halaman. Hasil akhirnya adalah LP yang terasa lengkap bagi pengguna, relevan bagi mesin pencari, dan siap menjadi titik awal pengembangan digital berikutnya.',
+    ];
     $iconPaths = [
         'building' => '<path d="M4 21h16M6 21V5l6-3 6 3v16M9 8h1m4 0h1m-6 4h1m4 0h1m-6 4h1m4 0h1M10 21v-3h4v3"/>',
         'cursor' => '<path d="m5 3 14 9-6 2-3 6L5 3Z"/>',
@@ -37,15 +91,24 @@
 @section('title', $data['meta_title'])
 @section('meta_description', $data['meta_description'])
 @section('canonical_url', $canonicalUrl)
+@section('og_image', $imageUrl)
 
 @section('head_extra')
     <script type="application/ld+json">{!! json_encode([
         '@context' => 'https://schema.org', '@type' => 'Service', 'name' => $data['title'],
-        'serviceType' => $data['title'], 'description' => $data['meta_description'], 'url' => $canonicalUrl,
+        'serviceType' => $data['title'], 'description' => $data['meta_description'], 'url' => $canonicalUrl, 'image' => $imageUrl,
         'provider' => ['@type' => 'Person', 'name' => 'Tri Marzuki', 'url' => url('/'), 'telephone' => '+'.$waNumber],
         'areaServed' => 'Solo, Surakarta, dan Soloraya',
     ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
     <script type="application/ld+json">{!! json_encode($faqSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
+    <script type="application/ld+json">{!! json_encode([
+        '@context' => 'https://schema.org', '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Jasa Website', 'item' => $mainUrl],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Contoh Desain Website', 'item' => $galleryUrl],
+            ['@type' => 'ListItem', 'position' => 3, 'name' => $data['title'], 'item' => $canonicalUrl],
+        ],
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
 @endsection
 
 @section('styles')
@@ -68,6 +131,7 @@
     .jwc-btn-primary { color:var(--ink); background:var(--gold); }
     .jwc-btn-ghost { color:#fff; border:1px solid rgba(232,201,130,.5); }
     .jwc-visual { position:relative; min-height:310px; display:grid; place-items:center; }
+    .jwc-hero-image { position:absolute; inset:12px 0 auto; width:100%; height:280px; border:1px solid rgba(232,201,130,.35); border-radius:18px; object-fit:cover; box-shadow:0 24px 60px rgba(0,0,0,.3); opacity:.92; }
     .jwc-orbit { width:min(100%,380px); aspect-ratio:1; display:grid; place-items:center; border:1px solid rgba(232,201,130,.35); border-radius:50%; animation:jwc-float 7s ease-in-out infinite; }
     .jwc-orbit:before,.jwc-orbit:after { content:""; position:absolute; width:240px; height:240px; border:1px solid rgba(232,201,130,.22); border-radius:50%; }
     .jwc-orbit:after { width:150px; height:150px; }
@@ -85,6 +149,8 @@
     .jwc-section-heading { max-width:760px; }
     .jwc-section h2 { margin:10px 0 15px; font-size:clamp(1.8rem,3vw,2.7rem); line-height:1.1; letter-spacing:-.04em; }
     .jwc-muted { color:var(--muted); line-height:1.75; }
+    .jwc-long-content { max-width:850px; margin-top:28px; }
+    .jwc-long-content p { margin:0 0 20px; color:var(--muted); font-size:1rem; line-height:1.85; }
     .jwc-benefits { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:30px; }
     .jwc-benefit { padding:22px; border:1px solid var(--line); border-radius:15px; background:#fff; box-shadow:0 8px 22px rgba(21,37,63,.05); }
     .jwc-benefit svg { width:22px; height:22px; margin-bottom:16px; color:var(--accent); fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
@@ -131,6 +197,7 @@
                 </div>
             </div>
             <div class="jwc-visual" aria-hidden="true">
+                <img class="jwc-hero-image" src="{{ $imageUrl }}" alt="Ilustrasi desain {{ $data['title'] }}" width="1200" height="760" fetchpriority="high">
                 <div class="jwc-orbit"><div class="jwc-icon"><svg viewBox="0 0 24 24">{!! $icon !!}</svg></div></div>
                 <div class="jwc-note"><strong>Juki approach</strong><small>Strategi, visual, SEO, dan CTA disusun untuk tujuan bisnis yang nyata.</small></div>
             </div>
@@ -176,6 +243,17 @@
                 <div class="jwc-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Struktur responsive, SEO-ready, dan CTA jelas.</span></div>
                 <div class="jwc-actions"><a class="jwc-btn jwc-btn-primary" href="{{ $whatsappUrl }}">Mulai konsultasi →</a><a class="jwc-btn jwc-btn-ghost" href="{{ $mainUrl }}">Lihat layanan utama</a></div>
             </aside>
+        </div>
+    </section>
+
+    <section class="jwc-section jwc-section-alt" aria-labelledby="seo-content-title">
+        <div class="jwc-container">
+            <div class="jwc-section-heading"><span class="jwc-eyebrow" style="color:var(--accent)">Panduan lengkap</span><h2 id="seo-content-title">Membangun website {{ strtolower($data['title']) }} yang siap dipakai untuk tumbuh.</h2></div>
+            <div class="jwc-long-content">
+                @foreach($longContent as $paragraph)
+                    <p>{{ $paragraph }}</p>
+                @endforeach
+            </div>
         </div>
     </section>
 

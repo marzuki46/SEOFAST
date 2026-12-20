@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Juki UMKM & KULINER website design</title>
+  <desc id="desc">Infographic preview for Local food business story</desc>
+  <rect width="1200" height="760" fill="#101d32"/>
+  <circle cx="1040" cy="-40" r="300" fill="#b45309" opacity=".26"/>
+  <circle cx="1040" cy="-40" r="220" fill="none" stroke="#e8c982" stroke-opacity=".45" stroke-width="2"/>
+  <text x="70" y="86" fill="#e8c982" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">JUKI WEB DESIGN LIBRARY</text>
+  <text x="70" y="180" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700">UMKM & KULINER</text>
+  <text x="70" y="224" fill="#dbe4ef" font-family="Arial,sans-serif" font-size="24">Local food business story</text>
+  <rect x="70" y="280" width="1060" height="390" rx="20" fill="#fff"/>
+  <rect x="70" y="280" width="1060" height="46" rx="20" fill="#eef2f7"/>
+  <circle cx="96" cy="303" r="6" fill="#94a3b8"/><circle cx="116" cy="303" r="6" fill="#cbd5e1"/><circle cx="136" cy="303" r="6" fill="#e2e8f0"/>
+  <rect x="175" y="298" width="260" height="10" rx="5" fill="#dbe4ef"/>
+  <rect x="120" y="365" width="450" height="22" rx="11" fill="#15253f"/>
+  <rect x="120" y="405" width="330" height="14" rx="7" fill="#cbd5e1"/>
+  <rect x="120" y="430" width="390" height="14" rx="7" fill="#e2e8f0"/>
+  <rect x="120" y="480" width="150" height="42" rx="9" fill="#b45309"/>
+  <rect x="640" y="355" width="390" height="230" rx="16" fill="#b45309" opacity=".9"/>
+  <path d="M690 530 790 420l85 72 70-90 85 116" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="120" y="575" width="910" height="14" rx="7" fill="#edf2f7"/>
+  <rect x="120" y="610" width="720" height="14" rx="7" fill="#edf2f7"/>
+  <text x="70" y="720" fill="#e8c982" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">MOBILE-FIRST · SEO-READY · CONVERSION-LED</text>
+</svg>
