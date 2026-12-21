@@ -147,11 +147,30 @@ html:has(#enterprise){scroll-padding-top:80px}
 #enterprise .me-compare-links a:hover{color:var(--accent)}
 #enterprise .me-compare-links em{display:block;font-size:13px;font-weight:400;color:#6B7280;font-style:normal}
 
-/* Footer */
-#enterprise footer{padding:80px 0 36px;font-size:15px}
-#enterprise footer p{margin:36px 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);color:#9CA3AF}
-#enterprise footer a{color:var(--light);text-decoration:none}
-#enterprise footer a:hover{color:var(--accent)}
+/* Footer Nexus Enterprise */
+#enterprise .me-enterprise-footer{background:#0F172A;color:#94A3B8;padding:80px 0 40px;border-top:1px solid rgba(255,255,255,0.08);margin-top:0;padding-bottom:100px}
+#enterprise .me-footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.25fr;gap:48px;margin-bottom:60px}
+#enterprise .me-footer-col h4{color:white;font-size:16px;font-weight:700;margin-bottom:20px;letter-spacing:-.01em}
+#enterprise .me-footer-col p{font-size:14px;color:#94A3B8;margin:12px 0 20px;line-height:1.6}
+#enterprise .me-footer-col ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+#enterprise .me-footer-col a{color:#CBD5E1;text-decoration:none;font-size:14px;transition:color .2s}
+#enterprise .me-footer-col a:hover{color:var(--accent)}
+#enterprise .me-footer-badge{display:inline-block;background:rgba(255,101,0,0.15);color:#FF8533;padding:4px 10px;border-radius:4px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+#enterprise .me-footer-btn{background:var(--accent);color:white;width:100%;justify-content:center;margin-bottom:12px;font-size:14px;min-height:44px}
+#enterprise .me-footer-btn:hover{background:#E05A00}
+#enterprise .me-footer-link{display:block;font-size:13px;color:#94A3B8;text-decoration:underline}
+#enterprise .me-footer-bottom{border-top:1px solid rgba(255,255,255,0.08);padding-top:32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;font-size:13px}
+#enterprise .me-footer-bottom p{margin:0;color:#94A3B8}
+#enterprise .me-footer-bottom a{color:white;text-decoration:underline}
+#enterprise .me-footer-legal{display:flex;gap:24px}
+
+@media(max-width:1023px){
+    #enterprise .me-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+}
+@media(max-width:759px){
+    #enterprise .me-footer-grid{grid-template-columns:1fr;gap:32px}
+    #enterprise .me-footer-bottom{flex-direction:column;align-items:flex-start}
+}
 
 @media(max-width:1023px){
     #enterprise .me-nav button:not([hidden]){display:block;order:3;min-height:44px;padding:8px 12px;cursor:pointer;background:var(--light);border:1px solid var(--rule);border-radius:6px;font-weight:600}

@@ -298,21 +298,46 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="me-dark">
+    <!-- Footer Nexus Enterprise -->
+    <footer class="me-enterprise-footer" aria-label="Footer Nexus Enterprise">
         <div class="me-wrap">
-            <div class="me-row">
-                <a class="me-brand" href="#enterprise">Nexus <span>Enterprise</span></a>
-                <nav aria-label="Menu bawah" class="me-row">
-                    @foreach($links as $id=>$label)<a href="#{{ $id }}">{{ $label }}</a>@endforeach
-                    <a href="#kontak">Kontak</a>
-                </nav>
+            <div class="me-footer-grid">
+                <div class="me-footer-col">
+                    <a class="me-brand" href="#enterprise">Nexus <span>Enterprise</span></a>
+                    <p>Infrastruktur digital berstandar industri untuk mendukung operasional multi-unit dan holding korporasi.</p>
+                    <span class="me-footer-badge">Demo Template · Ilustrasi Fiktif</span>
+                </div>
+                <div class="me-footer-col">
+                    <h4>Arsitektur & Solusi</h4>
+                    <ul>
+                        <li><a href="#solusi">Solusi Korporat</a></li>
+                        <li><a href="#unit">Unit Bisnis</a></li>
+                        <li><a href="#produk">Produk & Sistem</a></li>
+                        <li><a href="#alur">Alur Kerja</a></li>
+                    </ul>
+                </div>
+                <div class="me-footer-col">
+                    <h4>Tata Kelola & Dokumen</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ & Bantuan</a></li>
+                        <li><a href="#faq">Keamanan & SLA</a></li>
+                        <li><a href="#faq">Kepatuhan ISO 27001</a></li>
+                        <li><a href="#faq">Status Sistem</a></li>
+                    </ul>
+                </div>
+                <div class="me-footer-col">
+                    <h4>Akses & Pemesanan</h4>
+                    <p>Ingin sistem seperti ini untuk perusahaan Anda? Diskusikan dengan tim Juki.</p>
+                    <a href="#kontak" class="me-button me-footer-btn">Jadwalkan Demo</a>
+                    <a href="{{ $category }}" class="me-footer-link">← Galeri Company Profile</a>
+                </div>
             </div>
-            <p>Nexus Enterprise dan seluruh atributnya adalah ilustrasi fiktif untuk keperluan demonstrasi desain.</p>
-            <div class="me-row">
-                <span>© {{ date('Y') }} Juki</span>
-                <a href="{{ $category }}">Galeri Company Profile</a>
-                <a href="{{ $website }}">Jasa pembuatan website Juki ↗</a>
+            <div class="me-footer-bottom">
+                <p>© {{ date('Y') }} Nexus Enterprise (Ilustrasi Fiktif). Dikembangkan sebagai contoh desain oleh <a href="{{ $website }}">Jasa Pembuatan Website Juki</a>.</p>
+                <div class="me-footer-legal">
+                    <a href="{{ $website }}">Sitemap</a>
+                    <a href="{{ $website }}">Kebijakan Privasi</a>
+                </div>
             </div>
         </div>
     </footer>
