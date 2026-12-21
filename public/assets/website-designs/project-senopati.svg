@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">Senopati Private Gallery Detail</title>
+<desc id="desc">Travertine stone and black steel gallery interior photography simulation</desc>
+<rect width="800" height="500" fill="#D9D3C8"/>
+<rect x="50" y="50" width="700" height="400" fill="#242521"/>
+<path d="M100 80h600v340H100z" fill="#3D3E3A"/>
+<rect x="150" y="130" width="500" height="240" fill="#A58B68" opacity="0.8"/>
+<text x="190" y="220" fill="#F3F0E9" font-family="Cormorant Garamond,serif" font-size="32" font-weight="700">TRAVERTINE</text>
+<text x="190" y="260" fill="#F3F0E9" font-family="Cormorant Garamond,serif" font-size="32" font-weight="700" font-style="italic">& BLACK STEEL</text>
+<text x="190" y="310" fill="#D9D3C8" font-family="Manrope,sans-serif" font-size="13" letter-spacing="2">JAKARTA PUSAT · GALLERY</text>
+</svg>

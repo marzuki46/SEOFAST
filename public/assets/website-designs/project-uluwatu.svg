@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">Uluwatu Cliff Pavilion Detail</title>
+<desc id="desc">Cantilevered limestone pavilion over Indian Ocean photography simulation</desc>
+<rect width="800" height="500" fill="#242521"/>
+<rect x="50" y="50" width="700" height="400" fill="#D9D3C8"/>
+<path d="M80 80h640v340H80z" fill="#A58B68" opacity="0.85"/>
+<rect x="130" y="130" width="540" height="240" fill="#242521" opacity="0.9"/>
+<text x="170" y="220" fill="#F3F0E9" font-family="Cormorant Garamond,serif" font-size="32" font-weight="700">CANTILEVERED</text>
+<text x="170" y="260" fill="#F3F0E9" font-family="Cormorant Garamond,serif" font-size="32" font-weight="700" font-style="italic">CLIFF PAVILION</text>
+<text x="170" y="310" fill="#D9D3C8" font-family="Manrope,sans-serif" font-size="13" letter-spacing="2">BALI · HOSPITALITY</text>
+</svg>

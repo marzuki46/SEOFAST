@@ -1,21 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
 <title id="title">Aurelia Studio Editorial Luxury Architecture</title>
-<desc id="desc">Editorial architecture showcase in warm ivory, charcoal, and muted bronze</desc>
-<rect width="1200" height="760" fill="#F3F0E9"/>
-<rect width="1200" height="80" fill="#F3F0E9" stroke="#E5E1D8"/>
-<text x="70" y="48" fill="#242521" font-family="Cormorant Garamond,serif" font-size="22" font-weight="700" letter-spacing="3">AURELIA STUDIO</text>
-<text x="70" y="65" fill="#66645E" font-family="Manrope,sans-serif" font-size="9" font-weight="600" letter-spacing="4">ARCHITECTURE PRACTICE</text>
-<text x="940" y="48" fill="#A58B68" font-family="Manrope,sans-serif" font-size="13" font-weight="600" letter-spacing="2">PROJECTS · PHILOSOPHY</text>
-<rect x="70" y="130" width="1060" height="550" fill="#D9D3C8" stroke="#E5E1D8"/>
-<rect x="130" y="190" width="480" height="430" fill="#242521"/>
-<text x="170" y="270" fill="#F3F0E9" font-family="Cormorant Garamond,serif" font-size="36" font-weight="600">The Monolith</text>
-<text x="170" y="312" font-family="Cormorant Garamond,serif" font-size="36" font-weight="600" font-style="italic" fill="#A58B68">Residence</text>
-<text x="170" y="375" fill="#D9D3C8" font-family="Manrope,sans-serif" font-size="13" letter-spacing="2">JAKARTA SELATAN · 2025</text>
-<text x="170" y="440" fill="#A3A19B" font-family="Manrope,sans-serif" font-size="14" width="380">An exploration of exposed concrete, natural light, and private landscape.</text>
-<rect x="660" y="190" width="410" height="430" fill="#F3F0E9" stroke="#E5E1D8"/>
-<text x="705" y="270" fill="#242521" font-family="Cormorant Garamond,serif" font-size="32" font-weight="600">Spaces designed to</text>
-<text x="705" y="315" fill="#A58B68" font-family="Cormorant Garamond,serif" font-size="32" font-weight="600" font-style="italic">stand beyond time.</text>
-<text x="705" y="380" fill="#66645E" font-family="Manrope,sans-serif" font-size="15" line-height="1.6">Architectural experiences through material honesty, rigorous proportion, and light.</text>
-<rect x="705" y="470" width="190" height="48" fill="#A58B68"/>
-<text x="740" y="501" fill="#FFFFFF" font-family="Manrope,sans-serif" font-size="12" font-weight="700" letter-spacing="2">EXPLORE WORKS</text>
+<desc id="desc">High-end editorial architectural photography in warm ivory and travertine tones</desc>
+<defs>
+<linearGradient id="overlay" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#242521" stop-opacity="0.1"/>
+<stop offset="100%" stop-color="#242521" stop-opacity="0.65"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="760" fill="#D9D3C8"/>
+<!-- Architectural Concrete & Glass Massing Simulation -->
+<rect x="0" y="0" width="1200" height="760" fill="#242521"/>
+<rect x="80" y="80" width="1040" height="600" fill="#3D3E3A"/>
+<rect x="140" y="140" width="450" height="480" fill="#A58B68" opacity="0.85"/>
+<rect x="620" y="140" width="440" height="480" fill="#F3F0E9" opacity="0.92"/>
+<rect x="670" y="190" width="340" height="380" fill="#242521"/>
+<!-- Atmospheric Lighting Overlay -->
+<rect width="1200" height="760" fill="url(#overlay)"/>
+<!-- Editorial Typography & Framing -->
+<text x="180" y="260" fill="#F3F0E9" font-family="Cormorant Garamond,serif" font-size="44" font-weight="600">The Monolith Residence</text>
+<text x="180" y="310" fill="#D9D3C8" font-family="Manrope,sans-serif" font-size="14" font-weight="600" letter-spacing="4">JAKARTA SELATAN · 2025</text>
+<path d="M180 350h200v2H180z" fill="#A58B68"/>
+<text x="710" y="270" fill="#F3F0E9" font-family="Cormorant Garamond,serif" font-size="36" font-style="italic">Raw concrete & light.</text>
+<text x="710" y="325" fill="#D9D3C8" font-family="Manrope,sans-serif" font-size="15" font-weight="400" width="280">Exposed structural massing designed for tropical microclimate harmony.</text>
+<rect x="710" y="420" width="180" height="45" fill="#A58B68"/>
+<text x="745" y="448" fill="#FFFFFF" font-family="Manrope,sans-serif" font-size="12" font-weight="700" letter-spacing="2">EXPLORE CASE</text>
 </svg>
