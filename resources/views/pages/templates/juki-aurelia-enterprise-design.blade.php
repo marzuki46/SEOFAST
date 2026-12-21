@@ -71,7 +71,7 @@
             'img' => asset('assets/website-designs/project-menteng.svg'),
             'client_brief' => 'Adaptive reuse of a 1920s Dutch colonial heritage building into a contemporary private investment headquarters.',
             'concept' => 'Preserving exterior heritage facade while carving out an ultra-minimalist interior core wrapped in warm vertical teak battens.',
-            'monolith' => 'Restored brick masonry, recycled teak timber, terrazzo flooring, and brushed brass fixtures.'
+            'material' => 'Restored brick masonry, recycled teak timber, terrazzo flooring, and brushed brass fixtures.'
         ],
     ];
 
