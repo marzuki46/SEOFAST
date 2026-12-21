@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'company-profile' => [
+        ['name' => 'Corporate Editorial', 'audience' => 'Perusahaan & B2B', 'description' => 'Narasi perusahaan dengan studi kasus dan kapabilitas sebagai fokus utama.', 'accent' => '#c79a52', 'layout' => 'editorial'],
+        ['name' => 'Industrial Authority', 'audience' => 'Manufaktur & industri', 'description' => 'Tegas, teknis, dan kuat untuk membangun rasa aman di pembelian B2B.', 'accent' => '#31556f', 'layout' => 'industrial'],
+        ['name' => 'B2B Capability', 'audience' => 'Vendor & supplier', 'description' => 'Struktur layanan, kapasitas, sertifikasi, dan alur quotation yang jelas.', 'accent' => '#1b806d', 'layout' => 'capability'],
+        ['name' => 'Executive Minimal', 'audience' => 'Konsultan & holding', 'description' => 'Ruang putih, pesan singkat, dan profil eksekutif yang berwibawa.', 'accent' => '#27354a', 'layout' => 'minimal'],
+        ['name' => 'Modern Enterprise', 'audience' => 'Teknologi & enterprise', 'description' => 'Sistem visual modern untuk produk kompleks dan banyak unit bisnis.', 'accent' => '#6256a8', 'layout' => 'enterprise'],
+        ['name' => 'Trust Architecture', 'audience' => 'Arsitektur & konstruksi', 'description' => 'Portofolio proyek menjadi bukti utama dengan detail yang terukur.', 'accent' => '#b86d43', 'layout' => 'project'],
+        ['name' => 'Service Matrix', 'audience' => 'Jasa profesional', 'description' => 'Membantu pengunjung memilih layanan berdasarkan kebutuhan mereka.', 'accent' => '#287b9a', 'layout' => 'matrix'],
+        ['name' => 'Tender Ready', 'audience' => 'Kontraktor & vendor', 'description' => 'Profil digital yang siap mendukung proses pra-kualifikasi dan tender.', 'accent' => '#8b6e38', 'layout' => 'tender'],
+        ['name' => 'Local Corporate', 'audience' => 'Bisnis Solo Raya', 'description' => 'Profesional, dekat, dan kuat untuk perusahaan dengan pasar lokal.', 'accent' => '#3e7d58', 'layout' => 'local'],
+        ['name' => 'Dark Boardroom', 'audience' => 'Brand premium', 'description' => 'Kontras gelap dan tipografi elegan untuk positioning kelas atas.', 'accent' => '#a37a45', 'layout' => 'dark'],
+    ],
+    'landing-page' => ['Conversion Focus', 'Product Launch', 'Lead Magnet', 'Premium Offer', 'Problem Solution', 'Webinar Funnel', 'Property Ads', 'Event Registration', 'WhatsApp First', 'High Contrast CTA'],
+    'toko-online' => ['Commerce Grid', 'Boutique Store', 'Catalog First', 'Marketplace Plus', 'Product Story', 'Flash Sale', 'Wholesale B2B', 'Lifestyle Shop', 'Minimal Checkout', 'Premium Catalog'],
+    'umkm-kuliner' => ['Cafe Menu', 'Local Kitchen', 'Bakery Story', 'Dark Dining', 'Fresh Market', 'Food Delivery', 'Coffee Roastery', 'Catering Lead', 'Product Shelf', 'Heritage Culinary'],
+    'portfolio-kreatif' => ['Art Direction', 'Case Study Grid', 'Editorial Portfolio', 'Bold Studio', 'Monochrome Works', 'Motion Story', 'Grid Gallery', 'Personal Brand', 'Creative Lab', 'Luxury Portfolio'],
+    'hotel-travel' => ['Boutique Hotel', 'Villa Escape', 'Resort Journal', 'Travel Agency', 'Umrah Travel', 'Adventure Trip', 'City Hotel', 'Booking First', 'Destination Guide', 'Eco Stay'],
+    'properti-kontraktor' => ['Property Listing', 'Architect Studio', 'Construction Proof', 'Interior Gallery', 'Real Estate Luxury', 'Developer Launch', 'Project Timeline', 'Material Detail', 'Contractor Local', 'Smart Residence'],
+    'klinik-kesehatan' => ['Clinic Care', 'Doctor Profile', 'Hospital Trust', 'Dental Practice', 'Beauty Clinic', 'Laboratory', 'Mental Wellness', 'Appointment First', 'Health Education', 'Family Care'],
+    'sekolah-pendidikan' => ['Modern School', 'Islamic Academy', 'Campus Portal', 'Course Landing', 'Parent Information', 'Student Life', 'Admission First', 'Vibrant Kids', 'Vocational Lab', 'Academic Minimal'],
+    'desa-organisasi' => ['Village Portal', 'Tourism Village', 'Community Hub', 'Foundation Trust', 'Public Information', 'Nonprofit Story', 'Local Directory', 'Cooperative Service', 'Green Village', 'Organization Profile'],
+    'otomotif-rental' => ['Auto Service', 'Rental Fleet', 'Car Dealer', 'Motor Workshop', 'Detailing Studio', 'Classic Garage', 'Commercial Fleet', 'Booking Rental', 'Performance Garage', 'Local Auto Care'],
+    'wedding-event' => ['Wedding Journal', 'Modern Invitation', 'Floral Ceremony', 'Luxury Event', 'Conference Hub', 'Concert Ticket', 'Organizer Portfolio', 'Elegant RSVP', 'Cultural Wedding', 'Minimal Celebration'],
+    'media-berita' => ['Newsroom', 'Magazine Grid', 'Local News', 'Business Daily', 'Tech Journal', 'Culture Media', 'Investigative Desk', 'Video News', 'Newsletter Hub', 'Niche Publication'],
+    'profesional-konsultan' => ['Consulting Authority', 'Law Firm Trust', 'Tax Advisor', 'Notary Office', 'HR Partner', 'Executive Coach', 'Accounting Firm', 'Legal Minimal', 'Advisory Journal', 'Professional Local'],
+    'logistik-distributor' => ['Logistics Network', 'Courier Tracking', 'Warehouse Flow', 'Distributor Catalog', 'Supply Chain', 'Fleet Operations', 'B2B Supplier', 'Cold Chain', 'Regional Delivery', 'Industrial Logistics'],
+];

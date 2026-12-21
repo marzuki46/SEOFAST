@@ -71,7 +71,7 @@ class PageController extends Controller
             $template = 'default';
         }
 
-        $standalone = ['juki-landing', 'juki-about', 'juki-services', 'juki-service-detail', 'juki-website-showcase', 'juki-website-category'];
+        $standalone = ['juki-landing', 'juki-about', 'juki-services', 'juki-service-detail', 'juki-website-showcase', 'juki-website-category', 'juki-company-profile-category'];
         if (in_array($template, $standalone, true)) {
             if ($template === 'juki-service-detail' && trim($page->slug, '/') === 'jasa/website') {
                 return view('pages.templates.juki-website-service', compact('page'));
