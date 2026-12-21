@@ -40,7 +40,7 @@
     ];
     $solutions = [
         ['Skala Multi-Unit', 'Setiap anak perusahaan dapat mengelola katalog dan operasional masing-masing di bawah satu domain utama.', 'M8 9l3 3-3 3'],
-        ['Keamanan Berlapis', 'Enskripsi end-to-end, manajemen akses berbasis peran (RBAC), serta pencatatan audit aktivitas sistem.', 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'],
+        ['Keamanan Berlapis', 'Enkripsi end-to-end, manajemen akses berbasis peran (RBAC), serta pencatatan audit aktivitas sistem.', 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'],
         ['Integrasi API', 'Menghubungkan sistem ERP lama, sistem pembayaran, dan perangkat IoT di pabrik tanpa gangguan.', 'M18 10h-1.26A8 8 0 1 0 9 20h9a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1z'],
         ['Performa Tinggi', 'Pemuatan halaman kilat dengan caching terdistribusi untuk melayani puluhan ribu pengguna bersamaan.', 'M13 2L3 14h9l-1 8 10-12h-9l1-8z']
     ];
@@ -66,8 +66,8 @@
 @section('canonical_url', $canonical)
 @section('og_image', $assets.'/enterprise-preview.jpg')
 @section('schema_markup')
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
-    <link rel="stylesheet" href="{{ $assets }}/enterprise.css?v=ent2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="{{ $assets }}/enterprise.css?v=ent3">
     <script type="application/ld+json">{!! json_encode(['@context'=>'https://schema.org','@graph'=>$graph], JSON_HEX_TAG | JSON_UNESCAPED_SLASHES) !!}</script>
 @endsection
 @section('content')
@@ -99,15 +99,16 @@
     <!-- Hero Section -->
     <header class="me-wrap me-hero">
         <div>
-            <small lang="en">INDUSTRIAL GRADE DIGITAL INFRASTRUCTURE</small>
+            <div class="me-hero-badge" lang="en">INDUSTRIAL GRADE DIGITAL INFRASTRUCTURE</div>
             <h1>Sistem terpadu untuk skala korporasi.</h1>
             <p>Mendukung operasional banyak unit bisnis dengan arsitektur tangguh, kendali terpusat, dan keandalan tingkat tinggi untuk menghadapi kompleksitas pasar modern.</p>
             <div class="me-row me-actions">
-                <a class="me-button" href="#kontak">Diskusikan Kebutuhan Korporat</a>
+                <a class="me-button me-btn-primary" href="#kontak">Diskusikan Kebutuhan Korporat</a>
                 <a class="me-text" href="#solusi">Pelajari Arsitektur ↓</a>
             </div>
         </div>
-        <figure>
+        <figure class="me-hero-figure">
+            <div class="me-ambient-glow" aria-hidden="true"></div>
             <img src="{{ $assets }}/core.webp" srcset="{{ $assets }}/core-sm.webp 640w, {{ $assets }}/core.webp 1280w" sizes="(max-width:899px) 90vw, (max-width:1511px) 41vw, 612px" width="1280" height="1440" fetchpriority="high" loading="eager" alt="Ruang server enterprise dengan rak perangkat keras dan lampu indikator aktif">
         </figure>
     </header>
@@ -147,7 +148,7 @@
         </div>
     </section>
 
-    <!-- Unit Bisnis (01-03) -->
+    <!-- Unit Bisnis (01-03) Editorial Layout -->
     <section class="me-space me-light" id="unit">
         <div class="me-wrap">
             <div class="me-section-header">
@@ -155,11 +156,13 @@
                 <h2>Sinkronisasi penuh dari hulu hingga hilir.</h2>
                 <p>Bagaimana modul kami menghubungkan berbagai lini bisnis dalam satu ekosistem yang terkoordinasi.</p>
             </div>
-            <div class="me-units">
+            <div class="me-units-editorial">
                 @foreach($units as [$photo, $name, $alt, $text])
-                    <article class="me-unit-card">
-                        <figure><img src="{{ $assets }}/{{ $photo }}.webp" srcset="{{ $assets }}/{{ $photo }}-sm.webp 420w, {{ $assets }}/{{ $photo }}.webp 840w" sizes="(max-width:759px) 90vw, 30vw" width="840" height="560" loading="lazy" decoding="async" alt="{{ $alt }}"></figure>
-                        <div>
+                    <article class="me-editorial-card @if($loop->iteration % 2 == 0) me-reverse @endif">
+                        <figure>
+                            <img src="{{ $assets }}/{{ $photo }}.webp" srcset="{{ $assets }}/{{ $photo }}-sm.webp 420w, {{ $assets }}/{{ $photo }}.webp 840w" sizes="(max-width:759px) 90vw, 45vw" width="840" height="560" loading="lazy" decoding="async" alt="{{ $alt }}">
+                        </figure>
+                        <div class="me-editorial-content">
                             <span>0{{ $loop->iteration }}</span>
                             <h3>{{ $name }}</h3>
                             <p>{{ $text }}</p>
@@ -170,7 +173,7 @@
         </div>
     </section>
 
-    <!-- Produk & Sistem (Interactive Tab / Bento Grid) -->
+    <!-- Produk & Sistem (Interactive Bento Tab) -->
     <section class="me-wrap me-space" id="produk">
         <div class="me-section-header">
             <small>Produk & sistem</small>
@@ -215,7 +218,7 @@
         </div>
     </section>
 
-    <!-- Alur Kerja (01-04) -->
+    <!-- Alur Kerja (01-04) Process Flow -->
     <section class="me-wrap me-space" id="alur">
         <div class="me-section-header">
             <small>Alur kerja</small>
@@ -268,9 +271,25 @@
                 <label>Email bisnis<input name="Email" type="email" autocomplete="email" required maxlength="140"></label>
                 <label>Kebutuhan sistem<select name="Kebutuhan" required><option value="">Pilih kebutuhan</option><option>Website holding baru</option><option>Sistem portal multi-unit</option><option>Integrasi ERP & API</option><option>Modernisasi web korporat</option></select></label>
                 <label>Pesan<textarea name="Pesan" rows="4" maxlength="750" required></textarea></label>
-                <button class="me-button">Kirim ke WhatsApp Juki ↗</button>
+                <button class="me-button me-btn-primary">Kirim ke WhatsApp Juki ↗</button>
             </form>
             <a class="me-text" id="me-direct" href="{{ $wa }}">Hubungi Juki lewat WhatsApp ↗</a>
+        </div>
+    </section>
+
+    <!-- Pre-Footer Strong CTA Section -->
+    <section class="me-prefooter-cta">
+        <div class="me-wrap">
+            <div class="me-cta-box">
+                <div class="me-ambient-glow" aria-hidden="true"></div>
+                <small>Transformasi Digital</small>
+                <h2>Infrastruktur Digital yang Tepat Dimulai dari Perencanaan yang Matang.</h2>
+                <p>Konsultasikan kebutuhan website, sistem informasi, dan integrasi digital perusahaan Anda bersama tim Juki.</p>
+                <div class="me-row me-actions" style="justify-content:center;margin-top:32px;">
+                    <a href="#kontak" class="me-button me-btn-primary">Konsultasi Sekarang</a>
+                    <a href="{{ $category }}" class="me-button me-btn-outline">Lihat Layanan Kami</a>
+                </div>
+            </div>
         </div>
     </section>
 
