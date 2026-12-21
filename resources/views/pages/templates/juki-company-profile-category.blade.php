@@ -115,6 +115,8 @@
     .cp-design-body small { color:var(--design-accent); font-size:.66rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
     .cp-design-body h3 { margin:6px 0 6px; font-size:.96rem; line-height:1.15; }
     .cp-design-body p { min-height:44px; margin:0; color:var(--cp-muted); font-size:.72rem; line-height:1.45; }
+    .cp-design-body a { display:inline-flex; margin-top:12px; color:var(--cp-ink); font-size:.72rem; font-weight:800; text-decoration:none; }
+    .cp-design-body a:hover { color:var(--cp-blue); text-decoration:underline; text-underline-offset:4px; }
     .cp-process { display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:42px; border-top:1px solid var(--cp-line); }
     .cp-process-step { padding:25px 22px 0 0; border-right:1px solid var(--cp-line); }
     .cp-process-step:not(:first-child) { padding-left:22px; }
@@ -214,7 +216,7 @@
                     @endphp
                     <article class="cp-design" style="--design-accent:{{ $designAccent }}">
                         <div class="cp-design-preview" aria-hidden="true"><div class="cp-design-browser"><div class="cp-design-browser-bar"></div><div class="cp-design-layout"><div class="cp-design-copy"><i></i><i></i><b></b></div><div class="cp-design-shape"></div><div class="cp-design-lines"><i></i><i></i></div></div></div></div>
-                        <div class="cp-design-body"><small>Direction {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }} · {{ $designAudience }}</small><h3>{{ $designName }}</h3><p>{{ $designDescription }}</p></div>
+                        <div class="cp-design-body"><small>Direction {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }} · {{ $designAudience }}</small><h3>{{ $designName }}</h3><p>{{ $designDescription }}</p>@if($index === 0)<a href="{{ url('/jasa/website/contoh-desain/company-profile/corporate-editorial') }}">Open this direction →</a>@endif</div>
                     </article>
                 @endforeach
             </div>
