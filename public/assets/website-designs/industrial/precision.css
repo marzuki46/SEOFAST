@@ -1,0 +1,120 @@
+body:has(#ia) > :is(header,footer,.glow-orb), body:has(#ia) > div:has(#juki-chat-panel) {display:none}
+html:has(#ia){scroll-padding-top:86px}
+#ia {
+    --carbon:#171D24; --metal:#27333D; --orange:#F58A24; --steel:#D4D9DC; --paper:#F2F3F1;
+    --mono:'IBM Plex Mono',monospace;
+    font:16px/1.6 Inter,sans-serif; color:var(--carbon); background:white; overflow-wrap:anywhere;
+}
+#ia :focus-visible {outline:3px solid #1476cd; outline-offset:4px; box-shadow:0 0 0 4px white}
+#ia .wrap {width:min(1320px,91%);margin:auto}
+#ia .band {padding-block:clamp(50px,7vw,104px);border-bottom:1px solid var(--steel)}
+#ia .light {background:var(--paper)}
+#ia .dark {background-color:var(--carbon);color:white}
+#ia :is(h1,h2,h3,strong,.brand) {font-family:'IBM Plex Sans',sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.035em}
+#ia h1 {font-size:clamp(54px,6.6vw,98px);line-height:.98;letter-spacing:-.055em;margin:24px 0}
+#ia h2 {font-size:clamp(34px,4vw,58px);margin:14px 0 30px;text-wrap:balance}
+#ia h3 {font-size:clamp(22px,2vw,30px);margin-bottom:12px}
+#ia p {max-width:62ch;color:#475660}
+#ia .dark p {color:var(--steel)}
+#ia .tag,#ia figcaption,#ia dt {font:500 12px/1.5 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+#ia .tag {display:flex;align-items:center;gap:12px}
+#ia .tag:before {content:'';width:26px;height:3px;background:var(--orange)}
+#ia .dark .tag,#ia .accent {color:var(--orange)}
+#ia .row {display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#ia .grid,#ia .ia-metrics-grid {display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+#ia .grid>*,#ia .ia-metric-card {min-width:0}
+#ia .btn,#ia .toggle {display:inline-flex;justify-content:center;align-items:center;gap:20px;padding:14px 20px;min-height:48px;font-weight:700;font-size:14px;background:var(--orange);color:var(--carbon);cursor:pointer}
+#ia .ghost,#ia .toggle {background:none;color:white;border:1px solid #85919b}
+#ia .btn:hover {background:white;color:var(--carbon)}
+#ia .ia-nav {position:sticky;top:0;z-index:10;border-bottom:1px solid #43505b}
+#ia .ia-nav .wrap {min-height:74px;flex-wrap:nowrap}
+#ia .brand {display:flex;align-items:center;gap:12px;text-transform:uppercase;line-height:1;letter-spacing:.04em;font-size:15px}
+#ia .brand b {display:grid;place-items:center;width:44px;height:44px;background:var(--orange);color:var(--carbon);font-size:28px;letter-spacing:-.06em}
+#ia .links {display:flex;gap:clamp(15px,2.2vw,36px);font-weight:600;font-size:14px}
+#ia .links a,#ia footer a {padding:12px 0}
+#ia .links a:hover,#ia footer a:hover {color:var(--orange)}
+#ia .toggle {display:none}
+#ia .ia-hero {background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:54px 54px;padding:clamp(44px,4vw,70px) 0}
+#ia .ia-hero p {max-width:47ch;font-size:clamp(16px,1.25vw,19px)}
+#ia .actions {justify-content:start;margin-top:32px}
+#ia img {display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--metal);color:white}
+#ia figure {position:relative;margin:0}
+#ia figcaption {padding:13px 0;font-weight:500}
+#ia .ia-hero figure {align-self:stretch;display:flex;flex-direction:column}
+#ia .ia-hero img {flex:1;min-height:0}
+#ia .ia-hero figcaption {background:var(--metal);border-left:4px solid var(--orange);padding:13px 16px}
+#ia .metrics {background:var(--metal);color:white;border-bottom:4px solid var(--orange)}
+#ia .ia-metrics-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+#ia .ia-metric-card {padding:clamp(18px,2.4vw,36px) clamp(10px,2vw,32px);border-left:1px solid #48545d}
+#ia .ia-metric-card strong {display:block;font-size:clamp(26px,3vw,44px);margin:6px 0}
+#ia .ia-metric-card small {font-size:13px;color:var(--steel)}
+#ia .metrics dt {color:var(--orange);letter-spacing:.02em}
+#ia .copy {font-size:18px;align-self:center}
+#ia .copy p+p {margin-top:18px}
+#ia details {border-top:1px solid #abb4ba}
+#ia summary {display:flex;align-items:center;gap:16px;cursor:pointer;padding:24px 0;font:600 clamp(18px,2vw,26px)/1.25 'IBM Plex Sans',sans-serif}
+#ia summary::-webkit-details-marker {display:none}
+#ia summary:after {content:'+';margin-left:auto;color:#924409;font:24px var(--mono)}
+#ia details[open] summary:after {content:'−'}
+#ia summary svg {width:34px;flex:none;stroke:currentColor;stroke-width:1.4;fill:none}
+#ia details p {padding-bottom:24px}
+#ia .facilities {margin-top:32px;gap:14px}
+#ia .facilities img {aspect-ratio:5/4}
+#ia table {width:100%;table-layout:fixed;border-collapse:collapse}
+#ia th,#ia td {text-align:left;padding:18px 8px;border-bottom:1px solid #b4bdc3;vertical-align:top}
+#ia th {width:40%}
+#ia td {font:500 14px/1.6 var(--mono)}
+#ia .sectors h3 {margin-top:18px}
+#ia .case {margin-top:44px;align-items:center;border-top:1px solid #48545d;padding-top:36px}
+#ia .case h3,#ia .case p {margin-top:16px}
+#ia .case strong {display:block;font-size:36px;color:var(--orange);margin-top:22px}
+#ia .docs div {padding:20px 0;border-top:1px solid var(--steel)}
+#ia .docs dt {font-size:16px;margin-bottom:6px}
+#ia .steps {list-style:none;gap:0}
+#ia .steps li {border-left:1px solid #9baab3;padding:0 20px 32px}
+#ia .steps b {display:inline-block;background:var(--orange);padding:8px 14px;font:500 18px var(--mono);margin-bottom:20px}
+#ia form {gap:20px}
+#ia form[hidden] {display:none}
+#ia label {display:grid;grid-template-columns:minmax(0,1fr);gap:6px;font-size:14px;font-weight:600}
+#ia :is(input,select,textarea) {min-width:0;width:100%;border:1px solid #87959e;background:var(--metal);color:white;padding:12px;font:400 16px/1.45 Inter,sans-serif}
+#ia .wide {grid-column:1/-1}
+#ia footer {padding:42px 0;font-size:14px}
+#ia .credit {padding:14px 0;font-size:13px}
+#ia .credit a {text-decoration:underline}
+@media(min-width:680px){
+    #ia .pairs,#ia .facilities,#ia .sectors {grid-template-columns:repeat(2,minmax(0,1fr))}
+    #ia .steps {grid-template-columns:repeat(4,minmax(0,1fr))}
+    #ia .steps li {border:0;border-top:1px solid #9baab3;padding:0 16px 0 0}
+    #ia .steps b {margin-top:-1px}
+}
+@media(min-width:980px){
+    #ia .split {grid-template-columns:repeat(12,minmax(0,1fr))}
+    #ia .split>:first-child {grid-column:span 5}
+    #ia .split>:nth-child(2),#ia .split>noscript {grid-column:7/-1}
+    #ia .ia-hero .split {align-items:center}
+    #ia .ia-hero .split>:first-child {grid-column:span 6}
+    #ia .ia-hero img {height:0;min-height:410px}
+    #ia .ia-metrics-grid,#ia .facilities {grid-template-columns:repeat(4,minmax(0,1fr))}
+    #ia .sectors {grid-template-columns:repeat(3,minmax(0,1fr))}
+    #ia #projects article:nth-of-type(even) figure {order:1}
+}
+@media(max-width:1160px){
+    #ia .ia-nav .wrap {flex-wrap:wrap;gap:8px;padding-block:10px}
+    #ia .links {order:3;width:100%;flex-wrap:wrap;gap:0 16px}
+    #ia .toggle:not([hidden]) {display:flex;padding:8px 12px}
+    #ia .toggle[aria-expanded=false]:not([hidden])~.links {display:none}
+    #ia .ia-nav .btn {margin-left:auto;padding:10px 12px}
+    #ia .links a {min-height:46px}
+}
+@media(max-width:540px){
+    #ia .ia-nav .btn {display:none}
+    #ia .actions .btn {width:100%}
+    #ia .ia-metric-card dt {font-size:11px}
+    #ia .ia-hero figcaption {font-size:10px}
+}
+@media(max-width:335px){#ia .ia-metrics-grid {grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){
+    #ia .btn {transition:transform .2s}
+    #ia .btn:hover {transform:translateY(-2px)}
+}
+@media(prefers-reduced-motion:reduce){html:has(#ia){scroll-behavior:auto}}
