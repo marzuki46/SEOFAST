@@ -219,7 +219,8 @@
                         <div class="cp-design-body">
                             <small>Direction {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }} · {{ $designAudience }}</small>
                             <h3>{{ $designName }}</h3><p>{{ $designDescription }}</p>
-                            @php($direction = ['corporate-editorial', 'industrial-authority', 'b2b-capability', 'executive-minimal'][$index] ?? null)
+                            @php($slugs = ['corporate-editorial', 'industrial-authority', 'b2b-capability', 'executive-minimal', 'modern-enterprise'])
+                            @php($direction = $slugs[$index] ?? null)
                             @if($direction)
                                 <a href="{{ url('/jasa/website/contoh-desain/company-profile/'.$direction) }}">Open this direction →</a>
                             @endif
