@@ -3,32 +3,104 @@
 @php
     use App\Models\SystemSetting;
 
-    $siteName = SystemSetting::get('site_name', config('app.name', 'Juki'));
     $waNumber = SystemSetting::get('contact_inquiry_whatsapp', '6282213028718');
-    $mainUrl = url('/jasa/website');
     $categoryUrl = url('/jasa/website/contoh-desain/company-profile');
     $galleryUrl = url('/jasa/website/contoh-desain');
+    $mainUrl = url('/jasa/website');
     $canonicalUrl = url('/jasa/website/contoh-desain/company-profile/corporate-editorial');
-    $heroImage = asset('assets/website-designs/company-profile.svg');
-    $whatsappUrl = 'https://wa.me/'.$waNumber.'?text='.urlencode('Halo Tri Marzuki, saya tertarik dengan desain website Corporate Editorial untuk company profile perusahaan saya.');
-    $faq = [
-        ['q' => 'Untuk perusahaan seperti apa Corporate Editorial cocok?', 'a' => 'Konsep ini cocok untuk perusahaan B2B, manufaktur, vendor, konsultan, kontraktor, distributor, dan bisnis profesional yang perlu menjelaskan kapabilitas melalui narasi serta bukti kerja.'],
-        ['q' => 'Apakah desain ini bisa disesuaikan dengan brand perusahaan?', 'a' => 'Bisa. Struktur editorial dipertahankan, sedangkan warna, tipografi, foto, bahasa, dan komponen dapat disesuaikan dengan identitas perusahaan Anda.'],
-        ['q' => 'Apakah Corporate Editorial sudah termasuk SEO?', 'a' => 'Konsepnya disiapkan untuk struktur SEO: halaman layanan, industri, studi kasus, metadata, internal link, schema, dan CTA inquiry dapat dikembangkan sesuai scope proyek.'],
+    
+    $whatsappUrl = 'https://wa.me/'.$waNumber.'?text='.urlencode('Halo Northline Corporate, saya ingin mendiskusikan konsultasi bisnis dan strategi korporat B2B.');
+
+    $stats = [
+        ['num' => '15+', 'lbl' => 'Years of Experience', 'sub' => 'Established advisory'],
+        ['num' => '120+', 'lbl' => 'Completed Projects', 'sub' => 'Enterprise & mid-market'],
+        ['num' => '08', 'lbl' => 'Industries Served', 'sub' => 'Cross-sector expertise'],
+        ['num' => '12', 'lbl' => 'Strategic Partners', 'sub' => 'Global alliance network'],
     ];
+
+    $capabilities = [
+        ['num' => '01', 'title' => 'Business Consulting', 'desc' => 'Strategic advisory, market expansion planning, digital transformation roadmaps, and enterprise restructuring.', 'scope' => 'Strategy, Roadmap, Execution'],
+        ['num' => '02', 'title' => 'Project Management', 'desc' => 'End-to-end operational execution, PMO establishment, agile transformation, and milestone governance.', 'scope' => 'Governance, PMO, Delivery'],
+        ['num' => '03', 'title' => 'Technology Solutions', 'desc' => 'Enterprise software architecture, cloud migration strategy, AI automation integration, and IT security audits.', 'scope' => 'Architecture, Cloud, Security'],
+        ['num' => '04', 'title' => 'Strategic Development', 'desc' => 'Mergers & acquisitions advisory, joint venture structuring, sustainable ESG frameworks, and capital allocation.', 'scope' => 'M&A, ESG, Growth'],
+    ];
+
+    $industries = [
+        ['name' => 'Manufacturing & Industrial', 'desc' => 'Supply chain resilience, plant automation, and lean manufacturing optimization.'],
+        ['name' => 'Construction & Engineering', 'desc' => 'Megaproject risk management, cost control, and contractor governance.'],
+        ['name' => 'Retail & Distribution', 'desc' => 'Omnichannel transformation, inventory algorithms, and logistics scaling.'],
+        ['name' => 'Energy & Infrastructure', 'desc' => 'Transition roadmaps, regulatory compliance, and capital project auditing.'],
+        ['name' => 'Financial Services', 'desc' => 'Fintech integration, risk assessment models, and compliance framework upgrades.'],
+        ['name' => 'Technology & Telecom', 'desc' => 'SaaS scaling strategies, product-market expansion, and technical due diligence.'],
+    ];
+
+    $projects = [
+        [
+            'id' => 'supply-chain', 
+            'type' => 'MANUFACTURING', 
+            'name' => 'Regional Supply Chain Restructuring', 
+            'loc' => 'Southeast Asia', 
+            'year' => '2025', 
+            'impact' => '+28% Cost Efficiency', 
+            'desc' => 'Complete operational overhaul and logistics redesign for a multi-national manufacturer across 4 countries.',
+            'img' => 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80'
+        ],
+        [
+            'id' => 'fintech-scale', 
+            'type' => 'FINANCIAL SERVICES', 
+            'name' => 'Enterprise Cloud Migration & Core Banking Upgrade', 
+            'loc' => 'Jakarta', 
+            'year' => '2025', 
+            'impact' => '99.999% Uptime', 
+            'desc' => 'Zero-downtime transition of legacy core banking infrastructure to a secure, scalable multi-cloud environment.',
+            'img' => 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80'
+        ],
+        [
+            'id' => 'energy-transition', 
+            'type' => 'ENERGY & INFRASTRUCTURE', 
+            'name' => 'ESG Framework & Decarbonization Roadmap', 
+            'loc' => 'Kalimantan', 
+            'year' => '2024', 
+            'impact' => '-40% Carbon Footprint', 
+            'desc' => 'Strategic advisory and operational roadmap for an industrial energy conglomerate transitioning to renewable power.',
+            'img' => 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=80'
+        ],
+    ];
+
+    $process = [
+        ['num' => '01', 'title' => 'Discover', 'desc' => 'Immersive stakeholder interviews, operational audits, and deep-dive data analysis to uncover underlying bottlenecks.'],
+        ['num' => '02', 'title' => 'Strategize', 'desc' => 'Formulating rigorous, actionable blueprints with quantified milestones, risk matrices, and ROI projections.'],
+        ['num' => '03', 'title' => 'Execute', 'desc' => 'Hands-on operational implementation alongside internal teams, ensuring seamless knowledge transfer and governance.'],
+        ['num' => '04', 'title' => 'Optimize', 'desc' => 'Continuous telemetry, post-implementation reviews, and fine-tuning to secure sustainable long-term performance.'],
+    ];
+
+    $testimonials = [
+        ['quote' => 'Northline brought an exceptional level of operational clarity and financial rigor to our expansion. Their strategic roadmap saved us months of trial and error.', 'author' => 'Marcus Sterling', 'role' => 'CEO, Sterling Industrial Group'],
+        ['quote' => 'The digital transformation framework implemented by Northline modernized our core infrastructure without a single hour of downtime. Truly world-class advisory.', 'author' => 'Dewi Puspitasari', 'role' => 'COO, Nusantara Financial Corp'],
+    ];
+
+    $faq = [
+        ['q' => 'What types of organizations does Northline Advisory partner with?', 'a' => 'We partner with established mid-market enterprises, industrial conglomerates, financial institutions, and ambitious growth-stage corporations.'],
+        ['q' => 'How does the initial engagement begin?', 'a' => 'Every engagement begins with an executive discovery session to evaluate your current operational challenges, strategic objectives, and scope.'],
+        ['q' => 'Are your consulting engagements tailored or standardized?', 'a' => 'All strategies and frameworks are 100% custom-tailored to your operational reality, market positioning, and governance structure.'],
+        ['q' => 'What is the typical duration of a strategic advisory project?', 'a' => 'Projects range from 8-week diagnostic sprints to 12-month comprehensive transformation programs, depending on organizational scale.'],
+        ['q' => 'Do you assist with post-implementation execution?', 'a' => 'Yes. Unlike traditional firms that only deliver reports, our senior partners work alongside your team through full operational execution.'],
+        ['q' => 'How can we initiate a project discussion?', 'a' => 'You can schedule an executive consultation via WhatsApp or complete our secure project inquiry form below.'],
+    ];
+
     $faqSchema = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => collect($faq)->map(fn ($item) => ['@type' => 'Question', 'name' => $item['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item['a']]])->all()];
 @endphp
 
-@section('title', 'Corporate Editorial — Contoh Desain Website Company Profile | Juki')
-@section('meta_description', 'Corporate Editorial adalah konsep desain website company profile dengan narasi editorial, studi kasus, kapabilitas, dan CTA inquiry untuk perusahaan B2B.')
+@section('title', 'Northline Advisory — Modern Corporate Editorial B2B Consulting')
+@section('meta_description', 'Northline Advisory is a premier business consulting and strategic execution firm. Discover our corporate capabilities, industry expertise, case studies, and inquiry form.')
 @section('canonical_url', $canonicalUrl)
-@section('og_image', $heroImage)
+@section('og_image', $projects[0]['img'])
 
 @section('head_extra')
     <script type="application/ld+json">{!! json_encode([
-        '@context' => 'https://schema.org', '@type' => 'WebPage', 'name' => 'Design 01 Corporate Editorial',
-        'description' => 'Konsep desain website company profile Corporate Editorial untuk perusahaan B2B dan jasa profesional.',
-        'url' => $canonicalUrl, 'image' => $heroImage,
+        '@context' => 'https://schema.org', '@type' => 'WebPage', 'name' => 'Northline Corporate Editorial Practice',
+        'description' => 'Modern corporate editorial advisory and strategic execution firm.',
+        'url' => $canonicalUrl, 'image' => $projects[0]['img'],
         'isPartOf' => ['@type' => 'WebPage', 'name' => 'Website Company Profile', 'url' => $categoryUrl],
     ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
     <script type="application/ld+json">{!! json_encode($faqSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
@@ -36,151 +108,397 @@
 
 @section('styles')
 <style>
-    body:has(.ced-page) > header.glass-nav { display:none; }
-    body:has(.ced-page) > .glow-orb { display:none; }
-    body:has(.ced-page) > footer { display:none; }
-    .ced-page { --ced-ink:#19211d; --ced-moss:#506152; --ced-paper:#f1eee8; --ced-white:#fbfaf7; --ced-orange:#c45d35; --ced-line:#cdd0c8; color:var(--ced-ink); background:var(--ced-paper); font-family:'Inter',ui-sans-serif,system-ui,sans-serif; }
-    .ced-page h1,.ced-page h2,.ced-page h3 { font-family:'Outfit','Inter',sans-serif; }
-    .ced-container { width:min(1240px,calc(100% - 48px)); margin-inline:auto; }
-    .ced-nav { position:sticky; top:0; z-index:20; border-bottom:1px solid var(--ced-line); background:rgba(241,238,232,.94); backdrop-filter:blur(14px); }
-    .ced-nav-inner { display:flex; align-items:center; justify-content:space-between; min-height:74px; gap:30px; }
-    .ced-logo { display:flex; align-items:center; gap:10px; color:var(--ced-ink); font-size:.8rem; font-weight:800; letter-spacing:.12em; text-decoration:none; text-transform:uppercase; }
-    .ced-logo-mark { width:25px; height:25px; display:grid; place-items:center; color:var(--ced-white); background:var(--ced-ink); font-family:Georgia,serif; font-size:.9rem; }
-    .ced-menu { display:flex; align-items:center; gap:27px; }
-    .ced-menu a { color:var(--ced-ink); font-size:.76rem; font-weight:700; text-decoration:none; }
-    .ced-menu a:hover { color:var(--ced-orange); }
-    .ced-nav-cta { padding:10px 14px; color:var(--ced-white)!important; background:var(--ced-ink); }
-    .ced-hero { padding:76px 0 82px; border-bottom:1px solid var(--ced-line); background:var(--ced-paper); }
-    .ced-hero-grid { display:grid; grid-template-columns:minmax(0,.9fr) minmax(420px,1.1fr); gap:70px; align-items:center; }
-    .ced-index { display:flex; align-items:center; gap:14px; color:var(--ced-orange); font-size:.72rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
-    .ced-index:after { content:""; width:50px; height:1px; background:var(--ced-orange); }
-    .ced-hero h1 { max-width:650px; margin:20px 0 22px; font-size:clamp(3.2rem,6.6vw,7.1rem); line-height:.88; letter-spacing:-.075em; }
-    .ced-hero-lead { max-width:550px; color:#55615a; font-size:1.08rem; line-height:1.75; }
-    .ced-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
-    .ced-btn { display:inline-flex; align-items:center; justify-content:center; min-height:49px; padding:0 18px; border:1px solid var(--ced-ink); font-size:.78rem; font-weight:800; text-decoration:none; transition:transform .2s ease,background .2s ease; }
-    .ced-btn:hover { transform:translateY(-2px); }
-    .ced-btn-primary { color:var(--ced-white); background:var(--ced-ink); }
-    .ced-btn-secondary { color:var(--ced-ink); background:transparent; }
-    .ced-visual { position:relative; }
-    .ced-visual img { display:block; width:100%; border:1px solid var(--ced-ink); filter:saturate(.8); animation:ced-reveal .9s cubic-bezier(.16,1,.3,1) both; }
-    .ced-visual-note { position:absolute; left:-20px; bottom:-25px; width:180px; padding:16px; color:var(--ced-white); background:var(--ced-orange); }
-    .ced-visual-note b { display:block; font-family:'Outfit',sans-serif; font-size:1.25rem; }
-    .ced-visual-note span { display:block; margin-top:4px; font-size:.7rem; line-height:1.45; }
-    .ced-meta { display:grid; grid-template-columns:repeat(4,1fr); border-bottom:1px solid var(--ced-line); background:var(--ced-white); }
-    .ced-meta-item { padding:20px 24px; border-right:1px solid var(--ced-line); }
-    .ced-meta-item:last-child { border:0; }
-    .ced-meta-item small { display:block; margin-bottom:6px; color:#7a847d; font-size:.65rem; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
-    .ced-meta-item strong { font-size:.84rem; }
-    .ced-section { padding:105px 0; }
-    .ced-section-white { background:var(--ced-white); }
-    .ced-section-grid { display:grid; grid-template-columns:.7fr 1.3fr; gap:80px; align-items:start; }
-    .ced-section-label { color:var(--ced-orange); font-size:.7rem; font-weight:800; letter-spacing:.15em; text-transform:uppercase; }
-    .ced-section h2 { max-width:650px; margin:12px 0 17px; font-size:clamp(2.2rem,4.3vw,4.5rem); line-height:.95; letter-spacing:-.06em; }
-    .ced-section-copy { color:#59645d; font-size:1.04rem; line-height:1.8; }
-    .ced-section-copy p { margin:0 0 20px; }
-    .ced-pullquote { margin:0; padding:25px 0 25px 27px; border-left:3px solid var(--ced-orange); color:var(--ced-ink); font-family:Georgia,serif; font-size:1.45rem; line-height:1.35; }
-    .ced-cap-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:45px; }
-    .ced-cap { padding:24px 0 0; border-top:1px solid var(--ced-ink); }
-    .ced-cap-icon { width:28px; height:28px; margin-bottom:18px; color:var(--ced-orange); fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
-    .ced-cap span { color:var(--ced-orange); font-family:Georgia,serif; font-size:1.4rem; }
-    .ced-cap h3 { margin:15px 0 8px; font-size:1.18rem; }
-    .ced-cap p { margin:0; color:#66716a; font-size:.86rem; line-height:1.7; }
-    .ced-case { display:grid; grid-template-columns:1.08fr .92fr; gap:50px; align-items:stretch; margin-top:42px; }
-    .ced-case-frame { min-height:360px; padding:24px; background:var(--ced-ink); }
-    .ced-case-window { height:100%; padding:20px; background:#dedbd2; }
-    .ced-case-window-top { display:flex; justify-content:space-between; border-bottom:1px solid #9ba198; padding-bottom:14px; font-size:.62rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
-    .ced-case-window h3 { max-width:400px; margin:48px 0 35px; font-size:2.5rem; line-height:.95; letter-spacing:-.06em; }
-    .ced-case-window-lines { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-    .ced-case-window-lines div { height:82px; background:var(--ced-orange); }
-    .ced-case-window-lines div:last-child { background:var(--ced-moss); }
-    .ced-case-copy { align-self:center; }
-    .ced-case-copy h3 { margin:0 0 13px; font-size:1.6rem; }
-    .ced-case-copy p { margin:0 0 20px; color:#59645d; line-height:1.75; }
-    .ced-list { margin:0; padding:0; list-style:none; border-top:1px solid var(--ced-line); }
-    .ced-list li { padding:13px 0; border-bottom:1px solid var(--ced-line); font-size:.84rem; }
-    .ced-list li:before { content:"↗"; margin-right:10px; color:var(--ced-orange); font-weight:800; }
-    .ced-process { display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:50px; border-top:1px solid var(--ced-ink); }
-    .ced-process-item { padding:22px 20px 0 0; border-right:1px solid var(--ced-line); }
-    .ced-process-item:not(:first-child) { padding-left:20px; }
-    .ced-process-item:last-child { border:0; }
-    .ced-process-item span { color:var(--ced-orange); font-family:Georgia,serif; font-size:1.4rem; }
-    .ced-process-item h3 { margin:14px 0 8px; font-size:1rem; }
-    .ced-process-item p { margin:0; color:#66716a; font-size:.8rem; line-height:1.65; }
-    .ced-faq { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:35px; }
-    .ced-faq details { padding:20px; border:1px solid var(--ced-line); background:var(--ced-white); }
-    .ced-faq summary { cursor:pointer; font-weight:800; line-height:1.4; }
-    .ced-faq p { margin:12px 0 0; color:#66716a; line-height:1.7; }
-    .ced-final { padding:110px 0; color:var(--ced-white); text-align:center; background:var(--ced-orange); }
-    .ced-final h2 { max-width:780px; margin:12px auto 15px; color:#fff; font-size:clamp(2.7rem,5vw,5.5rem); line-height:.9; letter-spacing:-.07em; }
-    .ced-final p { max-width:540px; margin:0 auto; color:#fff1e9; line-height:1.7; }
-    .ced-final .ced-btn-primary { color:var(--ced-ink); border-color:var(--ced-white); background:var(--ced-white); }
-    .ced-final .ced-btn-secondary { color:#fff; border-color:rgba(255,255,255,.6); }
-    .ced-footer { color:#d8ddd5; background:var(--ced-ink); }
-    .ced-footer-main { display:grid; grid-template-columns:1.2fr .8fr .8fr; gap:60px; padding:58px 0 48px; }
-    .ced-footer-brand { color:#fff; font-family:'Outfit',sans-serif; font-size:1.3rem; font-weight:700; }
-    .ced-footer p { max-width:340px; margin:13px 0 0; color:#aeb8ae; font-size:.82rem; line-height:1.7; }
-    .ced-footer h3 { margin:0 0 15px; color:#fff; font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; }
-    .ced-footer a { display:block; margin:0 0 10px; color:#c4cec4; font-size:.8rem; text-decoration:none; }
-    .ced-footer a:hover { color:#e4a06e; }
-    .ced-footer-bottom { padding:17px 0; border-top:1px solid rgba(255,255,255,.12); color:#8e9a90; font-size:.7rem; }
-    @keyframes ced-reveal { from { opacity:0; transform:translateY(22px) scale(.985); } to { opacity:1; transform:translateY(0) scale(1); } }
-    @media (max-width:900px) { .ced-hero-grid { grid-template-columns:1fr; gap:50px; } .ced-hero h1 { max-width:720px; } .ced-visual { max-width:720px; } .ced-section-grid { grid-template-columns:1fr; gap:30px; } .ced-case { grid-template-columns:1fr; } }
-    @media (max-width:680px) { .ced-container { width:min(100% - 28px,1240px); } .ced-menu { gap:13px; } .ced-menu a:not(.ced-nav-cta) { display:none; } .ced-hero { padding:55px 0 65px; } .ced-hero h1 { font-size:clamp(3rem,15vw,5rem); } .ced-meta { grid-template-columns:repeat(2,1fr); } .ced-meta-item:nth-child(2) { border-right:0; } .ced-meta-item:nth-child(-n+2) { border-bottom:1px solid var(--ced-line); } .ced-section { padding:70px 0; } .ced-cap-grid,.ced-faq { grid-template-columns:1fr; } .ced-process { grid-template-columns:1fr 1fr; gap:20px 0; } .ced-process-item:nth-child(2) { border-right:0; } .ced-process-item:nth-child(3) { padding-left:0; } .ced-process-item { padding-top:20px; } .ced-process-item:nth-child(n+3) { border-top:1px solid var(--ced-line); } .ced-footer-main { grid-template-columns:1fr 1fr; gap:32px; } .ced-footer-main > div:first-child { grid-column:span 2; } }
-    @media (max-width:430px) { .ced-footer-main { grid-template-columns:1fr; } .ced-footer-main > div:first-child { grid-column:auto; } }
-    @media (prefers-reduced-motion:reduce) { .ced-btn,.ced-visual img { transition:none; animation:none; } }
+    @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap');
+    
+    body:has(.nc-page) > header.glass-nav, body:has(.nc-page) > footer, body:has(.nc-page) > .glow-orb { display:none; }
+    
+    .nc-page { --nc-bg:#F4F1EA; --nc-ink:#202722; --nc-muted:#606863; --nc-accent:#A77D50; --nc-stone:#D8D2C5; --nc-white:#FFFFFF; --nc-border:#E0DCD3; color:var(--nc-ink); background:var(--nc-bg); font-family:'Manrope',sans-serif; }
+    .nc-page h1, .nc-page h2, .nc-page h3, .nc-page .serif { font-family:'DM Serif Display',serif; }
+    .nc-container { width:min(1280px, calc(100% - 64px)); margin-inline:auto; }
+    
+    /* Header */
+    .nc-nav { position:sticky; top:0; z-index:40; background:rgba(244,241,234,0.95); border-bottom:1px solid var(--nc-border); backdrop-filter:blur(12px); }
+    .nc-nav-inner { display:flex; align-items:center; justify-content:space-between; height:80px; }
+    .nc-logo { font-family:'DM Serif Display',serif; font-size:1.45rem; font-weight:700; letter-spacing:.12em; color:var(--nc-ink); text-decoration:none; text-transform:uppercase; display:flex; flex-direction:column; line-height:1.1; }
+    .nc-logo span { font-family:'Manrope',sans-serif; font-size:.6rem; letter-spacing:.25em; color:var(--nc-muted); font-weight:600; margin-top:3px; }
+    .nc-menu { display:flex; align-items:center; gap:28px; }
+    .nc-menu a { color:var(--nc-muted); font-size:.8rem; font-weight:500; letter-spacing:.08em; text-decoration:none; text-transform:uppercase; transition:color .2s; }
+    .nc-menu a:hover { color:var(--nc-accent); }
+    .nc-nav-cta { padding:10px 20px; background:var(--nc-ink); color:var(--nc-white); font-size:.75rem; font-weight:600; letter-spacing:.12em; text-decoration:none; text-transform:uppercase; transition:background .2s; }
+    .nc-nav-cta:hover { background:var(--nc-accent); }
+    
+    /* Hero */
+    .nc-hero { padding:80px 0 100px; }
+    .nc-hero-top { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:24px; }
+    .nc-hero-kicker { font-size:.75rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--nc-accent); }
+    .nc-hero h1 { font-size:clamp(2.8rem, 5.5vw, 5.4rem); font-weight:400; line-height:1.05; letter-spacing:-.02em; margin:0 0 24px; max-width:920px; }
+    .nc-hero h1 em { font-style:italic; font-family:'DM Serif Display',serif; color:var(--nc-accent); }
+    .nc-hero-grid { display:grid; grid-template-columns:1fr 380px; gap:60px; align-items:end; margin-bottom:45px; }
+    .nc-hero p { color:var(--nc-muted); font-size:1.1rem; line-height:1.75; margin:0; }
+    .nc-hero-actions { display:flex; gap:16px; flex-wrap:wrap; }
+    .nc-btn { display:inline-flex; align-items:center; justify-content:center; padding:15px 28px; font-size:.78rem; font-weight:600; letter-spacing:.12em; text-decoration:none; text-transform:uppercase; transition:all .2s; cursor:pointer; }
+    .nc-btn-primary { background:var(--nc-accent); color:var(--nc-white); }
+    .nc-btn-primary:hover { opacity:.9; transform:translateY(-1px); }
+    .nc-btn-outline { background:transparent; border:1px solid var(--nc-ink); color:var(--nc-ink); }
+    .nc-btn-outline:hover { background:var(--nc-ink); color:var(--nc-white); }
+    .nc-hero-img { width:100%; border:1px solid var(--nc-border); display:block; height:540px; object-fit:cover; }
+    
+    /* Statistics */
+    .nc-stats { display:grid; grid-template-columns:repeat(4, 1fr); border-top:1px solid var(--nc-border); border-bottom:1px solid var(--nc-border); padding:45px 0; margin:80px 0; background:var(--nc-stone); }
+    .nc-stat-item { padding:0 30px; border-right:1px solid var(--nc-border); }
+    .nc-stat-item:last-child { border-right:0; }
+    .nc-stat-item .num { font-family:'DM Serif Display',serif; font-size:3.2rem; font-weight:400; color:var(--nc-accent); line-height:1; }
+    .nc-stat-item .lbl { font-size:.78rem; font-weight:700; letter-spacing:.15em; text-transform:uppercase; color:var(--nc-ink); margin-top:10px; }
+    .nc-stat-item .sub { font-size:.75rem; color:var(--nc-muted); margin-top:3px; }
+    
+    .nc-section { padding:100px 0; }
+    .nc-section-header { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:50px; border-bottom:1px solid var(--nc-border); padding-bottom:20px; }
+    .nc-section-header h2 { font-size:clamp(2.2rem, 3.5vw, 3.8rem); font-weight:400; margin:0; }
+    .nc-section-header span { font-size:.75rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--nc-accent); }
+    
+    /* Overview Split */
+    .nc-overview { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; }
+    .nc-overview h2 { font-size:clamp(2.2rem, 3.5vw, 3.8rem); font-weight:400; margin:0 0 20px; line-height:1.2; }
+    .nc-overview p { color:var(--nc-muted); font-size:1.08rem; line-height:1.8; margin:0 0 20px; }
+
+    /* Capabilities */
+    .nc-caps-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; }
+    .nc-cap-card { background:var(--nc-stone); border:1px solid var(--nc-border); padding:40px; transition:transform .3s; }
+    .nc-cap-card:hover { transform:translateY(-3px); }
+    .nc-cap-card .num { font-family:'DM Serif Display',serif; font-size:2rem; color:var(--nc-accent); font-weight:400; margin-bottom:15px; }
+    .nc-cap-card h3 { font-size:1.5rem; font-weight:600; margin:0 0 12px; }
+    .nc-cap-card p { color:var(--nc-muted); font-size:0.98rem; line-height:1.7; margin:0 0 20px; }
+    .nc-cap-scope { font-size:.75rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--nc-accent); border-top:1px solid var(--nc-border); padding-top:15px; display:block; }
+
+    /* Industries */
+    .nc-ind-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; }
+    .nc-ind-card { background:var(--nc-stone); border:1px solid var(--nc-border); padding:32px 28px; }
+    .nc-ind-card h3 { font-size:1.25rem; font-weight:600; margin:0 0 10px; }
+    .nc-ind-card p { color:var(--nc-muted); font-size:.92rem; line-height:1.6; margin:0; }
+
+    /* Projects */
+    .nc-proj-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+    .nc-proj-card { background:var(--nc-stone); border:1px solid var(--nc-border); padding:30px; }
+    .nc-proj-card img { width:100%; height:320px; object-fit:cover; margin-bottom:20px; border:1px solid var(--nc-border); }
+    .nc-proj-meta { display:flex; justify-content:space-between; font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--nc-accent); margin-bottom:10px; }
+    .nc-proj-card h3 { font-size:1.6rem; font-weight:400; margin:0 0 10px; }
+    .nc-proj-card p { color:var(--nc-muted); font-size:.95rem; line-height:1.6; margin:0 0 20px; }
+    .nc-proj-impact { display:inline-block; padding:6px 12px; background:var(--nc-ink); color:var(--nc-white); font-size:.75rem; font-weight:700; letter-spacing:.08em; margin-bottom:20px; }
+
+    /* Process */
+    .nc-process-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:20px; }
+    .nc-process-step { background:var(--nc-stone); border:1px solid var(--nc-border); padding:36px 28px; }
+    .nc-process-step .step-num { font-family:'DM Serif Display',serif; font-size:2rem; color:var(--nc-accent); font-weight:400; margin-bottom:15px; }
+    .nc-process-step h4 { font-size:1.15rem; font-weight:600; margin:0 0 10px; }
+    .nc-process-step p { color:var(--nc-muted); font-size:.9rem; line-height:1.7; margin:0; }
+
+    /* Testimonials */
+    .nc-testimonials { display:grid; grid-template-columns:1fr 1fr; gap:30px; }
+    .nc-testi-card { background:var(--nc-stone); border:1px solid var(--nc-border); padding:40px; display:flex; flex-direction:column; justify-content:space-between; }
+    .nc-testi-card p { font-family:'DM Serif Display',serif; font-size:1.35rem; font-style:italic; line-height:1.6; margin:0 0 25px; }
+    .nc-testi-author strong { display:block; font-size:.95rem; font-weight:600; }
+    .nc-testi-author span { color:var(--nc-muted); font-size:.8rem; letter-spacing:.05em; }
+
+    /* FAQ */
+    .nc-faq-grid { display:grid; grid-template-columns:1fr; gap:16px; max-width:900px; margin:0 auto; }
+    .nc-faq-item { background:var(--nc-stone); border:1px solid var(--nc-border); padding:24px 30px; }
+    .nc-faq-item h4 { font-size:1.1rem; font-weight:600; margin:0 0 8px; }
+    .nc-faq-item p { color:var(--nc-muted); font-size:.95rem; line-height:1.7; margin:0; }
+
+    /* Inquiry Form */
+    .nc-form-box { background:var(--nc-stone); border:1px solid var(--nc-border); padding:50px; max-width:900px; margin:0 auto; }
+    .nc-form-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px; }
+    .nc-form-group { display:flex; flex-direction:column; gap:8px; }
+    .nc-form-group.full { grid-column:span 2; }
+    .nc-form-group label { font-size:.78rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--nc-ink); }
+    .nc-form-group input, .nc-form-group select, .nc-form-group textarea { padding:14px 18px; background:var(--nc-bg); border:1px solid var(--nc-border); color:var(--nc-ink); font-family:'Manrope',sans-serif; font-size:.95rem; }
+    .nc-form-group input:focus, .nc-form-group select:focus, .nc-form-group textarea:focus { outline:none; border-color:var(--nc-accent); }
+
+    /* Footer */
+    .nc-footer { border-top:1px solid var(--nc-border); background:#202722; color:#B0B5B1; padding:80px 0 40px; font-size:.9rem; }
+    .nc-footer-grid { display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:50px; margin-bottom:50px; }
+    .nc-footer h4 { color:#FFFFFF; font-family:'DM Serif Display',serif; font-size:1.1rem; margin:0 0 16px; letter-spacing:.1em; }
+    .nc-footer a { display:block; color:#B0B5B1; text-decoration:none; margin-bottom:10px; transition:color .2s; }
+    .nc-footer a:hover { color:var(--nc-accent); }
+    .nc-footer-bottom { border-top:1px solid #313A33; padding-top:25px; display:flex; justify-content:space-between; align-items:center; font-size:.78rem; color:#848B87; }
+    
+    .nc-demo-bar { background:#202722; color:#E2E8F0; padding:10px 24px; font-size:.78rem; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #313A33; }
+    .nc-demo-bar a { color:#A77D50; text-decoration:none; font-weight:600; }
+
+    @media(max-width:1024px) { .nc-proj-grid, .nc-overview, .nc-caps-grid, .nc-ind-grid, .nc-process-grid, .nc-testimonials, .nc-footer-grid, .nc-hero-grid, .nc-stats, .nc-form-grid { grid-template-columns:1fr; } .nc-menu { display:none; } }
 </style>
 @endsection
 
 @section('content')
-<main class="ced-page">
-    <nav class="ced-nav" aria-label="Corporate Editorial navigation">
-        <div class="ced-container ced-nav-inner">
-            <a class="ced-logo" href="{{ $canonicalUrl }}"><span class="ced-logo-mark">C</span> Corporate Editorial</a>
-            <div class="ced-menu"><a href="#approach">Approach</a><a href="#capabilities">Capabilities</a><a href="#process">Process</a><a href="#faq">FAQ</a><a class="ced-nav-cta" href="{{ $whatsappUrl }}">Start a conversation</a></div>
+<div class="nc-demo-bar">
+    <span>💡 <strong>Demo Template Preview:</strong> Northline Advisory (Modern Corporate Editorial B2B Consulting)</span>
+    <div>
+        <a href="{{ $galleryUrl }}">← Back to Design Gallery</a> | 
+        <a href="{{ $mainUrl }}">Juki Website Services</a>
+    </div>
+</div>
+
+<main class="nc-page">
+    <nav class="nc-nav">
+        <div class="nc-container nc-nav-inner">
+            <a href="{{ $canonicalUrl }}" class="nc-logo">
+                Northline
+                <span>Advisory & Execution</span>
+            </a>
+            <div class="nc-menu">
+                <a href="#about">About</a>
+                <a href="#capabilities">Capabilities</a>
+                <a href="#industries">Industries</a>
+                <a href="#projects">Projects</a>
+                <a href="#process">Process</a>
+                <a href="#faq">FAQ</a>
+                <a href="#inquiry" class="nc-nav-cta">Contact ↗</a>
+            </div>
         </div>
     </nav>
 
-    <header class="ced-hero">
-        <div class="ced-container ced-hero-grid">
-            <div>
-                <span class="ced-index">Design 01 / Company Profile</span>
-                <h1>Corporate, with a point of view.</h1>
-                <p class="ced-hero-lead">A company profile website that turns expertise into confidence. Built for businesses that want their next client to understand the value before the first meeting.</p>
-                <div class="ced-actions"><a class="ced-btn ced-btn-primary" href="{{ $whatsappUrl }}">Build this direction →</a><a class="ced-btn ced-btn-secondary" href="#approach">Explore the approach</a></div>
+    <header class="nc-hero">
+        <div class="nc-container">
+            <div class="nc-hero-top">
+                <span class="nc-hero-kicker">Strategic Business Partner · Est. 2008</span>
+                <span class="nc-hero-kicker">Jakarta & Singapore</span>
             </div>
-            <div class="ced-visual"><img src="{{ $heroImage }}" alt="Corporate Editorial website design direction" width="1200" height="760"><div class="ced-visual-note"><b>Editorial clarity.</b><span>Less brochure. More conviction.</span></div></div>
+            <h1>Building better businesses through <em>clarity and execution.</em></h1>
+            <div class="nc-hero-grid">
+                <p>We help ambitious organizations solve complex operational challenges through integrated business consulting, strategic planning, and operational excellence.</p>
+                <div class="nc-hero-actions">
+                    <a href="#inquiry" class="nc-btn nc-btn-primary">Discuss a Project →</a>
+                    <a href="#capabilities" class="nc-btn nc-btn-outline">Explore Capabilities ↗</a>
+                </div>
+            </div>
+            <img src="{{ $projects[0]['img'] }}" alt="Northline Corporate Advisory Practice" class="nc-hero-img" width="1200" height="760" fetchpriority="high">
         </div>
     </header>
 
-    <div class="ced-meta"><div class="ced-container" style="display:contents"><div class="ced-meta-item"><small>Best for</small><strong>Corporate & B2B</strong></div><div class="ced-meta-item"><small>Visual language</small><strong>Editorial / precise</strong></div><div class="ced-meta-item"><small>Primary goal</small><strong>Earn the next meeting</strong></div><div class="ced-meta-item"><small>Core proof</small><strong>Cases & capability</strong></div></div></div>
-
-    <section id="approach" class="ced-section ced-section-white"><div class="ced-container ced-section-grid"><div><span class="ced-section-label">The approach</span><h2>Make expertise feel tangible.</h2></div><div class="ced-section-copy"><p>Corporate websites often say the right things in the wrong order. They lead with a long history, list every service, then leave visitors to work out why the company is the right choice.</p><p>Corporate Editorial takes a different route. It begins with the business problem, uses a clear point of view, and gives every capability a place in the story. The result is a website that feels considered—without becoming cold or complicated.</p><blockquote class="ced-pullquote">“The best corporate website does not explain everything. It makes the right things impossible to miss.”</blockquote></div></div></section>
-
-    <section id="capabilities" class="ced-section"><div class="ced-container"><span class="ced-section-label">The system</span><h2>Every section earns its place.</h2><div class="ced-cap-grid"><article class="ced-cap"><svg class="ced-cap-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 19V5l6-3 6 3v14M9 8h1m4 0h1m-6 4h1m4 0h1"/></svg><span>01</span><h3>Clear positioning</h3><p>A direct opening statement that tells visitors what the company does and why it matters.</p></article><article class="ced-cap"><svg class="ced-cap-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg><span>02</span><h3>Capability stories</h3><p>Services are presented through the problems they solve, not through disconnected labels.</p></article><article class="ced-cap"><svg class="ced-cap-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9M4 21h16"/></svg><span>03</span><h3>Proof with context</h3><p>Projects, partners, credentials, and results become evidence that supports the story.</p></article><article class="ced-cap"><svg class="ced-cap-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5M4 5v14"/></svg><span>04</span><h3>Confident inquiry</h3><p>A precise CTA makes it easy for the right prospect to start a useful conversation.</p></article><article class="ced-cap"><svg class="ced-cap-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span>05</span><h3>Search-ready structure</h3><p>Service, industry, case study, and insight pages create a foundation for organic discovery.</p></article><article class="ced-cap"><svg class="ced-cap-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h16M6 13l3-3 3 2 6-6M6 21h12"/></svg><span>06</span><h3>Built to evolve</h3><p>The editorial system can grow as the company adds projects, people, and new capabilities.</p></article></div></div></section>
-
-    <section class="ced-section ced-section-white"><div class="ced-container"><span class="ced-section-label">A closer look</span><h2>Designed to support the conversation after the click.</h2><div class="ced-case"><div class="ced-case-frame"><div class="ced-case-window"><div class="ced-case-window-top"><span>Capabilities / 01</span><span>Juki direction</span></div><h3>Complex work, made clear.</h3><div class="ced-case-window-lines"><div></div><div></div></div></div></div><div class="ced-case-copy"><h3>From “What do you do?” to “Let’s discuss the project.”</h3><p>The page is structured to answer the questions a serious prospect brings to the first visit: Are they experienced? Do they understand our industry? Can they handle our scope? What should we send them?</p><ul class="ced-list"><li>Company story without the corporate fog</li><li>Capabilities connected to real business needs</li><li>Projects presented as evidence, not decoration</li><li>Inquiry path with the right context</li></ul></div></div></div></section>
-
-    <section id="process" class="ced-section"><div class="ced-container"><span class="ced-section-label">The process</span><h2>A sharper brief. A stronger website.</h2><div class="ced-process"><div class="ced-process-item"><span>01</span><h3>Listen</h3><p>We learn the company, audience, sales cycle, and proof that actually matters.</p></div><div class="ced-process-item"><span>02</span><h3>Frame</h3><p>We turn raw information into a clear narrative and page architecture.</p></div><div class="ced-process-item"><span>03</span><h3>Compose</h3><p>We design the visual system, write the content, and build the responsive experience.</p></div><div class="ced-process-item"><span>04</span><h3>Refine</h3><p>We review the details, improve the path to inquiry, and prepare the launch.</p></div></div></div></section>
-
-    <section id="faq" class="ced-section ced-section-white"><div class="ced-container"><span class="ced-section-label">Questions</span><h2>Before we make it yours.</h2><div class="ced-faq">@foreach($faq as $item)<details><summary>{{ $item['q'] }}</summary><p>{{ $item['a'] }}</p></details>@endforeach</div></div></section>
-
-    <section class="ced-final"><div class="ced-container"><span class="ced-section-label" style="color:#fff1e9">Your next chapter</span><h2>Give your company a better first impression.</h2><p>Tell us what your company does, who you want to reach, and what you need the website to achieve.</p><div class="ced-actions" style="justify-content:center"><a class="ced-btn ced-btn-primary" href="{{ $whatsappUrl }}">Start with a company profile brief →</a><a class="ced-btn ced-btn-secondary" href="{{ $categoryUrl }}">See all company profile directions</a></div></div></section>
-
-    <footer class="ced-footer">
-        <div class="ced-container ced-footer-main">
-            <div><div class="ced-footer-brand">Corporate Editorial</div><p>A design direction for companies that want their website to communicate capability, credibility, and a clear next step.</p></div>
-            <div><h3>Explore</h3><a href="#approach">Approach</a><a href="#capabilities">Capabilities</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
-            <div><h3>Continue</h3><a href="{{ $categoryUrl }}">Company profile directions</a><a href="{{ $galleryUrl }}">All design examples</a><a href="{{ $mainUrl }}">Website services</a><a href="{{ $whatsappUrl }}">Start a conversation</a></div>
+    <div class="nc-container">
+        <div class="nc-stats">
+            @foreach($stats as $st)
+            <div class="nc-stat-item">
+                <div class="num">{{ $st['num'] }}</div>
+                <div class="lbl">{{ $st['lbl'] }}</div>
+                <div class="sub">{{ $st['sub'] }}</div>
+            </div>
+            @endforeach
         </div>
-        <div class="ced-container ced-footer-bottom">Design 01 / Corporate Editorial · Company profile website direction</div>
+    </div>
+
+    <section id="about" class="nc-section">
+        <div class="nc-container nc-overview">
+            <div>
+                <span style="font-size:.75rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--nc-accent);">Who We Are</span>
+                <h2>Experience built on understanding. Results shaped by execution.</h2>
+                <p>Northline Advisory is an independent management consulting and strategic execution firm partnering with mid-market enterprises and industrial conglomerates.</p>
+                <p>We bridge the critical gap between high-level advisory and hands-on operational delivery, ensuring every strategic roadmap translates into quantifiable business impact.</p>
+            </div>
+            <div>
+                <img src="{{ $projects[1]['img'] }}" alt="Northline Executive Team" width="600" height="500" style="width:100%; border:1px solid var(--nc-border); display:block;">
+            </div>
+        </div>
+    </section>
+
+    <section id="capabilities" class="nc-section" style="background:var(--nc-stone); border-top:1px solid var(--nc-border); border-bottom:1px solid var(--nc-border);">
+        <div class="nc-container">
+            <div class="nc-section-header">
+                <h2>Core Capabilities</h2>
+                <span>02 — Advisory & Execution</span>
+            </div>
+            <div class="nc-caps-grid">
+                @foreach($capabilities as $cap)
+                <div class="nc-cap-card">
+                    <div class="num">{{ $cap['num'] }}</div>
+                    <h3>{{ $cap['title'] }}</h3>
+                    <p>{{ $cap['desc'] }}</p>
+                    <span class="nc-cap-scope">Scope: {{ $cap['scope'] }}</span>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    <section id="industries" class="nc-section">
+        <div class="nc-container">
+            <div class="nc-section-header">
+                <h2>Industries We Serve</h2>
+                <span>03 — Sector Expertise</span>
+            </div>
+            <div class="nc-ind-grid">
+                @foreach($industries as $ind)
+                <div class="nc-ind-card">
+                    <h3>{{ $ind['name'] }}</h3>
+                    <p>{{ $ind['desc'] }}</p>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="nc-section" style="background:var(--nc-stone); border-top:1px solid var(--nc-border); border-bottom:1px solid var(--nc-border);">
+        <div class="nc-container">
+            <div class="nc-section-header">
+                <h2>Selected Case Studies</h2>
+                <span>04 — Proven Impact</span>
+            </div>
+            <div class="nc-proj-grid">
+                @foreach($projects as $proj)
+                <div class="nc-proj-card">
+                    <img src="{{ $proj['img'] }}" alt="{{ $proj['name'] }}" width="600" height="320">
+                    <div class="nc-proj-meta">
+                        <span>{{ $proj['type'] }}</span>
+                        <span>{{ $proj['loc'] }} · {{ $proj['year'] }}</span>
+                    </div>
+                    <span class="nc-proj-impact">{{ $proj['impact'] }}</span>
+                    <h3>{{ $proj['name'] }}</h3>
+                    <p>{{ $proj['desc'] }}</p>
+                    <a href="{{ $whatsappUrl }}" class="nc-btn nc-btn-outline" style="padding:10px 20px; font-size:.75rem;">Discuss Similar Challenge →</a>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="nc-section">
+        <div class="nc-container">
+            <div class="nc-section-header">
+                <h2>Our Advisory Process</h2>
+                <span>05 — Methodology</span>
+            </div>
+            <div class="nc-process-grid">
+                @foreach($process as $proc)
+                <div class="nc-process-step">
+                    <div class="step-num">{{ $proc['num'] }}</div>
+                    <h4>{{ $proc['title'] }}</h4>
+                    <p>{{ $proc['desc'] }}</p>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    <section class="nc-section" style="background:var(--nc-stone); border-top:1px solid var(--nc-border); border-bottom:1px solid var(--nc-border);">
+        <div class="nc-container">
+            <div class="nc-section-header">
+                <h2>Client Testimonials</h2>
+                <span>06 — Trust & Proof</span>
+            </div>
+            <div class="nc-testimonials">
+                @foreach($testimonials as $t)
+                <div class="nc-testi-card">
+                    <p>“{{ $t['quote'] }}”</p>
+                    <div class="nc-testi-author">
+                        <strong>{{ $t['author'] }}</strong>
+                        <span>{{ $t['role'] }}</span>
+                    </div>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="nc-section">
+        <div class="nc-container">
+            <div class="nc-section-header">
+                <h2>Frequently Asked Questions</h2>
+                <span>07 — Advisory FAQ</span>
+            </div>
+            <div class="nc-faq-grid">
+                @foreach($faq as $item)
+                <div class="nc-faq-item">
+                    <h4>{{ $item['q'] }}</h4>
+                    <p>{{ $item['a'] }}</p>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    <section id="inquiry" class="nc-section" style="background:var(--nc-stone); border-top:1px solid var(--nc-border);">
+        <div class="nc-container">
+            <div class="nc-section-header">
+                <h2>Project Inquiry</h2>
+                <span>08 — Start a Conversation</span>
+            </div>
+            <div class="nc-form-box">
+                <p style="color:var(--nc-muted); margin-bottom:30px; line-height:1.7;">Have a business challenge worth solving? Tell us about your goals, operational scope, and timeline. Our partners will respond within 24 hours.</p>
+                <form action="{{ $whatsappUrl }}" method="GET" target="_blank">
+                    <div class="nc-form-grid">
+                        <div class="nc-form-group">
+                            <label>Your Name *</label>
+                            <input type="text" placeholder="e.g. Hendra Gunawan" required>
+                        </div>
+                        <div class="nc-form-group">
+                            <label>Company / Organization *</label>
+                            <input type="text" placeholder="e.g. PT Industri Prima" required>
+                        </div>
+                        <div class="nc-form-group">
+                            <label>Email Address *</label>
+                            <input type="email" placeholder="hendra@industriprima.com" required>
+                        </div>
+                        <div class="nc-form-group">
+                            <label>Primary Need *</label>
+                            <select required>
+                                <option value="">Select advisory scope...</option>
+                                <option>Business Consulting & Strategy</option>
+                                <option>Project Management & PMO</option>
+                                <option>Technology Solutions & Cloud</option>
+                                <option>Strategic Development & M&A</option>
+                            </select>
+                        </div>
+                        <div class="nc-form-group full">
+                            <label>Project Scope & Objectives *</label>
+                            <textarea rows="4" placeholder="Describe your current business challenge, target timeline, and expectations..." required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="nc-btn nc-btn-primary" style="width:100%; padding:16px;">Submit Project Inquiry →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="nc-footer">
+        <div class="nc-container">
+            <div class="nc-footer-grid">
+                <div>
+                    <h4>Northline Advisory</h4>
+                    <p style="margin-top:15px; line-height:1.7;">Independent management consulting and strategic execution firm helping enterprises solve complex operational challenges.</p>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <a href="#about">About</a>
+                    <a href="#capabilities">Capabilities</a>
+                    <a href="#industries">Industries</a>
+                    <a href="#projects">Projects</a>
+                </div>
+                <div>
+                    <h4>Cross Links</h4>
+                    <a href="{{ $categoryUrl }}">Company Profile Categories</a>
+                    <a href="{{ $galleryUrl }}">All Design Concepts</a>
+                    <a href="{{ $mainUrl }}">Website Services</a>
+                </div>
+                <div>
+                    <h4>Advisory Desk</h4>
+                    <a href="{{ $whatsappUrl }}">WhatsApp Consultation</a>
+                    <a href="#inquiry">Submit Inquiry Form</a>
+                    <a href="{{ $whatsappUrl }}">Book Executive Call</a>
+                </div>
+            </div>
+            <div class="nc-footer-bottom">
+                <span>© {{ date('Y') }} Northline Advisory. All rights reserved.</span>
+                <span>Modern Corporate Editorial Concept • Juki SEOFAST Showcase</span>
+            </div>
+        </div>
     </footer>
 </main>
 <script>
-document.querySelectorAll('.ced-cap,.ced-case,.ced-process-item,.ced-faq details').forEach((element) => {
-    element.style.opacity = '0'; element.style.transform = 'translateY(14px)';
-    const reveal = () => { element.style.opacity = '1'; element.style.transform = 'translateY(0)'; element.style.transition = 'opacity .55s ease, transform .55s ease'; };
+document.querySelectorAll('.nc-cap-card, .nc-ind-card, .nc-proj-card, .nc-process-step, .nc-faq-item').forEach((el) => {
+    el.style.opacity = '0'; el.style.transform = 'translateY(15px)';
+    const reveal = () => { el.style.opacity = '1'; el.style.transform = 'translateY(0)'; el.style.transition = 'opacity .45s ease, transform .45s ease'; };
     if (!('IntersectionObserver' in window)) reveal();
-    else new IntersectionObserver((entries, observer) => { if (entries[0].isIntersecting) { reveal(); observer.disconnect(); } }, { threshold: .12 }).observe(element);
+    else new IntersectionObserver((entries, observer) => { if (entries[0].isIntersecting) { reveal(); observer.disconnect(); } }, { threshold: .1 }).observe(el);
 });
 </script>
 @endsection
