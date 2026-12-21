@@ -9,7 +9,7 @@
     $mainUrl = url('/jasa/website');
     $canonicalUrl = url('/jasa/website/contoh-desain/company-profile/b2b-capability');
     
-    $heroImage = asset('assets/website-designs/aurelia-editorial.svg');
+    $heroImage = 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80';
     $whatsappUrl = 'https://wa.me/'.$waNumber.'?text='.urlencode('Halo Aurelia Studio, saya ingin mendiskusikan kebutuhan proyek arsitektur dan interior B2B.');
 
     $projects = [
@@ -23,7 +23,7 @@
             'area' => '650 m²', 
             'scope' => 'Architecture & Interior', 
             'desc' => 'An exploration of exposed concrete, natural light voids, and private dry landscape.',
-            'img' => asset('assets/website-designs/project-monolith.svg'),
+            'img' => 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
             'client_brief' => 'The client commissioned Aurelia Studio to create a monumental private sanctuary that integrates raw concrete architecture with seamless tropical microclimates. The brief required high privacy, unobstructed sightlines, and durable materials that withstand coastal humidity.',
             'concept' => 'We designed a series of interlocking volumes separated by reflection ponds and vertical light wells. This creates natural cross-ventilation and dramatic play of shadows throughout the day.',
             'material' => 'Board-formed exposed concrete, local Sukabumi stone, sustainable teak joinery, and custom blackened steel framing.'
@@ -38,7 +38,7 @@
             'area' => '820 m²', 
             'scope' => 'Full Design & Build', 
             'desc' => 'Travertine walls, black steel detailing, and museum-grade climate illumination.',
-            'img' => asset('assets/website-designs/project-senopati.svg'),
+            'img' => 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80',
             'client_brief' => 'To design a high-security, acoustically balanced private art gallery and executive reception hall in the heart of Senopati commercial district.',
             'concept' => 'Layered travertine stone facades with recessed linear warm lighting that emphasizes texture and monumental scale.',
             'material' => 'Roman travertine, blackened structural steel, acoustic plaster, and museum-grade track lighting.'
@@ -53,7 +53,7 @@
             'area' => '1,400 m²', 
             'scope' => 'Master Plan & Architecture', 
             'desc' => 'Cantilevered limestone structure overlooking the Indian Ocean.',
-            'img' => asset('assets/website-designs/project-uluwatu.svg'),
+            'img' => 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80',
             'client_brief' => 'A luxury hospitality pavilion perched 70 meters above sea level, requiring structural engineering precision against severe wind loads.',
             'concept' => 'A striking 12-meter cantilever structure extending over the cliff edge, framing uninterrupted ocean horizons from every interior angle.',
             'material' => 'Local Palimanan limestone, marine-grade stainless steel, frameless structural low-iron glass, and weathered ironwood.'
@@ -68,7 +68,7 @@
             'area' => '950 m²', 
             'scope' => 'Restoration & Interior', 
             'desc' => 'Colonial restoration infused with warm teak joinery and austere minimalism.',
-            'img' => asset('assets/website-designs/project-menteng.svg'),
+            'img' => 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=80',
             'client_brief' => 'Adaptive reuse of a 1920s Dutch colonial heritage building into a contemporary private investment headquarters.',
             'concept' => 'Preserving exterior heritage facade while carving out an ultra-minimalist interior core wrapped in warm vertical teak battens.',
             'material' => 'Restored brick masonry, recycled teak timber, terrazzo flooring, and brushed brass fixtures.'
