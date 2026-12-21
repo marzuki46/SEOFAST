@@ -177,7 +177,7 @@
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
     
-    body:has(.sw-page) > header.glass-nav, body:has(.sw-page) > footer, body:has(.sw-page) > .glow-orb { display:none; }
+    body:has(.sw-page) > header.glass-nav, body:has(.sw-page) > header:not(.sw-nav), body:has(.sw-page) > footer, body:has(.sw-page) > .glow-orb { display:none !important; }
     
     .sw-page { --sw-bg:#FFFFFF; --sw-ink:#111318; --sw-blue:#1457ED; --sw-light:#E8EBF0; --sw-gray:#A8AFBA; --sw-muted:#5A6376; --sw-border:#E2E6EE; color:var(--sw-ink); background:var(--sw-bg); font-family:'Inter',sans-serif; }
     .sw-container { width:min(1280px, calc(100% - 64px)); margin-inline:auto; }
