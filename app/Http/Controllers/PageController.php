@@ -72,6 +72,7 @@ class PageController extends Controller
         }
 
         $standalone = ['juki-landing', 'juki-about', 'juki-services', 'juki-service-detail', 'juki-website-showcase', 'juki-website-category', 'juki-company-profile-category', 'juki-corporate-editorial-design', 'juki-industrial-authority-design', 'juki-b2b-capability-design', 'juki-furniture-exporter-design', 'juki-saka-timber-design', 'juki-aurelia-studio-design', 'juki-nexus-scale-design', 'juki-aurelia-editorial-design', 'juki-aurelia-enterprise-design'];
+        $standalone[] = 'juki-executive-minimal-design';
         if (in_array($template, $standalone, true)) {
             if ($template === 'juki-service-detail' && trim($page->slug, '/') === 'jasa/website') {
                 return view('pages.templates.juki-website-service', compact('page'));

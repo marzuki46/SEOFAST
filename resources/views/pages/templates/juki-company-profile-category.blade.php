@@ -216,7 +216,14 @@
                     @endphp
                     <article class="cp-design" style="--design-accent:{{ $designAccent }}">
                         <div class="cp-design-preview" aria-hidden="true"><div class="cp-design-browser"><div class="cp-design-browser-bar"></div><div class="cp-design-layout"><div class="cp-design-copy"><i></i><i></i><b></b></div><div class="cp-design-shape"></div><div class="cp-design-lines"><i></i><i></i></div></div></div></div>
-                        <div class="cp-design-body"><small>Direction {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }} · {{ $designAudience }}</small><h3>{{ $designName }}</h3><p>{{ $designDescription }}</p>@if($index === 0)<a href="{{ url('/jasa/website/contoh-desain/company-profile/corporate-editorial') }}">Open this direction →</a>@elseif($index === 1)<a href="{{ url('/jasa/website/contoh-desain/company-profile/industrial-authority') }}">Open this direction →</a>@elseif($index === 2)<a href="{{ url('/jasa/website/contoh-desain/company-profile/b2b-capability') }}">Open this direction →</a>@endif</div>
+                        <div class="cp-design-body">
+                            <small>Direction {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }} · {{ $designAudience }}</small>
+                            <h3>{{ $designName }}</h3><p>{{ $designDescription }}</p>
+                            @php($direction = ['corporate-editorial', 'industrial-authority', 'b2b-capability', 'executive-minimal'][$index] ?? null)
+                            @if($direction)
+                                <a href="{{ url('/jasa/website/contoh-desain/company-profile/'.$direction) }}">Open this direction →</a>
+                            @endif
+                        </div>
                     </article>
                 @endforeach
             </div>

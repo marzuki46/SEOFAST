@@ -1,0 +1,50 @@
+body:has(#executive)>:is(header,footer,.glow-orb),body:has(#executive)>div:has(#juki-chat-panel){display:none}
+#executive{--ink:#27354a;--line:#d6dbe0;--serif:Georgia,'Times New Roman',serif;background:white;color:var(--ink);font:15px/1.7 Inter,sans-serif}
+#executive .em-wrap{width:min(89%,1200px);margin:auto}
+#executive .em-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:13px;padding-block:24px}
+#executive nav{border-bottom:1px solid var(--line)}
+#executive .em-links{display:flex;gap:clamp(20px,4vw,56px)}
+#executive a{display:inline-flex;align-items:center;min-height:44px}
+#executive .em-logo{font:30px/1 var(--serif);letter-spacing:-.055em;flex-direction:column;justify-content:center;gap:5px}
+#executive .em-logo span,#executive small{font:500 10px/1.5 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+#executive .em-logo span{font-size:8px;letter-spacing:.45em}
+#executive .em-link{border-bottom:1px solid currentColor;font-weight:500}
+#executive :focus-visible{outline:2px solid #42649b;outline-offset:4px}
+#executive a:hover,#executive summary:hover{color:#577597}
+#executive .em-intro{text-align:center;padding:clamp(54px,6vw,96px) 5%}
+#executive :is(h1,h2){font:400 clamp(38px,4vw,62px)/1.06 var(--serif);letter-spacing:-.05em;margin:22px auto}
+#executive h1{font-size:clamp(44px,8vw,120px);line-height:.95;margin-bottom:30px}
+#executive em{color:#596e83}
+#executive p{color:#4a5764;max-width:52ch;margin:auto;text-wrap:pretty}
+#executive .em-team{display:grid;gap:clamp(22px,3vw,52px);align-items:start;padding-bottom:clamp(64px,9vw,144px)}
+#executive details{min-width:0}
+#executive summary{position:relative;cursor:pointer;list-style:none;font-size:13px}
+#executive summary::-webkit-details-marker{display:none}
+#executive summary:after{content:'+';position:absolute;right:0;bottom:5px;font:26px var(--serif)}
+#executive details[open] summary:after{content:'−'}
+#executive .em-name{display:block;margin:20px 0 6px;font:clamp(22px,2vw,32px)/1.2 var(--serif);letter-spacing:-.03em}
+#executive details p{margin:16px 0 24px}
+#executive img{width:100%;height:auto;object-fit:cover}
+#executive .em-split{border-top:1px solid var(--line);display:grid;gap:24px;padding-block:clamp(60px,8vw,126px)}
+#executive .em-split details{border-bottom:1px solid var(--line)}
+#executive .em-split summary{padding:22px 30px 22px 0;font:clamp(23px,2.2vw,34px) var(--serif);letter-spacing:-.03em}
+#executive .em-split summary:after{bottom:22px}
+#executive #firma{display:grid;background:#f1f4f6;align-items:center}
+#executive #firma div{padding:clamp(40px,6vw,104px)}
+#executive #firma p{margin:0}
+#executive #firma img{height:100%;min-height:0}
+#executive footer,#executive aside{border-top:1px solid var(--line)}
+#executive aside.em-row{padding-block:10px;color:#526276;font-size:12px}
+@media(min-width:760px){
+    #executive .em-team{grid-template-columns:1fr 1.12fr 1fr}
+    #executive .em-team details:not(:nth-child(2)){margin-top:clamp(48px,5vw,80px)}
+    #executive .em-split,#executive #firma{grid-template-columns:1fr 1fr}
+}
+@media(max-width:759px){
+    #executive nav.em-row{padding:14px 0;gap:6px}
+    #executive .em-links{width:100%;order:3;justify-content:space-between}
+    #executive .em-team{max-width:440px;gap:42px}
+    #executive .em-team details:nth-child(2){order:-1}
+    #executive footer span{order:3;width:100%}
+}
+@media(prefers-reduced-motion:reduce){html:has(#executive){scroll-behavior:auto}}
