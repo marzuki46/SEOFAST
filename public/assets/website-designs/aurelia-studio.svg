@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Aurelia Studio Architecture Showcase</title>
+<desc id="desc">Executive minimal architecture portfolio hero with travertine tone, monumental framing, and light study</desc>
+<rect width="1200" height="760" fill="#ffffff"/>
+<rect width="1200" height="80" fill="#171717"/>
+<text x="70" y="48" fill="#ffffff" font-family="Cinzel,serif" font-size="20" font-weight="700" letter-spacing="4">AURELIA STUDIO</text>
+<text x="930" y="46" fill="#A16207" font-family="Josefin Sans,sans-serif" font-size="14" font-weight="600" letter-spacing="2">ARCHITECTURE</text>
+<rect x="70" y="140" width="1060" height="520" fill="#FAFAFA" stroke="#E5E5E5"/>
+<rect x="130" y="200" width="560" height="400" fill="#E8ECF0"/>
+<path d="M130 200h560v400H130z" fill="none" stroke="#D4AF37" stroke-width="2"/>
+<path d="M220 280h380v240H220z" fill="#171717"/>
+<text x="260" y="380" fill="#ffffff" font-family="Cinzel,serif" font-size="28" font-weight="600">THE MONOLITH RESIDENCE</text>
+<text x="260" y="415" fill="#A16207" font-family="Josefin Sans,sans-serif" font-size="14" letter-spacing="3">JAKARTA SELATAN · 2025</text>
+<text x="735" y="230" fill="#171717" font-family="Cinzel,serif" font-size="32" font-weight="600">Monumental</text>
+<text x="735" y="270" fill="#A16207" font-family="Cinzel,serif" font-size="32" font-weight="600" font-style="italic">Minimalism.</text>
+<text x="735" y="325" fill="#737373" font-family="Josefin Sans,sans-serif" font-size="16" font-weight="400">Raw concrete, natural voids,</text>
+<text x="735" y="350" fill="#737373" font-family="Josefin Sans,sans-serif" font-size="16" font-weight="400">and absolute stillness.</text>
+<rect x="735" y="410" width="190" height="50" fill="#A16207"/>
+<text x="770" y="441" fill="#ffffff" font-family="Josefin Sans,sans-serif" font-size="13" font-weight="700" letter-spacing="2">VIEW WORKS</text>
+</svg>
