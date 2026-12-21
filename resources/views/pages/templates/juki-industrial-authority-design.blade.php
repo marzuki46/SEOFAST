@@ -8,26 +8,151 @@
     $categoryUrl = url('/jasa/website/contoh-desain/company-profile');
     $galleryUrl = url('/jasa/website/contoh-desain');
     $canonicalUrl = url('/jasa/website/contoh-desain/company-profile/industrial-authority');
-    $heroImage = asset('assets/website-designs/industrial-authority.svg');
-    $whatsappUrl = 'https://wa.me/'.$waNumber.'?text='.urlencode('Halo Tri Marzuki, saya tertarik dengan desain Industrial Authority untuk website company profile industri atau manufaktur.');
-    $faq = [
-        ['q' => 'Apa yang membedakan Industrial Authority dari Corporate Editorial?', 'a' => 'Corporate Editorial menekankan narasi dan studi kasus. Industrial Authority lebih teknis, modular, dan berorientasi pada kapasitas, spesifikasi, area layanan, sertifikasi, serta quotation B2B.'],
-        ['q' => 'Untuk bisnis apa desain ini cocok?', 'a' => 'Cocok untuk manufaktur, engineering, kontraktor, supplier, distributor, energi, logistik, dan vendor yang perlu terlihat siap menangani pekerjaan serius.'],
-        ['q' => 'Apakah desain ini bisa menampilkan data teknis?', 'a' => 'Bisa. Kapasitas, spesifikasi, proses kerja, standar mutu, sertifikasi, area layanan, dan katalog dapat ditampilkan dalam struktur yang mudah dipindai.'],
+    $whatsappUrl = 'https://wa.me/'.$waNumber.'?text='.urlencode('Halo Tri Marzuki, saya tertarik dengan desain Industrial Authority untuk website perusahaan manufaktur dan industrial.');
+
+    $metrics = [
+        ['num' => '45,000 m²', 'lbl' => 'Production Capacity', 'sub' => 'Advanced fabrication facility'],
+        ['num' => 'ISO 9001', 'lbl' => 'Quality Assurance', 'sub' => 'Certified precision manufacturing'],
+        ['num' => '18+', 'lbl' => 'Years Experience', 'sub' => 'Heavy industrial deployment'],
+        ['num' => '24/7', 'lbl' => 'Service Coverage', 'sub' => 'Plant maintenance & telemetry'],
     ];
+
+    $capabilities = [
+        [
+            'num' => '01',
+            'name' => 'Advanced Manufacturing',
+            'desc' => 'High-precision CNC machining, robotic welding, and automated component stamping for heavy industrial machinery.',
+            'app' => 'Eliminates dimensional variance and ensures maximum tolerance compliance across large production runs.'
+        ],
+        [
+            'num' => '02',
+            'name' => 'Industrial Engineering',
+            'desc' => 'Custom mechanical design, structural load analysis, and rigorous finite element testing for harsh operational environments.',
+            'app' => 'Mitigates structural failure risks and optimizes equipment lifespan under continuous heavy duty loads.'
+        ],
+        [
+            'num' => '03',
+            'name' => 'Project Management',
+            'desc' => 'End-to-end turnkey project execution, multi-site logistics coordination, and strict milestone governance.',
+            'app' => 'Prevents budget overruns and schedule delays in complex multi-million dollar capital deployments.'
+        ],
+        [
+            'num' => '04',
+            'name' => 'Technical Support & Spares',
+            'desc' => 'Rapid deployment of field engineers, rapid CNC tooling replacement, and predictive IoT telemetry retrofitting.',
+            'app' => 'Reduces unplanned facility downtime and ensures zero disruption to primary production cycles.'
+        ],
+    ];
+
+    $specs = [
+        ['param' => 'Material Grades', 'val' => 'AISI 316L, Titanium Grade 5, Structural Steel Q345B, Hardox 500'],
+        ['param' => 'Operating Temperature', 'val' => '-40°C to +650°C continuous duty tolerance'],
+        ['param' => 'Machining Tolerance', 'val' => '±0.005 mm micro-precision calibration'],
+        ['param' => 'Load Capacity', 'val' => 'Up to 120 metric tons static load testing'],
+        ['param' => 'Quality Certifications', 'val' => 'ISO 9001:2015, ISO 14001, OHSAS 18001, ASME Stamp'],
+        ['param' => 'Inspection Standard', 'val' => 'Ultrasonic Testing (UT), Magnetic Particle (MT), X-Ray Radiography'],
+    ];
+
+    $industries = [
+        [
+            'title' => 'Manufacturing & Fabrication',
+            'desc' => 'Heavy assembly lines, robotic stamping cells, and custom industrial machinery building.',
+            'img' => 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+            'need' => 'High throughput and zero-defect component repeatability.'
+        ],
+        [
+            'title' => 'Construction & Civil Engineering',
+            'desc' => 'Structural steel framing, precast concrete molds, and mega-infrastructure support.',
+            'img' => 'https://images.unsplash.com/photo-1541888946425-d0fbb18f244c?auto=format&fit=crop&w=800&q=80',
+            'need' => 'Rigorous load testing and certified structural compliance.'
+        ],
+        [
+            'title' => 'Logistics & Warehousing',
+            'desc' => 'Automated sorting conveyors, high-bay storage racks, and heavy material handling gear.',
+            'img' => 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80',
+            'need' => 'Durability under 24/7 continuous belt and crane operations.'
+        ],
+        [
+            'title' => 'Energy & Utilities',
+            'desc' => 'Grid substation enclosures, turbine components, and pipeline valve assemblies.',
+            'img' => 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=80',
+            'need' => 'Extreme temperature resistance and corrosive environment protection.'
+        ],
+        [
+            'title' => 'Mining & Mineral Processing',
+            'desc' => 'Crusher wear plates, slurry pump housings, and heavy conveyor pulleys.',
+            'img' => 'https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=800&q=80',
+            'need' => 'High abrasion resistance and impact durability.'
+        ],
+        [
+            'title' => 'Industrial Supply Chain',
+            'desc' => 'Vendor-managed inventory, precision hardware kits, and custom OEM replacement parts.',
+            'img' => 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
+            'need' => 'JIT delivery reliability and stringent traceability.'
+        ],
+    ];
+
+    $projects = [
+        [
+            'name' => 'Automated Heavy Press Line Retrofit',
+            'industry' => 'Manufacturing',
+            'location' => 'Cikarang Industrial Estate, West Java',
+            'year' => '2025',
+            'scope' => 'Complete mechanical overhaul and PLC telemetry integration for three 2,000-ton hydraulic presses.',
+            'challenge' => 'Frequent seal failures and 4-second cycle jitter causing inconsistent stamped part geometry.',
+            'solution' => 'Fabricated custom high-pressure manifolds, upgraded proportional valves, and installed closed-loop linear encoders.',
+            'outcome' => 'Eliminated jitter entirely, reduced cycle time by 18%, and extended seal service life to 12,000 operating hours.',
+            'img' => 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80'
+        ],
+        [
+            'name' => 'Offshore Pipeline Valve Assembly',
+            'industry' => 'Energy & Utilities',
+            'location' => 'Balikpapan, East Kalimantan',
+            'year' => '2024',
+            'scope' => 'Engineering, fabrication, and hydrostatic testing of twenty-four 48-inch subsea ball valves.',
+            'challenge' => 'Extreme corrosive seawater exposure and 250 bar operating pressure requirements.',
+            'solution' => 'Utilized Inconel 625 weld overlay, tungsten carbide ball coatings, and dual Viton-metal barrier seals.',
+            'outcome' => 'Passed 100% API 6D destructive and non-destructive testing on first factory acceptance trial.',
+            'img' => 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80'
+        ],
+    ];
+
+    $standards = [
+        ['code' => 'ISO 9001:2015', 'desc' => 'Certified quality management system ensuring end-to-end traceability of raw materials and finished parts.'],
+        ['code' => 'ISO 14001:2015', 'desc' => 'Environmental management standards minimizing factory waste, energy consumption, and emissions.'],
+        ['code' => 'ISO 45001:2018', 'desc' => 'Occupational health and safety management providing zero-accident operational governance on site.'],
+        ['code' => 'ASME Section VIII', 'desc' => 'Boiler and pressure vessel manufacturing certification with rigorous hydrostatic burst testing.'],
+    ];
+
+    $process = [
+        ['num' => '01', 'title' => 'Assess', 'desc' => 'Understand project requirements, operational load conditions, and exact metallurgical specifications.'],
+        ['num' => '02', 'title' => 'Specify', 'desc' => 'Define technical blueprints, material grades, tolerance limits, and milestone delivery schedules.'],
+        ['num' => '03', 'title' => 'Execute', 'desc' => 'Deliver precision fabrication and assembly governed by ISO-certified shopfloor quality checks.'],
+        ['num' => '04', 'title' => 'Verify', 'desc' => 'Conduct nondestructive testing, load testing, and official factory acceptance certification.'],
+    ];
+
+    $faq = [
+        ['q' => 'What are your primary manufacturing capabilities?', 'a' => 'We specialize in heavy CNC machining, robotic welding, structural steel fabrication, and custom industrial equipment building across a 45,000 sqm facility.'],
+        ['q' => 'What material standards and grades do you work with?', 'a' => 'We routinely fabricate using structural steel (Q345B, ASTM A36), stainless steel (304, 316L), Hardox abrasion-resistant plates, and specialized alloys like Inconel.'],
+        ['q' => 'How do you guarantee quality and compliance?', 'a' => 'Every component undergoes strict dimensional inspection, ultrasonic testing (UT), and magnetic particle inspection (MT) under our ISO 9001:2015 certified quality system.'],
+        ['q' => 'Can you handle custom turnkey industrial projects?', 'a' => 'Yes. Our multidisciplinary engineering team manages projects from initial technical assessment and CAD blueprinting to fabrication, site installation, and telemetry setup.'],
+        ['q' => 'What is your typical project lead time?', 'a' => 'Lead times range from 3 weeks for standard precision parts to 4-16 months for large-scale custom machinery and turnkey plant retrofits based on engineering complexity.'],
+        ['q' => 'How can we request a formal quotation?', 'a' => 'You can submit your technical drawings and volume requirements via our procurement inquiry form or contact our engineering sales desk directly via WhatsApp.'],
+    ];
+
     $faqSchema = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => collect($faq)->map(fn ($item) => ['@type' => 'Question', 'name' => $item['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item['a']]])->all()];
 @endphp
 
-@section('title', 'Industrial Authority — Contoh Website Company Profile Industri | Juki')
-@section('meta_description', 'Industrial Authority adalah konsep website company profile untuk manufaktur, industri, vendor B2B, dan kontraktor dengan struktur teknis serta CTA quotation.')
+@section('title', 'Industrial Authority — Engineering Precision & Industrial Manufacturing')
+@section('meta_description', 'Industrial Authority is an enterprise-grade industrial engineering and manufacturing company profile featuring advanced fabrication, technical specs, and B2B procurement.')
 @section('canonical_url', $canonicalUrl)
-@section('og_image', $heroImage)
+@section('og_image', $projects[0]['img'])
 
 @section('head_extra')
     <script type="application/ld+json">{!! json_encode([
-        '@context' => 'https://schema.org', '@type' => 'WebPage', 'name' => 'Design 02 Industrial Authority',
-        'description' => 'Konsep desain website company profile industrial untuk manufaktur, vendor B2B, engineering, dan kontraktor.',
-        'url' => $canonicalUrl, 'image' => $heroImage,
+        '@context' => 'https://schema.org', '@type' => 'WebPage', 'name' => 'Industrial Authority Technical Company Profile',
+        'description' => 'Heavy industrial engineering, precision manufacturing, and procurement solutions.',
+        'url' => $canonicalUrl, 'image' => $projects[0]['img'],
         'isPartOf' => ['@type' => 'WebPage', 'name' => 'Website Company Profile', 'url' => $categoryUrl],
     ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
     <script type="application/ld+json">{!! json_encode($faqSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
@@ -35,138 +160,432 @@
 
 @section('styles')
 <style>
-    @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
-    body:has(.ia-page) > header.glass-nav,body:has(.ia-page) > footer,body:has(.ia-page) > .glow-orb { display:none; }
-    .ia-page { --ia-navy:#0f172a; --ia-blue:#0369a1; --ia-cyan:#38bdf8; --ia-paper:#f8fafc; --ia-slate:#334155; --ia-line:#dbe3ea; color:var(--ia-navy); background:var(--ia-paper); font-family:'Source Sans 3','Inter',sans-serif; }
-    .ia-page h1,.ia-page h2,.ia-page h3,.ia-page strong { font-family:'Lexend','Inter',sans-serif; }
-    .ia-container { width:min(1240px,calc(100% - 48px)); margin-inline:auto; }
-    .ia-nav { position:sticky; top:0; z-index:30; color:#fff; background:var(--ia-navy); border-bottom:1px solid rgba(125,211,252,.22); }
-    .ia-nav-inner { display:flex; justify-content:space-between; align-items:center; min-height:72px; gap:30px; }
-    .ia-logo { display:flex; align-items:center; gap:11px; color:#fff; font-family:'Lexend',sans-serif; font-size:.78rem; font-weight:700; letter-spacing:.06em; text-decoration:none; text-transform:uppercase; }
-    .ia-logo-mark { width:30px; height:30px; display:grid; place-items:center; color:#fff; background:var(--ia-blue); font-size:.72rem; }
-    .ia-menu { display:flex; align-items:center; gap:28px; }
-    .ia-menu a { color:#cbd5e1; font-size:.78rem; font-weight:600; text-decoration:none; }
-    .ia-menu a:hover { color:var(--ia-cyan); }
-    .ia-menu .ia-nav-cta { padding:11px 15px; color:#fff; background:var(--ia-blue); }
-    .ia-hero { position:relative; overflow:hidden; color:#fff; background:var(--ia-navy); }
-    .ia-hero:before { content:""; position:absolute; inset:0; opacity:.16; background-image:linear-gradient(rgba(56,189,248,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.35) 1px,transparent 1px); background-size:48px 48px; mask-image:linear-gradient(90deg,#000,transparent 78%); }
-    .ia-hero-grid { position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,.9fr) minmax(430px,1.1fr); gap:65px; align-items:center; padding:88px 0 105px; }
-    .ia-code { display:flex; gap:10px; align-items:center; color:var(--ia-cyan); font-family:'Source Sans 3',sans-serif; font-size:.75rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
-    .ia-code i { display:block; width:34px; height:2px; background:var(--ia-cyan); }
-    .ia-hero h1 { max-width:650px; margin:22px 0 22px; color:#fff; font-size:clamp(3rem,6.5vw,6.5rem); line-height:.9; letter-spacing:-.075em; }
-    .ia-hero h1 em { color:var(--ia-cyan); font-style:normal; }
-    .ia-lead { max-width:570px; color:#cbd5e1; font-size:1.1rem; line-height:1.7; }
-    .ia-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
-    .ia-btn { display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:0 19px; border:1px solid var(--ia-cyan); font-size:.79rem; font-weight:700; text-decoration:none; transition:transform .2s ease,background .2s ease; }
-    .ia-btn:hover { transform:translateY(-2px); }
-    .ia-btn-primary { color:#fff; background:var(--ia-blue); border-color:var(--ia-blue); }
-    .ia-btn-secondary { color:#dbeafe; background:transparent; }
-    .ia-hero-visual { position:relative; }
-    .ia-hero-visual img { display:block; width:100%; border:1px solid rgba(125,211,252,.45); box-shadow:17px 17px 0 var(--ia-blue); animation:ia-enter .8s cubic-bezier(.16,1,.3,1) both; }
-    .ia-status { position:absolute; right:-16px; top:24px; display:flex; align-items:center; gap:8px; padding:10px 13px; color:#d1fae5; background:#14532d; font-size:.7rem; font-weight:700; }
-    .ia-status i { width:7px; height:7px; border-radius:50%; background:#4ade80; box-shadow:0 0 0 4px rgba(74,222,128,.16); }
-    .ia-metrics { display:grid; grid-template-columns:repeat(4,1fr); color:#fff; background:var(--ia-blue); }
-    .ia-metric { padding:23px 25px; border-right:1px solid rgba(255,255,255,.18); }
-    .ia-metric:last-child { border:0; }
-    .ia-metric strong { display:block; font-size:1rem; }
-    .ia-metric span { display:block; margin-top:4px; color:#dbeafe; font-size:.76rem; }
-    .ia-section { padding:100px 0; }
-    .ia-white { background:#fff; }
-    .ia-label { color:var(--ia-blue); font-size:.7rem; font-weight:800; letter-spacing:.15em; text-transform:uppercase; }
-    .ia-section h2 { max-width:760px; margin:12px 0 17px; font-size:clamp(2rem,4.2vw,4rem); line-height:.96; letter-spacing:-.065em; }
-    .ia-section-lead { max-width:650px; color:#526176; font-size:1.05rem; line-height:1.75; }
-    .ia-bento { display:grid; grid-template-columns:1.15fr .85fr .85fr; grid-template-rows:1fr 1fr; gap:15px; margin-top:43px; }
-    .ia-bento-item { position:relative; min-height:180px; padding:24px; overflow:hidden; background:#e8f1f6; }
-    .ia-bento-item:first-child { grid-row:span 2; color:#fff; background:var(--ia-navy); }
-    .ia-bento-item:nth-child(2) { background:#dbeafe; }
-    .ia-bento-item:nth-child(3) { background:#e2e8f0; }
-    .ia-bento-item:nth-child(4) { color:#fff; background:var(--ia-blue); }
-    .ia-bento-item:nth-child(5) { background:#f1f5f9; }
-    .ia-bento-icon { width:29px; height:29px; margin-bottom:26px; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
-    .ia-bento-item h3 { margin:0 0 7px; font-size:1.05rem; }
-    .ia-bento-item p { max-width:300px; margin:0; color:#526176; font-size:.84rem; line-height:1.6; }
-    .ia-bento-item:first-child p,.ia-bento-item:nth-child(4) p { color:#dbeafe; }
-    .ia-bento-value { position:absolute; right:20px; top:17px; color:var(--ia-cyan); font-family:'Lexend',sans-serif; font-size:2.2rem; font-weight:700; }
-    .ia-proof-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:70px; align-items:center; }
-    .ia-proof-copy p { color:#526176; line-height:1.75; }
-    .ia-tech-frame { padding:25px; color:#fff; background:var(--ia-navy); }
-    .ia-tech-head { display:flex; justify-content:space-between; align-items:center; padding-bottom:16px; border-bottom:1px solid rgba(125,211,252,.3); color:#7dd3fc; font-size:.65rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
-    .ia-tech-row { display:grid; grid-template-columns:1fr 1fr; gap:14px; padding:19px 0; border-bottom:1px solid rgba(255,255,255,.12); }
-    .ia-tech-row strong { color:#fff; font-size:.88rem; }
-    .ia-tech-row span { color:#94a3b8; font-size:.78rem; text-align:right; }
-    .ia-tech-bar { height:8px; margin-top:19px; background:linear-gradient(90deg,var(--ia-cyan) 0 76%,#334155 76%); }
-    .ia-case-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:45px; margin-top:42px; }
-    .ia-case-visual { min-height:370px; padding:22px; background:#cbd5e1; }
-    .ia-case-panel { height:100%; padding:23px; background:#fff; }
-    .ia-case-panel-top { display:flex; justify-content:space-between; padding-bottom:16px; border-bottom:2px solid var(--ia-navy); font-size:.65rem; font-weight:700; letter-spacing:.1em; }
-    .ia-case-panel h3 { max-width:420px; margin:45px 0 35px; font-size:2.6rem; line-height:.92; letter-spacing:-.07em; }
-    .ia-case-charts { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-    .ia-chart { height:100px; padding:12px; background:var(--ia-navy); }
-    .ia-chart svg { width:100%; height:100%; fill:none; stroke:var(--ia-cyan); stroke-width:3; }
-    .ia-case-copy { align-self:center; }
-    .ia-case-copy h3 { margin:0 0 13px; font-size:1.55rem; }
-    .ia-case-copy p { color:#526176; line-height:1.75; }
-    .ia-list { margin:24px 0 0; padding:0; list-style:none; border-top:1px solid var(--ia-line); }
-    .ia-list li { padding:14px 0; border-bottom:1px solid var(--ia-line); font-size:.85rem; }
-    .ia-list li:before { content:"+"; margin-right:12px; color:var(--ia-blue); font-size:1.1rem; font-weight:800; }
-    .ia-process { display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:45px; border-top:2px solid var(--ia-navy); }
-    .ia-process-item { padding:22px 20px 0 0; border-right:1px solid var(--ia-line); }
-    .ia-process-item:not(:first-child) { padding-left:20px; }
-    .ia-process-item:last-child { border:0; }
-    .ia-process-item span { color:var(--ia-blue); font-family:'Lexend',sans-serif; font-size:1.25rem; }
-    .ia-process-item h3 { margin:14px 0 7px; font-size:1rem; }
-    .ia-process-item p { margin:0; color:#526176; font-size:.82rem; line-height:1.65; }
-    .ia-faq { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:35px; }
-    .ia-faq details { padding:20px; border:1px solid var(--ia-line); background:#fff; }
-    .ia-faq summary { cursor:pointer; font-weight:700; line-height:1.45; }
-    .ia-faq p { margin:12px 0 0; color:#526176; line-height:1.7; }
-    .ia-final { padding:100px 0; color:#fff; background:var(--ia-navy); }
-    .ia-final h2 { max-width:760px; margin:13px 0 16px; color:#fff; font-size:clamp(2.4rem,5vw,5.2rem); line-height:.9; letter-spacing:-.07em; }
-    .ia-final p { max-width:570px; color:#cbd5e1; line-height:1.75; }
-    .ia-footer { color:#cbd5e1; background:#020617; }
-    .ia-footer-main { display:grid; grid-template-columns:1.3fr .7fr .7fr; gap:55px; padding:58px 0 46px; }
-    .ia-footer strong { color:#fff; font-family:'Lexend',sans-serif; font-size:1.05rem; }
-    .ia-footer p { max-width:340px; color:#94a3b8; font-size:.8rem; line-height:1.7; }
-    .ia-footer h3 { margin:0 0 14px; color:#fff; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; }
-    .ia-footer a { display:block; margin-bottom:10px; color:#94a3b8; font-size:.8rem; text-decoration:none; }
-    .ia-footer a:hover { color:var(--ia-cyan); }
-    .ia-footer-bottom { padding:16px 0; border-top:1px solid #1e293b; color:#64748b; font-size:.7rem; }
-    @keyframes ia-enter { from { opacity:0; transform:translateX(22px); } to { opacity:1; transform:translateX(0); } }
-    @media (max-width:900px) { .ia-hero-grid,.ia-proof-grid,.ia-case-grid { grid-template-columns:1fr; } .ia-hero-visual { max-width:720px; } .ia-bento { grid-template-columns:1fr 1fr; grid-template-rows:auto; } .ia-bento-item:first-child { grid-row:span 1; grid-column:span 2; } }
-    @media (max-width:680px) { .ia-container { width:min(100% - 28px,1240px); } .ia-menu a:not(.ia-nav-cta) { display:none; } .ia-hero-grid { padding:58px 0 70px; } .ia-hero h1 { font-size:clamp(3rem,15vw,5rem); } .ia-metrics { grid-template-columns:1fr 1fr; } .ia-metric:nth-child(2) { border-right:0; } .ia-metric:nth-child(-n+2) { border-bottom:1px solid rgba(255,255,255,.18); } .ia-section { padding:70px 0; } .ia-bento { grid-template-columns:1fr; } .ia-bento-item:first-child { grid-column:auto; } .ia-process { grid-template-columns:1fr 1fr; gap:20px 0; } .ia-process-item:nth-child(2) { border-right:0; } .ia-process-item:nth-child(3) { padding-left:0; } .ia-process-item { padding-top:20px; } .ia-process-item:nth-child(n+3) { border-top:1px solid var(--ia-line); } .ia-faq { grid-template-columns:1fr; } .ia-footer-main { grid-template-columns:1fr 1fr; gap:30px; } .ia-footer-main > div:first-child { grid-column:span 2; } }
-    @media (max-width:430px) { .ia-footer-main { grid-template-columns:1fr; } .ia-footer-main > div:first-child { grid-column:auto; } }
-    @media (prefers-reduced-motion:reduce) { .ia-btn,.ia-hero-visual img { transition:none; animation:none; } }
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+    
+    body:has(.ia-page) > header.glass-nav, body:has(.ia-page) > footer, body:has(.ia-page) > .glow-orb { display:none; }
+    
+    .ia-page { 
+        --ia-graphite: #171D23; 
+        --ia-steel: #29343D; 
+        --ia-paper: #F2F3F1; 
+        --ia-white: #FFFFFF; 
+        --ia-orange: #F28C28; 
+        --ia-grey: #A8AFBA; 
+        --ia-border: #D9DEE2; 
+        color: var(--ia-graphite); 
+        background: var(--ia-paper); 
+        font-family: 'IBM Plex Sans', 'Inter', sans-serif; 
+    }
+    .ia-container { width: min(1280px, calc(100% - 64px)); margin-inline: auto; }
+    
+    /* Demo Top Bar */
+    .ia-demo-bar { background: #11151B; color: #D9DEE2; padding: 10px 24px; font-size: .78rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #29343D; }
+    .ia-demo-bar a { color: #F28C28; text-decoration: none; font-weight: 600; }
+
+    /* Navigation */
+    .ia-nav { position: sticky; top: 0; z-index: 50; background: var(--ia-graphite); border-bottom: 1px solid #29343D; }
+    .ia-nav-inner { display: flex; align-items: center; justify-content:space-between; height: 80px; }
+    .ia-logo { font-family: 'Inter', sans-serif; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+    .ia-logo-box { width: 32px; height: 32px; background: var(--ia-orange); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: .8rem; }
+    .ia-menu { display: flex; align-items: center; gap: 32px; }
+    .ia-menu a { color: var(--ia-grey); font-size: .8rem; font-weight: 600; text-decoration: none; text-transform: uppercase; letter-spacing: .08em; transition: color .2s; }
+    .ia-menu a:hover { color: #fff; }
+    .ia-nav-cta { padding: 12px 24px; background: var(--ia-orange); color: #fff; font-size: .8rem; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: .08em; transition: background .2s; }
+    .ia-nav-cta:hover { background: #d7781e; }
+
+    /* Hero */
+    .ia-hero { background: var(--ia-graphite); color: #fff; padding: 90px 0 0; position: relative; overflow: hidden; border-bottom: 4px solid var(--ia-orange); }
+    .ia-hero::before { content:''; position: absolute; inset: 0; background-image: linear-gradient(rgba(242,140,40,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(242,140,40,0.05) 1px, transparent 1px); background-size: 60px 60px; pointer-events: none; }
+    .ia-hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; align-items: center; padding-bottom: 80px; position: relative; z-index: 1; }
+    .ia-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .75rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--ia-orange); margin-bottom: 20px; }
+    .ia-eyebrow::before { content:''; width: 14px; height: 3px; background: var(--ia-orange); display: inline-block; }
+    .ia-hero h1 { font-size: clamp(3rem, 5.5vw, 5.2rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 24px; }
+    .ia-hero p { color: var(--ia-grey); font-size: 1.1rem; line-height: 1.7; margin: 0 0 35px; max-width: 540px; }
+    .ia-hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+    .ia-btn { display: inline-flex; align-items: center; gap: 8px; padding: 15px 28px; font-size: .8rem; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: .08em; transition: all .2s; }
+    .ia-btn-orange { background: var(--ia-orange); color: #fff; }
+    .ia-btn-orange:hover { background: #d7781e; transform: translateY(-1px); }
+    .ia-btn-outline { background: transparent; border: 1px solid var(--ia-border); color: #fff; }
+    .ia-btn-outline:hover { border-color: #fff; }
+    .ia-hero-img-wrap { position: relative; }
+    .ia-hero-img { width: 100%; height: 480px; object-fit: cover; border: 1px solid var(--ia-steel); display: block; filter: contrast(1.05); }
+    
+    /* Metrics Strip */
+    .ia-metrics { background: var(--ia-steel); border-top: 1px solid #364350; }
+    .ia-metrics-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+    .ia-metric-card { padding: 30px; border-right: 1px solid #364350; }
+    .ia-metric-card:last-child { border-right: none; }
+    .ia-metric-val { font-size: 2.2rem; font-weight: 800; color: #fff; letter-spacing: -0.03em; font-family: 'Inter', sans-serif; margin-bottom: 6px; display: block; }
+    .ia-metric-lbl { font-size: .85rem; font-weight: 700; text-transform: uppercase; color: var(--ia-orange); margin-bottom: 4px; }
+    .ia-metric-sub { font-size: .78rem; color: var(--ia-grey); }
+
+    /* Section Global */
+    .ia-section { padding: 100px 0; border-bottom: 1px solid var(--ia-border); background: var(--ia-white); }
+    .ia-section.alt { background: var(--ia-paper); }
+    .ia-section-header { margin-bottom: 60px; }
+    .ia-section-header h2 { font-size: clamp(2.2rem, 4vw, 3.5rem); font-weight: 800; letter-spacing: -0.03em; margin: 12px 0 0; color: var(--ia-graphite); }
+
+    /* Capabilities Rows */
+    .ia-caps-list { display: flex; flex-direction: column; }
+    .ia-cap-row { display: grid; grid-template-columns: 80px 1.2fr 1.5fr 1fr; gap: 30px; align-items: center; padding: 35px 0; border-bottom: 1px solid var(--ia-border); transition: background .2s; }
+    .ia-cap-row:hover { background: var(--ia-paper); padding-inline: 20px; }
+    .ia-cap-num { font-family: monospace; font-size: 1.5rem; font-weight: 800; color: var(--ia-orange); }
+    .ia-cap-name h3 { font-size: 1.25rem; font-weight: 700; margin: 0; color: var(--ia-graphite); }
+    .ia-cap-desc { color: var(--ia-steel); font-size: .92rem; line-height: 1.6; margin: 0; }
+    .ia-cap-app { font-size: .82rem; color: var(--ia-graphite); background: var(--ia-paper); padding: 12px 16px; border: 1px solid var(--ia-border); }
+
+    /* Technical Specs Table */
+    .ia-spec-box { background: var(--ia-graphite); color: #fff; border: 1px solid var(--ia-steel); overflow: hidden; }
+    .ia-spec-table { width: 100%; border-collapse: collapse; }
+    .ia-spec-table th, .ia-spec-table td { padding: 22px 30px; text-align: left; border-bottom: 1px solid var(--ia-steel); font-size: .95rem; }
+    .ia-spec-table th { background: var(--ia-steel); font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ia-orange); font-weight: 700; }
+    .ia-spec-table td:first-child { font-weight: 700; color: #fff; width: 35%; }
+    .ia-spec-table td:last-child { color: var(--ia-grey); }
+
+    /* Industries Grid */
+    .ia-ind-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    .ia-ind-card { border: 1px solid var(--ia-border); background: var(--ia-white); overflow: hidden; }
+    .ia-ind-card img { width: 100%; height: 220px; object-fit: cover; display: block; border-bottom: 1px solid var(--ia-border); }
+    .ia-ind-body { padding: 25px; }
+    .ia-ind-body h3 { font-size: 1.2rem; font-weight: 700; margin: 0 0 10px; color: var(--ia-graphite); }
+    .ia-ind-body p { color: var(--ia-steel); font-size: .9rem; line-height: 1.6; margin: 0 0 15px; }
+    .ia-ind-need { font-size: .78rem; color: var(--ia-orange); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; border-top: 1px solid var(--ia-border); padding-top: 12px; }
+
+    /* Projects Grid */
+    .ia-proj-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .ia-proj-card { border: 1px solid var(--ia-border); background: var(--ia-white); padding: 30px; }
+    .ia-proj-card img { width: 100%; height: 300px; object-fit: cover; margin-bottom: 25px; border: 1px solid var(--ia-border); display: block; }
+    .ia-proj-meta { display: flex; justify-content: space-between; font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ia-orange); margin-bottom: 12px; }
+    .ia-proj-card h3 { font-size: 1.5rem; font-weight: 800; margin: 0 0 12px; color: var(--ia-graphite); }
+    .ia-proj-card p { color: var(--ia-steel); font-size: .92rem; line-height: 1.7; margin: 0 0 20px; }
+    .ia-proj-scope { font-size: .85rem; background: var(--ia-paper); padding: 15px; border-left: 3px solid var(--ia-orange); margin-bottom: 20px; }
+
+    /* Standards Grid */
+    .ia-std-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+    .ia-std-card { border: 1px solid var(--ia-border); background: var(--ia-white); padding: 35px; border-top: 4px solid var(--ia-orange); }
+    .ia-std-card h3 { font-size: 1.3rem; font-weight: 800; margin: 0 0 12px; color: var(--ia-graphite); font-family: monospace; }
+    .ia-std-card p { color: var(--ia-steel); font-size: .95rem; line-height: 1.7; margin: 0; }
+
+    /* Process Timeline */
+    .ia-proc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .ia-proc-card { border: 1px solid var(--ia-border); padding: 30px; background: var(--ia-white); position: relative; }
+    .ia-proc-num { font-family: monospace; font-size: 2rem; font-weight: 800; color: var(--ia-orange); margin-bottom: 15px; display: block; }
+    .ia-proc-card h4 { font-size: 1.1rem; font-weight: 700; margin: 0 0 8px; color: var(--ia-graphite); }
+    .ia-proc-card p { color: var(--ia-steel); font-size: .88rem; line-height: 1.6; margin: 0; }
+
+    /* FAQ */
+    .ia-faq-grid { display: grid; grid-template-columns: 1fr; gap: 16px; max-width: 900px; margin: 0 auto; }
+    .ia-faq-item { border: 1px solid var(--ia-border); padding: 24px 30px; background: var(--ia-white); }
+    .ia-faq-item h4 { font-size: 1.1rem; font-weight: 700; margin: 0 0 8px; color: var(--ia-graphite); }
+    .ia-faq-item p { color: var(--ia-steel); font-size: .95rem; line-height: 1.7; margin: 0; }
+
+    /* Inquiry Form */
+    .ia-form-box { background: var(--ia-graphite); color: #fff; border: 1px solid var(--ia-steel); padding: 50px; max-width: 900px; margin: 0 auto; }
+    .ia-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+    .ia-form-group { display: flex; flex-direction: column; gap: 8px; }
+    .ia-form-group.full { grid-column: span 2; }
+    .ia-form-group label { font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--ia-orange); }
+    .ia-form-group input, .ia-form-group select, .ia-form-group textarea { padding: 14px 18px; background: var(--ia-steel); border: 1px solid #364350; color: #fff; font-family: 'IBM Plex Sans', sans-serif; font-size: .95rem; }
+    .ia-form-group input:focus, .ia-form-group select:focus, .ia-form-group textarea:focus { outline: none; border-color: var(--ia-orange); }
+
+    /* Footer */
+    .ia-footer { background: #11151B; color: var(--ia-grey); padding: 80px 0 40px; font-size: .9rem; border-top: 1px solid var(--ia-steel); }
+    .ia-footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 50px; margin-bottom: 50px; }
+    .ia-footer h4 { color: #FFFFFF; font-size: 1rem; font-weight: 700; margin: 0 0 16px; letter-spacing: .05em; text-transform: uppercase; }
+    .ia-footer a { display: block; color: var(--ia-grey); text-decoration: none; margin-bottom: 10px; transition: color .2s; }
+    .ia-footer a:hover { color: #fff; }
+    .ia-footer-bottom { border-top: 1px solid #1f2833; padding-top: 25px; display: flex; justify-content: space-between; align-items: center; font-size: .78rem; color: #6b7280; }
+
+    @media(max-width:1024px) { .ia-hero-grid, .ia-cap-row, .ia-ind-grid, .ia-proj-grid, .ia-std-grid, .ia-proc-grid, .ia-metrics-grid, .ia-footer-grid, .ia-form-grid { grid-template-columns: 1fr; } .ia-menu { display: none; } }
 </style>
 @endsection
 
 @section('content')
-<main class="ia-page">
-    <nav class="ia-nav" aria-label="Industrial Authority navigation"><div class="ia-container ia-nav-inner"><a class="ia-logo" href="{{ $canonicalUrl }}"><span class="ia-logo-mark">IA</span> Industrial Authority</a><div class="ia-menu"><a href="#system">System</a><a href="#proof">Proof</a><a href="#process">Process</a><a href="#faq">FAQ</a><a class="ia-nav-cta" href="{{ $whatsappUrl }}">Request a capability review</a></div></div></nav>
+<div class=\"ia-demo-bar\">
+    <span>⚙️ <strong>Demo Template Preview:</strong> Industrial Authority (Technical B2B Engineering & Manufacturing)</span>
+    <div>
+        <a href=\"{{ $galleryUrl }}\">← Back to Design Gallery</a> | 
+        <a href=\"{{ $mainUrl }}\">Juki Website Services</a>
+    </div>
+</div>
 
-    <header class="ia-hero"><div class="ia-container ia-hero-grid"><div><span class="ia-code"><i></i> Design 02 / Industrial Company Profile</span><h1>Built for <em>serious work.</em></h1><p class="ia-lead">A technical company profile website for manufacturers, contractors, suppliers, and engineering teams that need to prove capability before the quotation request.</p><div class="ia-actions"><a class="ia-btn ia-btn-primary" href="{{ $whatsappUrl }}">Request a capability review →</a><a class="ia-btn ia-btn-secondary" href="#system">Inspect the system</a></div></div><div class="ia-hero-visual"><img src="{{ $heroImage }}" alt="Industrial Authority website design for industrial company profile" width="1200" height="760" fetchpriority="high"><div class="ia-status"><i></i> Operational direction</div></div></div></header>
+<main class=\"ia-page\">
+    <nav class=\"ia-nav\">
+        <div class=\"ia-container ia-nav-inner\">
+            <a href=\"{{ $canonicalUrl }}\" class=\"ia-logo\">
+                <div class=\"ia-logo-box\">IA</div>
+                INDUSTRIAL AUTHORITY
+            </a>
+            <div class=\"ia-menu\">
+                <a href=\"#capabilities\">Capabilities</a>
+                <a href=\"#specifications\">Specifications</a>
+                <a href=\"#industries\">Industries</a>
+                <a href=\"#projects\">Projects</a>
+                <a href=\"#standards\">Standards</a>
+                <a href=\"#process\">Process</a>
+                <a href=\"#inquiry\" class=\"ia-nav-cta\">Request a Quote</a>
+            </div>
+        </div>
+    </nav>
 
-    <div class="ia-metrics"><div class="ia-container" style="display:contents"><div class="ia-metric"><strong>Technical first</strong><span>Specs, process, and capacity</span></div><div class="ia-metric"><strong>B2B ready</strong><span>Built for serious buyers</span></div><div class="ia-metric"><strong>Proof-led</strong><span>Projects with context</span></div><div class="ia-metric"><strong>Quote-ready</strong><span>Clear next action</span></div></div></div>
+    <header class=\"ia-hero\">
+        <div class=\"ia-container\">
+            <div class=\"ia-hero-grid\">
+                <div>
+                    <div class=\"ia-eyebrow\">Industrial Systems / Company Profile</div>
+                    <h1>Built for <em>serious work.</em></h1>
+                    <p>Engineering excellence, advanced manufacturing, and reliable project delivery for demanding industrial operations across Indonesia.</p>
+                    <div class=\"ia-hero-actions\">
+                        <a href=\"#capabilities\" class=\"ia-btn ia-btn-orange\">Explore Capabilities →</a>
+                        <a href=\"#inquiry\" class=\"ia-btn ia-btn-outline\">Request a Quote ↗</a>
+                    </div>
+                </div>
+                <div class=\"ia-hero-img-wrap\">
+                    <img src=\"https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80\" alt=\"Industrial Manufacturing Facility\" class=\"ia-hero-img\" width=\"1200\" height=\"800\" fetchpriority=\"high\">
+                </div>
+            </div>
+        </div>
+        <div class=\"ia-metrics\">
+            <div class=\"ia-container ia-metrics-grid\" style=\"width:100%; max-width:100%; padding:0;\">
+                @foreach($metrics as $m)
+                <div class=\"ia-metric-card\" style=\"padding-left: calc((100vw - min(1280px, 100% - 64px)) / 2); @if($loop->first) padding-left: 32px; @endif\">
+                    <span class=\"ia-metric-val\">{{ $m['num'] }}</span>
+                    <div class=\"ia-metric-lbl\">{{ $m['lbl'] }}</div>
+                    <div class=\"ia-metric-sub\">{{ $m['sub'] }}</div>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </header>
 
-    <section id="system" class="ia-section ia-white"><div class="ia-container"><span class="ia-label">The system</span><h2>Turn capability into a signal of authority.</h2><p class="ia-section-lead">Industrial buyers do not need more decoration. They need confidence that a supplier understands the specification, has the capacity, and can deliver with discipline.</p><div class="ia-bento"><article class="ia-bento-item"><svg class="ia-bento-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 19V5l6-3 6 3v14M9 8h1m4 0h1m-6 4h1m4 0h1"/></svg><span class="ia-bento-value">01</span><h3>Capability architecture</h3><p>Organize services, industries, facilities, process, and certifications around the questions a serious prospect asks before a meeting.</p></article><article class="ia-bento-item"><svg class="ia-bento-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9M4 21h16"/></svg><h3>Proof signals</h3><p>Projects and standards become evidence.</p></article><article class="ia-bento-item"><svg class="ia-bento-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg><h3>Clear specifications</h3><p>Technical detail without the clutter.</p></article><article class="ia-bento-item"><svg class="ia-bento-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5M4 5v14"/></svg><h3>Quotation path</h3><p>Make the next step obvious.</p></article><article class="ia-bento-item"><svg class="ia-bento-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5m0 0 5 3 5-3 4 2v12l-4-2-5 3-5-3"/></svg><h3>Service geography</h3><p>Show where your operation is ready to work.</p></article></div></div></section>
+    <section id=\"capabilities\" class=\"ia-section\">
+        <div class=\"ia-container\">
+            <div class=\"ia-section-header\">
+                <div class=\"ia-label\">01 — Our Capabilities</div>
+                <h2>Capability, documented.</h2>
+            </div>
+            <div class=\"ia-caps-list\">
+                @foreach($capabilities as $cap)
+                <div class=\"ia-cap-row\">
+                    <span class=\"ia-cap-num\">{{ $cap['num'] }}</span>
+                    <div class=\"ia-cap-name\">
+                        <h3>{{ $cap['name'] }}</h3>
+                    </div>
+                    <p class=\"ia-cap-desc\">{{ $cap['desc'] }}</p>
+                    <div class=\"ia-cap-app\">
+                        <strong>Impact:</strong> {{ $cap['app'] }}
+                    </div>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
 
-    <section id="proof" class="ia-section"><div class="ia-container ia-proof-grid"><div class="ia-proof-copy"><span class="ia-label">Proof, not promises</span><h2>Let the operation speak.</h2><p>A polished profile is not enough for a company selling complex work. The website needs to make capability visible: what you build, how you work, what standards you follow, and where the result has already been trusted.</p><p>Industrial Authority gives those details a clear hierarchy. A procurement manager can scan the facts; a decision maker can understand the value; and a sales team can send one link that carries the conversation forward.</p><a class="ia-btn ia-btn-primary" href="{{ $whatsappUrl }}">Plan the capability structure →</a></div><div class="ia-tech-frame"><div class="ia-tech-head"><span>Capability index / 2026</span><span>System status: ready</span></div><div class="ia-tech-row"><strong>Manufacturing capacity</strong><span>Documented / visible</span></div><div class="ia-tech-row"><strong>Quality standards</strong><span>Credential-led</span></div><div class="ia-tech-row"><strong>Project portfolio</strong><span>Case-based</span></div><div class="ia-tech-row"><strong>Inquiry workflow</strong><span>Quotation-ready</span></div><div class="ia-tech-bar" aria-label="Capability system readiness"></div></div></div></section>
+    <section id=\"specifications\" class=\"ia-section alt\">
+        <div class=\"ia-container\">
+            <div class=\"ia-section-header\">
+                <div class=\"ia-label\">02 — Technical Specifications</div>
+                <h2>Engineered for extreme performance.</h2>
+                <p style=\"color:var(--ia-steel); margin-top:10px;\">Standard operational thresholds and material tolerances maintained across our fabrication facilities.</p>
+            </div>
+            <div class=\"ia-spec-box\">
+                <table class=\"ia-spec-table\">
+                    <thead>
+                        <tr>
+                            <th>Parameter / Specification</th>
+                            <th>Industrial Standard / Rating</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach($specs as $spec)
+                        <tr>
+                            <td>{{ $spec['param'] }}</td>
+                            <td>{{ $spec['val'] }}</td>
+                        </tr>
+                        @endforeach
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
 
-    <section class="ia-section ia-white"><div class="ia-container"><span class="ia-label">A closer look</span><h2>Designed for the person who checks the details.</h2><div class="ia-case-grid"><div class="ia-case-visual"><div class="ia-case-panel"><div class="ia-case-panel-top"><span>Project intelligence / 01</span><span>Industrial Authority</span></div><h3>Precision is a competitive advantage.</h3><div class="ia-case-charts"><div class="ia-chart"><svg viewBox="0 0 100 60"><path d="M5 50 25 35l17 7 20-24 28-10"/></svg></div><div class="ia-chart"><svg viewBox="0 0 100 60"><path d="M5 48h90M5 35h90M5 22h90M22 5v50M48 5v50M74 5v50"/></svg></div></div></div></div><div class="ia-case-copy"><h3>One page can make a complex business easier to evaluate.</h3><p>Use this direction when your buyers care about capability, process, consistency, and risk. It gives the website the same discipline as the operation behind it.</p><ul class="ia-list"><li>Capability pages organized by industry and use case</li><li>Project stories with scope, process, and outcome</li><li>Certification and standard signals near the decision point</li><li>CTA that captures the right information for quotation</li></ul></div></div></div></section>
+    <section id=\"industries\" class=\"ia-section\">
+        <div class=\"ia-container\">
+            <div class=\"ia-section-header\">
+                <div class=\"ia-label\">03 — Industries We Serve</div>
+                <h2>Sector-specific industrial engineering.</h2>
+            </div>
+            <div class=\"ia-ind-grid\">
+                @foreach($industries as $ind)
+                <div class=\"ia-ind-card\">
+                    <img src=\"{{ $ind['img'] }}\" alt=\"{{ $ind['title'] }}\" width=\"800\" height=\"220\" loading=\"lazy\">
+                    <div class=\"ia-ind-body\">
+                        <h3>{{ $ind['title'] }}</h3>
+                        <p>{{ $ind['desc'] }}</p>
+                        <div class=\"ia-ind-need\">Core Need: {{ $ind['need'] }}</div>
+                    </div>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
 
-    <section id="process" class="ia-section"><div class="ia-container"><span class="ia-label">The process</span><h2>From raw company data to a clear authority signal.</h2><div class="ia-process"><div class="ia-process-item"><span>01</span><h3>Map the operation</h3><p>We gather facilities, services, industries, standards, projects, and sales priorities.</p></div><div class="ia-process-item"><span>02</span><h3>Prioritize proof</h3><p>We select the evidence that removes doubt and supports the commercial story.</p></div><div class="ia-process-item"><span>03</span><h3>Build the system</h3><p>We design the grid, content hierarchy, responsive experience, and inquiry path.</p></div><div class="ia-process-item"><span>04</span><h3>Prepare the next step</h3><p>We launch a website that sales and procurement can use in the next conversation.</p></div></div></div></section>
+    <section id=\"projects\" class=\"ia-section alt\">
+        <div class=\"ia-container\">
+            <div class=\"ia-section-header\">
+                <div class=\"ia-label\">04 — Selected Projects</div>
+                <h2>Proof in industrial operation.</h2>
+            </div>
+            <div class=\"ia-proj-grid\">
+                @foreach($projects as $proj)
+                <div class=\"ia-proj-card\">
+                    <img src=\"{{ $proj['img'] }}\" alt=\"{{ $proj['name'] }}\" width=\"1200\" height=\"800\" loading=\"lazy\">
+                    <div class=\"ia-proj-meta\">
+                        <span>{{ $proj['industry'] }}</span>
+                        <span>{{ $proj['location'] }} ({{ $proj['year'] }})</span>
+                    </div>
+                    <h3>{{ $proj['name'] }}</h3>
+                    <p><strong>Overview:</strong> {{ $proj['scope'] }}</p>
+                    <div class=\"ia-proj-scope\">
+                        <strong>Challenge:</strong> {{ $proj['challenge'] }}<br><br>
+                        <strong>Solution:</strong> {{ $proj['solution'] }}<br><br>
+                        <strong>Outcome:</strong> <span style=\"color:var(--ia-orange); font-weight:700;\">{{ $proj['outcome'] }}</span>
+                    </div>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
 
-    <section id="faq" class="ia-section ia-white"><div class="ia-container"><span class="ia-label">Questions</span><h2>Before we specify the system.</h2><div class="ia-faq">@foreach($faq as $item)<details><summary>{{ $item['q'] }}</summary><p>{{ $item['a'] }}</p></details>@endforeach</div></div></section>
+    <section id=\"standards\" class=\"ia-section\">
+        <div class=\"ia-container\">
+            <div class=\"ia-section-header\">
+                <div class=\"ia-label\">05 — Standards & Certifications</div>
+                <h2>Rigorous quality assurance governance.</h2>
+            </div>
+            <div class=\"ia-std-grid\">
+                @foreach($standards as $std)
+                <div class=\"ia-std-card\">
+                    <h3>{{ $std['code'] }}</h3>
+                    <p>{{ $std['desc'] }}</p>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
 
-    <section class="ia-final"><div class="ia-container"><span class="ia-label" style="color:var(--ia-cyan)">Ready for the next brief?</span><h2>Make capability impossible to overlook.</h2><p>Tell us what your company builds, who you serve, and what a qualified inquiry looks like. We will shape the right company profile direction around it.</p><div class="ia-actions"><a class="ia-btn ia-btn-primary" href="{{ $whatsappUrl }}">Request a company profile plan →</a><a class="ia-btn ia-btn-secondary" href="{{ $categoryUrl }}">Compare design directions</a></div></div></section>
+    <section id=\"process\" class=\"ia-section alt\">
+        <div class=\"ia-container\">
+            <div class=\"ia-section-header\">
+                <div class=\"ia-label\">06 — Our Process</div>
+                <h2>A clear framework for complex projects.</h2>
+            </div>
+            <div class=\"ia-proc-grid\">
+                @foreach($process as $proc)
+                <div class=\"ia-proc-card\">
+                    <span class=\"ia-proc-num\">{{ $proc['num'] }}</span>
+                    <h4>{{ $proc['title'] }}</h4>
+                    <p>{{ $proc['desc'] }}</p>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
 
-    <footer class="ia-footer"><div class="ia-container ia-footer-main"><div><strong>Industrial Authority</strong><p>A technical website direction for companies that want their capability to be understood before the quotation.</p></div><div><h3>Navigate</h3><a href="#system">System</a><a href="#proof">Proof</a><a href="#process">Process</a><a href="#faq">FAQ</a></div><div><h3>Continue</h3><a href="{{ $categoryUrl }}">Company profile directions</a><a href="{{ $galleryUrl }}">All design examples</a><a href="{{ $mainUrl }}">Website services</a><a href="{{ $whatsappUrl }}">Request a review</a></div></div><div class="ia-container ia-footer-bottom">Design 02 / Industrial Authority · Industrial company profile website direction</div></footer>
+    <section class=\"ia-section\">
+        <div class=\"ia-container\">
+            <div class=\"ia-section-header\">
+                <div class=\"ia-label\">07 — Frequently Asked Questions</div>
+                <h2>Technical procurement FAQ.</h2>
+            </div>
+            <div class=\"ia-faq-grid\">
+                @foreach($faq as $item)
+                <div class=\"ia-faq-item\">
+                    <h4>{{ $item['q'] }}</h4>
+                    <p>{{ $item['a'] }}</p>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    <section id=\"inquiry\" class=\"ia-section alt\" style=\"background:var(--ia-graphite); color:#fff;\">
+        <div class=\"ia-container\">
+            <div class=\"ia-section-header\" style=\"text-align:center;\">
+                <div class=\"ia-label\">08 — Project Quotation</div>
+                <h2 style=\"color:#fff;\">Discuss your next industrial requirement.</h2>
+                <p style=\"color:var(--ia-grey); max-width:600px; margin:12px auto 0;\">Submit your technical parameters, material specifications, and volume expectations. Our engineering desk responds within 24 hours.</p>
+            </div>
+            <div class=\"ia-form-box\">
+                <form action=\"{{ $whatsappUrl }}\" method=\"GET\" target=\"_blank\">
+                    <div class=\"ia-form-grid\">
+                        <div class=\"ia-form-group\">
+                            <label>Full Name *</label>
+                            <input type=\"text\" placeholder=\"e.g. Ir. Budi Santoso\" required>
+                        </div>
+                        <div class=\"ia-form-group\">
+                            <label>Company / Plant *</label>
+                            <input type=\"text\" placeholder=\"e.g. PT Baja Nusantara\" required>
+                        </div>
+                        <div class=\"ia-form-group\">
+                            <label>Email Address *</label>
+                            <input type=\"email\" placeholder=\"budi@bajanusantara.com\" required>
+                        </div>
+                        <div class=\"ia-form-group\">
+                            <label>Industry Sector *</label>
+                            <select required>
+                                <option value=\"\">Select sector...</option>
+                                <option>Manufacturing & Fabrication</option>
+                                <option>Construction & Civil Engineering</option>
+                                <option>Logistics & Warehousing</option>
+                                <option>Energy & Utilities</option>
+                                <option>Mining & Mineral Processing</option>
+                            </select>
+                        </div>
+                        <div class=\"ia-form-group full\">
+                            <label>Technical Specifications & Requirements *</label>
+                            <textarea rows=\"4\" placeholder=\"Describe material grades, dimensions, operating loads, and estimated quantities...\" required></textarea>
+                        </div>
+                    </div>
+                    <button type=\"submit\" class=\"ia-btn ia-btn-orange\" style=\"width:100%; justify-content:center; padding:16px;\">Submit Procurement Inquiry via WhatsApp →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class=\"ia-footer\">
+        <div class=\"ia-container\">
+            <div class=\"ia-footer-grid\">
+                <div>
+                    <h4>Industrial Authority</h4>
+                    <p style=\"margin-top:15px; line-height:1.7;\">Heavy industrial engineering, precision machining, and advanced manufacturing solutions for demanding enterprises.</p>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <a href=\"#capabilities\">Capabilities</a>
+                    <a href=\"#specifications\">Specifications</a>
+                    <a href=\"#industries\">Industries</a>
+                    <a href=\"#projects\">Projects</a>
+                </div>
+                <div>
+                    <h4>Cross Links</h4>
+                    <a href=\"{{ $categoryUrl }}\">Company Profile Categories</a>\n                    <a href=\"{{ $galleryUrl }}\">All Design Concepts</a>\n                    <a href=\"{{ $mainUrl }}\">Website Services</a>\n                </div>
+                <div>
+                    <h4>Engineering Desk</h4>
+                    <a href=\"{{ $whatsappUrl }}\">WhatsApp Direct</a>\n                    <a href=\"#inquiry\">Quotation Form</a>\n                    <a href=\"{{ $whatsappUrl }}\">Book Technical Call</a>\n                </div>
+            </div>
+            <div class=\"ia-footer-bottom\">
+                <span>© {{ date('Y') }} Industrial Authority. All rights reserved.</span>
+                <span>Industrial Technical Authority Concept • Juki SEOFAST Showcase</span>\n            </div>
+        </div>
+    </footer>
 </main>
 <script>
-document.querySelectorAll('.ia-bento-item,.ia-tech-frame,.ia-case-grid,.ia-process-item,.ia-faq details').forEach((element) => {
-    element.style.opacity = '0'; element.style.transform = 'translateY(16px)';
-    const reveal = () => { element.style.opacity = '1'; element.style.transform = 'translateY(0)'; element.style.transition = 'opacity .45s ease, transform .45s ease'; };
+document.querySelectorAll('.ia-cap-row, .ia-ind-card, .ia-proj-card, .ia-std-card, .ia-proc-card, .ia-faq-item').forEach((el) => {
+    el.style.opacity = '0'; el.style.transform = 'translateY(15px)';
+    const reveal = () => { el.style.opacity = '1'; el.style.transform = 'translateY(0)'; el.style.transition = 'opacity .4s ease, transform .4s ease'; };
     if (!('IntersectionObserver' in window)) reveal();
-    else new IntersectionObserver((entries, observer) => { if (entries[0].isIntersecting) { reveal(); observer.disconnect(); } }, { threshold: .12 }).observe(element);
+    else new IntersectionObserver((entries, observer) => { if (entries[0].isIntersecting) { reveal(); observer.disconnect(); } }, { threshold: .1 }).observe(el);
 });
 </script>
 @endsection
