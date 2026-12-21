@@ -174,6 +174,8 @@
     @endphp
     @if($cssFile)<link rel="stylesheet" href="{{ asset('build/'.$cssFile) }}">@endif
     @if($jsFile)<script type="module" src="{{ asset('build/'.$jsFile) }}"></script>@endif
+    @yield('styles')
+    @yield('head_extra')
 
     <style>
         [x-cloak] { display: none !important; }

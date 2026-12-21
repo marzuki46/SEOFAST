@@ -162,7 +162,7 @@
 <style>
     @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
     
-    body:has(.ia-page) > header.glass-nav, body:has(.ia-page) > header:not(.ia-nav), body:has(.ia-page) > footer, body:has(.ia-page) > .glow-orb { display:none !important; }
+    body:has(.ia-page) > header, body:has(.ia-page) > footer, body:has(.ia-page) > .glow-orb { display:none !important; }
     
     .ia-page { 
         --ia-graphite: #171D23; 
