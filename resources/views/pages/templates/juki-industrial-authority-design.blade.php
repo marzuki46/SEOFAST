@@ -63,7 +63,7 @@
         [
             'title' => 'Construction & Civil Engineering',
             'desc' => 'Structural steel framing, precast concrete molds, and mega-infrastructure support.',
-            'img' => 'https://images.unsplash.com/photo-1541888946425-d0fbb18f244c?auto=format&fit=crop&w=800&q=80',
+            'img' => 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80',
             'need' => 'Rigorous load testing and certified structural compliance.'
         ],
         [
@@ -301,78 +301,78 @@
 @endsection
 
 @section('content')
-<div class=\"ia-demo-bar\">
+<div class="ia-demo-bar">
     <span>⚙️ <strong>Demo Template Preview:</strong> Industrial Authority (Technical B2B Engineering & Manufacturing)</span>
     <div>
-        <a href=\"{{ $galleryUrl }}\">← Back to Design Gallery</a> | 
-        <a href=\"{{ $mainUrl }}\">Juki Website Services</a>
+        <a href="{{ $galleryUrl }}">← Back to Design Gallery</a> |
+        <a href="{{ $mainUrl }}">Juki Website Services</a>
     </div>
 </div>
 
-<main class=\"ia-page\">
-    <nav class=\"ia-nav\">
-        <div class=\"ia-container ia-nav-inner\">
-            <a href=\"{{ $canonicalUrl }}\" class=\"ia-logo\">
-                <div class=\"ia-logo-box\">IA</div>
+<main class="ia-page">
+    <nav class="ia-nav">
+        <div class="ia-container ia-nav-inner">
+            <a href="{{ $canonicalUrl }}" class="ia-logo">
+                <div class="ia-logo-box">IA</div>
                 INDUSTRIAL AUTHORITY
             </a>
-            <div class=\"ia-menu\">
-                <a href=\"#capabilities\">Capabilities</a>
-                <a href=\"#specifications\">Specifications</a>
-                <a href=\"#industries\">Industries</a>
-                <a href=\"#projects\">Projects</a>
-                <a href=\"#standards\">Standards</a>
-                <a href=\"#process\">Process</a>
-                <a href=\"#inquiry\" class=\"ia-nav-cta\">Request a Quote</a>
+            <div class="ia-menu">
+                <a href="#capabilities">Capabilities</a>
+                <a href="#specifications">Specifications</a>
+                <a href="#industries">Industries</a>
+                <a href="#projects">Projects</a>
+                <a href="#standards">Standards</a>
+                <a href="#process">Process</a>
+                <a href="#inquiry" class="ia-nav-cta">Request a Quote</a>
             </div>
         </div>
     </nav>
 
-    <header class=\"ia-hero\">
-        <div class=\"ia-container\">
-            <div class=\"ia-hero-grid\">
+    <header class="ia-hero">
+        <div class="ia-container">
+            <div class="ia-hero-grid">
                 <div>
-                    <div class=\"ia-eyebrow\">Industrial Systems / Company Profile</div>
+                    <div class="ia-eyebrow">Industrial Systems / Company Profile</div>
                     <h1>Built for <em>serious work.</em></h1>
                     <p>Engineering excellence, advanced manufacturing, and reliable project delivery for demanding industrial operations across Indonesia.</p>
-                    <div class=\"ia-hero-actions\">
-                        <a href=\"#capabilities\" class=\"ia-btn ia-btn-orange\">Explore Capabilities →</a>
-                        <a href=\"#inquiry\" class=\"ia-btn ia-btn-outline\">Request a Quote ↗</a>
+                    <div class="ia-hero-actions">
+                        <a href="#capabilities" class="ia-btn ia-btn-orange">Explore Capabilities →</a>
+                        <a href="#inquiry" class="ia-btn ia-btn-outline">Request a Quote ↗</a>
                     </div>
                 </div>
-                <div class=\"ia-hero-img-wrap\">
-                    <img src=\"https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80\" alt=\"Industrial Manufacturing Facility\" class=\"ia-hero-img\" width=\"1200\" height=\"800\" fetchpriority=\"high\">
+                <div class="ia-hero-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80" alt="Industrial Manufacturing Facility" class="ia-hero-img" width="1200" height="800" fetchpriority="high">
                 </div>
             </div>
         </div>
-        <div class=\"ia-metrics\">
-            <div class=\"ia-container ia-metrics-grid\" style=\"width:100%; max-width:100%; padding:0;\">
+        <div class="ia-metrics">
+            <div class="ia-container ia-metrics-grid" style="width:100%; max-width:100%; padding:0;">
                 @foreach($metrics as $m)
-                <div class=\"ia-metric-card\" style=\"padding-left: calc((100vw - min(1280px, 100% - 64px)) / 2); @if($loop->first) padding-left: 32px; @endif\">
-                    <span class=\"ia-metric-val\">{{ $m['num'] }}</span>
-                    <div class=\"ia-metric-lbl\">{{ $m['lbl'] }}</div>
-                    <div class=\"ia-metric-sub\">{{ $m['sub'] }}</div>
+                <div class="ia-metric-card" style="padding-left: calc((100vw - min(1280px, 100% - 64px)) / 2); @if($loop->first) padding-left: 32px; @endif">
+                    <span class="ia-metric-val">{{ $m['num'] }}</span>
+                    <div class="ia-metric-lbl">{{ $m['lbl'] }}</div>
+                    <div class="ia-metric-sub">{{ $m['sub'] }}</div>
                 </div>
                 @endforeach
             </div>
         </div>
     </header>
 
-    <section id=\"capabilities\" class=\"ia-section\">
-        <div class=\"ia-container\">
-            <div class=\"ia-section-header\">
-                <div class=\"ia-label\">01 — Our Capabilities</div>
+    <section id="capabilities" class="ia-section">
+        <div class="ia-container">
+            <div class="ia-section-header">
+                <div class="ia-label">01 — Our Capabilities</div>
                 <h2>Capability, documented.</h2>
             </div>
-            <div class=\"ia-caps-list\">
+            <div class="ia-caps-list">
                 @foreach($capabilities as $cap)
-                <div class=\"ia-cap-row\">
-                    <span class=\"ia-cap-num\">{{ $cap['num'] }}</span>
-                    <div class=\"ia-cap-name\">
+                <div class="ia-cap-row">
+                    <span class="ia-cap-num">{{ $cap['num'] }}</span>
+                    <div class="ia-cap-name">
                         <h3>{{ $cap['name'] }}</h3>
                     </div>
-                    <p class=\"ia-cap-desc\">{{ $cap['desc'] }}</p>
-                    <div class=\"ia-cap-app\">
+                    <p class="ia-cap-desc">{{ $cap['desc'] }}</p>
+                    <div class="ia-cap-app">
                         <strong>Impact:</strong> {{ $cap['app'] }}
                     </div>
                 </div>
@@ -381,15 +381,15 @@
         </div>
     </section>
 
-    <section id=\"specifications\" class=\"ia-section alt\">
-        <div class=\"ia-container\">
-            <div class=\"ia-section-header\">
-                <div class=\"ia-label\">02 — Technical Specifications</div>
+    <section id="specifications" class="ia-section alt">
+        <div class="ia-container">
+            <div class="ia-section-header">
+                <div class="ia-label">02 — Technical Specifications</div>
                 <h2>Engineered for extreme performance.</h2>
-                <p style=\"color:var(--ia-steel); margin-top:10px;\">Standard operational thresholds and material tolerances maintained across our fabrication facilities.</p>
+                <p style="color:var(--ia-steel); margin-top:10px;">Standard operational thresholds and material tolerances maintained across our fabrication facilities.</p>
             </div>
-            <div class=\"ia-spec-box\">
-                <table class=\"ia-spec-table\">
+            <div class="ia-spec-box">
+                <table class="ia-spec-table">
                     <thead>
                         <tr>
                             <th>Parameter / Specification</th>
@@ -409,20 +409,20 @@
         </div>
     </section>
 
-    <section id=\"industries\" class=\"ia-section\">
-        <div class=\"ia-container\">
-            <div class=\"ia-section-header\">
-                <div class=\"ia-label\">03 — Industries We Serve</div>
+    <section id="industries" class="ia-section">
+        <div class="ia-container">
+            <div class="ia-section-header">
+                <div class="ia-label">03 — Industries We Serve</div>
                 <h2>Sector-specific industrial engineering.</h2>
             </div>
-            <div class=\"ia-ind-grid\">
+            <div class="ia-ind-grid">
                 @foreach($industries as $ind)
-                <div class=\"ia-ind-card\">
-                    <img src=\"{{ $ind['img'] }}\" alt=\"{{ $ind['title'] }}\" width=\"800\" height=\"220\" loading=\"lazy\">
-                    <div class=\"ia-ind-body\">
+                <div class="ia-ind-card">
+                    <img src="{{ $ind['img'] }}" alt="{{ $ind['title'] }}" width="800" height="220" loading="lazy">
+                    <div class="ia-ind-body">
                         <h3>{{ $ind['title'] }}</h3>
                         <p>{{ $ind['desc'] }}</p>
-                        <div class=\"ia-ind-need\">Core Need: {{ $ind['need'] }}</div>
+                        <div class="ia-ind-need">Core Need: {{ $ind['need'] }}</div>
                     </div>
                 </div>
                 @endforeach
@@ -430,26 +430,26 @@
         </div>
     </section>
 
-    <section id=\"projects\" class=\"ia-section alt\">
-        <div class=\"ia-container\">
-            <div class=\"ia-section-header\">
-                <div class=\"ia-label\">04 — Selected Projects</div>
+    <section id="projects" class="ia-section alt">
+        <div class="ia-container">
+            <div class="ia-section-header">
+                <div class="ia-label">04 — Selected Projects</div>
                 <h2>Proof in industrial operation.</h2>
             </div>
-            <div class=\"ia-proj-grid\">
+            <div class="ia-proj-grid">
                 @foreach($projects as $proj)
-                <div class=\"ia-proj-card\">
-                    <img src=\"{{ $proj['img'] }}\" alt=\"{{ $proj['name'] }}\" width=\"1200\" height=\"800\" loading=\"lazy\">
-                    <div class=\"ia-proj-meta\">
+                <div class="ia-proj-card">
+                    <img src="{{ $proj['img'] }}" alt="{{ $proj['name'] }}" width="1200" height="800" loading="lazy">
+                    <div class="ia-proj-meta">
                         <span>{{ $proj['industry'] }}</span>
                         <span>{{ $proj['location'] }} ({{ $proj['year'] }})</span>
                     </div>
                     <h3>{{ $proj['name'] }}</h3>
                     <p><strong>Overview:</strong> {{ $proj['scope'] }}</p>
-                    <div class=\"ia-proj-scope\">
+                    <div class="ia-proj-scope">
                         <strong>Challenge:</strong> {{ $proj['challenge'] }}<br><br>
                         <strong>Solution:</strong> {{ $proj['solution'] }}<br><br>
-                        <strong>Outcome:</strong> <span style=\"color:var(--ia-orange); font-weight:700;\">{{ $proj['outcome'] }}</span>
+                        <strong>Outcome:</strong> <span style="color:var(--ia-orange); font-weight:700;">{{ $proj['outcome'] }}</span>
                     </div>
                 </div>
                 @endforeach
@@ -457,15 +457,15 @@
         </div>
     </section>
 
-    <section id=\"standards\" class=\"ia-section\">
-        <div class=\"ia-container\">
-            <div class=\"ia-section-header\">
-                <div class=\"ia-label\">05 — Standards & Certifications</div>
+    <section id="standards" class="ia-section">
+        <div class="ia-container">
+            <div class="ia-section-header">
+                <div class="ia-label">05 — Standards & Certifications</div>
                 <h2>Rigorous quality assurance governance.</h2>
             </div>
-            <div class=\"ia-std-grid\">
+            <div class="ia-std-grid">
                 @foreach($standards as $std)
-                <div class=\"ia-std-card\">
+                <div class="ia-std-card">
                     <h3>{{ $std['code'] }}</h3>
                     <p>{{ $std['desc'] }}</p>
                 </div>
@@ -474,16 +474,16 @@
         </div>
     </section>
 
-    <section id=\"process\" class=\"ia-section alt\">
-        <div class=\"ia-container\">
-            <div class=\"ia-section-header\">
-                <div class=\"ia-label\">06 — Our Process</div>
+    <section id="process" class="ia-section alt">
+        <div class="ia-container">
+            <div class="ia-section-header">
+                <div class="ia-label">06 — Our Process</div>
                 <h2>A clear framework for complex projects.</h2>
             </div>
-            <div class=\"ia-proc-grid\">
+            <div class="ia-proc-grid">
                 @foreach($process as $proc)
-                <div class=\"ia-proc-card\">
-                    <span class=\"ia-proc-num\">{{ $proc['num'] }}</span>
+                <div class="ia-proc-card">
+                    <span class="ia-proc-num">{{ $proc['num'] }}</span>
                     <h4>{{ $proc['title'] }}</h4>
                     <p>{{ $proc['desc'] }}</p>
                 </div>
@@ -492,15 +492,15 @@
         </div>
     </section>
 
-    <section class=\"ia-section\">
-        <div class=\"ia-container\">
-            <div class=\"ia-section-header\">
-                <div class=\"ia-label\">07 — Frequently Asked Questions</div>
+    <section class="ia-section">
+        <div class="ia-container">
+            <div class="ia-section-header">
+                <div class="ia-label">07 — Frequently Asked Questions</div>
                 <h2>Technical procurement FAQ.</h2>
             </div>
-            <div class=\"ia-faq-grid\">
+            <div class="ia-faq-grid">
                 @foreach($faq as $item)
-                <div class=\"ia-faq-item\">
+                <div class="ia-faq-item">
                     <h4>{{ $item['q'] }}</h4>
                     <p>{{ $item['a'] }}</p>
                 </div>
@@ -509,32 +509,32 @@
         </div>
     </section>
 
-    <section id=\"inquiry\" class=\"ia-section alt\" style=\"background:var(--ia-graphite); color:#fff;\">
-        <div class=\"ia-container\">
-            <div class=\"ia-section-header\" style=\"text-align:center;\">
-                <div class=\"ia-label\">08 — Project Quotation</div>
-                <h2 style=\"color:#fff;\">Discuss your next industrial requirement.</h2>
-                <p style=\"color:var(--ia-grey); max-width:600px; margin:12px auto 0;\">Submit your technical parameters, material specifications, and volume expectations. Our engineering desk responds within 24 hours.</p>
+    <section id="inquiry" class="ia-section alt" style="background:var(--ia-graphite); color:#fff;">
+        <div class="ia-container">
+            <div class="ia-section-header" style="text-align:center;">
+                <div class="ia-label">08 — Project Quotation</div>
+                <h2 style="color:#fff;">Discuss your next industrial requirement.</h2>
+                <p style="color:var(--ia-grey); max-width:600px; margin:12px auto 0;">Submit your technical parameters, material specifications, and volume expectations. Our engineering desk responds within 24 hours.</p>
             </div>
-            <div class=\"ia-form-box\">
-                <form action=\"{{ $whatsappUrl }}\" method=\"GET\" target=\"_blank\">
-                    <div class=\"ia-form-grid\">
-                        <div class=\"ia-form-group\">
+            <div class="ia-form-box">
+                <form action="{{ $whatsappUrl }}" method="GET" target="_blank">
+                    <div class="ia-form-grid">
+                        <div class="ia-form-group">
                             <label>Full Name *</label>
-                            <input type=\"text\" placeholder=\"e.g. Ir. Budi Santoso\" required>
+                            <input type="text" placeholder="e.g. Ir. Budi Santoso" required>
                         </div>
-                        <div class=\"ia-form-group\">
+                        <div class="ia-form-group">
                             <label>Company / Plant *</label>
-                            <input type=\"text\" placeholder=\"e.g. PT Baja Nusantara\" required>
+                            <input type="text" placeholder="e.g. PT Baja Nusantara" required>
                         </div>
-                        <div class=\"ia-form-group\">
+                        <div class="ia-form-group">
                             <label>Email Address *</label>
-                            <input type=\"email\" placeholder=\"budi@bajanusantara.com\" required>
+                            <input type="email" placeholder="budi@bajanusantara.com" required>
                         </div>
-                        <div class=\"ia-form-group\">
+                        <div class="ia-form-group">
                             <label>Industry Sector *</label>
                             <select required>
-                                <option value=\"\">Select sector...</option>
+                                <option value="">Select sector...</option>
                                 <option>Manufacturing & Fabrication</option>
                                 <option>Construction & Civil Engineering</option>
                                 <option>Logistics & Warehousing</option>
@@ -542,41 +542,48 @@
                                 <option>Mining & Mineral Processing</option>
                             </select>
                         </div>
-                        <div class=\"ia-form-group full\">
+                        <div class="ia-form-group full">
                             <label>Technical Specifications & Requirements *</label>
-                            <textarea rows=\"4\" placeholder=\"Describe material grades, dimensions, operating loads, and estimated quantities...\" required></textarea>
+                            <textarea rows="4" placeholder="Describe material grades, dimensions, operating loads, and estimated quantities..." required></textarea>
                         </div>
                     </div>
-                    <button type=\"submit\" class=\"ia-btn ia-btn-orange\" style=\"width:100%; justify-content:center; padding:16px;\">Submit Procurement Inquiry via WhatsApp →</button>
+                    <button type="submit" class="ia-btn ia-btn-orange" style="width:100%; justify-content:center; padding:16px;">Submit Procurement Inquiry via WhatsApp →</button>
                 </form>
             </div>
         </div>
     </section>
 
-    <footer class=\"ia-footer\">
-        <div class=\"ia-container\">
-            <div class=\"ia-footer-grid\">
+    <footer class="ia-footer">
+        <div class="ia-container">
+            <div class="ia-footer-grid">
                 <div>
                     <h4>Industrial Authority</h4>
-                    <p style=\"margin-top:15px; line-height:1.7;\">Heavy industrial engineering, precision machining, and advanced manufacturing solutions for demanding enterprises.</p>
+                    <p style="margin-top:15px; line-height:1.7;">Heavy industrial engineering, precision machining, and advanced manufacturing solutions for demanding enterprises.</p>
                 </div>
                 <div>
                     <h4>Navigation</h4>
-                    <a href=\"#capabilities\">Capabilities</a>
-                    <a href=\"#specifications\">Specifications</a>
-                    <a href=\"#industries\">Industries</a>
-                    <a href=\"#projects\">Projects</a>
+                    <a href="#capabilities">Capabilities</a>
+                    <a href="#specifications">Specifications</a>
+                    <a href="#industries">Industries</a>
+                    <a href="#projects">Projects</a>
                 </div>
                 <div>
                     <h4>Cross Links</h4>
-                    <a href=\"{{ $categoryUrl }}\">Company Profile Categories</a>\n                    <a href=\"{{ $galleryUrl }}\">All Design Concepts</a>\n                    <a href=\"{{ $mainUrl }}\">Website Services</a>\n                </div>
+                    <a href="{{ $categoryUrl }}">Company Profile Categories</a>
+                    <a href="{{ $galleryUrl }}">All Design Concepts</a>
+                    <a href="{{ $mainUrl }}">Website Services</a>
+                </div>
                 <div>
                     <h4>Engineering Desk</h4>
-                    <a href=\"{{ $whatsappUrl }}\">WhatsApp Direct</a>\n                    <a href=\"#inquiry\">Quotation Form</a>\n                    <a href=\"{{ $whatsappUrl }}\">Book Technical Call</a>\n                </div>
+                    <a href="{{ $whatsappUrl }}">WhatsApp Direct</a>
+                    <a href="#inquiry">Quotation Form</a>
+                    <a href="{{ $whatsappUrl }}">Book Technical Call</a>
+                </div>
             </div>
-            <div class=\"ia-footer-bottom\">
+            <div class="ia-footer-bottom">
                 <span>© {{ date('Y') }} Industrial Authority. All rights reserved.</span>
-                <span>Industrial Technical Authority Concept • Juki SEOFAST Showcase</span>\n            </div>
+                <span>Industrial Technical Authority Concept • Juki SEOFAST Showcase</span>
+            </div>
         </div>
     </footer>
 </main>
